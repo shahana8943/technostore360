@@ -1,0 +1,958 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#FFFFFF" />
+  <meta
+    name="description"
+    content="Browse enterprise software solutions, cloud licenses, cybersecurity, CRM, ERP, HR & payroll tools, and IT hardware on TechnoStore360."
+  />
+  <title>Software Solutions &amp; All Products — TechnoStore360</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css?v=4" />
+  <link rel="stylesheet" href="footer.css" />
+  <link rel="stylesheet" href="software-menu.css" />
+  <link rel="stylesheet" href="products.css" />
+</head>
+<body class="pl-body">
+  <!-- =========================================================
+       SHARED FLOATING ENTERPRISE NAVIGATION BAR
+  ========================================================== -->
+  <header class="navbar-shell">
+    <nav class="navbar" aria-label="Main navigation">
+      <!-- Top-right signature navy & pink curved accent -->
+      <div class="navbar-corner-accent" aria-hidden="true">
+        <svg viewBox="0 0 180 64" fill="none" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+          <path d="M36 0C82 8 134 22 180 46V0H36Z" fill="#092344" />
+          <path d="M12 0C64 6 122 24 180 58V44C132 20 84 6 36 0H12Z" fill="url(#navAccentPink)" />
+          <defs>
+            <linearGradient id="navAccentPink" x1="12" y1="0" x2="180" y2="58" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#F22B87" />
+              <stop offset="100%" stop-color="#E50070" />
+            </linearGradient>
+          </defs>
+        </svg>
+      </div>
+
+      <!-- Left: Brand Logo -->
+      <a href="index.html" class="brand-logo" aria-label="TechnoStore360 Home">
+        <div class="brand-wordmark">
+          <span class="brand-line-top">TECHNO</span>
+          <span class="brand-line-bottom">
+            <span class="brand-store">STORE</span><span class="brand-360">360</span>
+          </span>
+        </div>
+        <span class="brand-tagline">Empowering Businesses with Technology</span>
+      </a>
+
+      <!-- Center: Navigation Menu -->
+      <ul class="nav-menu" role="menubar">
+        <li class="nav-item" role="none">
+          <a href="index.html" class="nav-link" role="menuitem">
+            Home
+          </a>
+        </li>
+
+        <li class="nav-item has-dropdown" role="none">
+          <button
+            type="button"
+            class="nav-link nav-dropdown-trigger is-active"
+            aria-expanded="false"
+            aria-haspopup="true"
+            aria-current="page"
+            data-dropdown="software"
+          >
+            <span>Software Solutions</span>
+            <svg class="chevron-icon" width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true">
+              <path d="M3 4.5L6 7.5L9 4.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </button>
+          <div class="nav-dropdown-panel sw-mega-menu" id="dropdown-software" role="menu">
+            <div class="sw-columns">
+              <!-- Column 1: Popular Brands -->
+              <div class="sw-col sw-col-brands">
+                <div class="sw-col-heading">
+                  <span class="sw-heading-accent" aria-hidden="true"></span>
+                  <span>Popular Brands</span>
+                </div>
+                <ul class="sw-menu-list" role="none">
+                  <li role="none">
+                    <button type="button" class="sw-menu-item sw-brand-btn" data-sw-brand="microsoft" role="menuitem" aria-haspopup="true" aria-expanded="false">
+                      <span class="sw-item-left">
+                        <span class="sw-logo-box" aria-hidden="true">
+                          <svg width="14" height="14" viewBox="0 0 24 24" fill="none">
+                            <rect x="2" y="2" width="9" height="9" fill="#F25022" />
+                            <rect x="13" y="2" width="9" height="9" fill="#7FBA00" />
+                            <rect x="2" y="13" width="9" height="9" fill="#00A4EF" />
+                            <rect x="13" y="13" width="9" height="9" fill="#FFB900" />
+                          </svg>
+                        </span>
+                        <span class="sw-item-label">Microsoft</span>
+                      </span>
+                      <svg class="sw-item-chevron" width="13" height="13" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                        <path d="M6 3.5L10.5 8L6 12.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+                      </svg>
+                    </button>
+                  </li>
+                  <li role="none">
+                    <button type="button" class="sw-menu-item sw-brand-btn" data-sw-brand="google" role="menuitem" aria-haspopup="true" aria-expanded="false">
+                      <span class="sw-item-left">
+                        <span class="sw-logo-box" aria-hidden="true">
+                          <svg width="14" height="14" viewBox="0 0 24 24" fill="none">
+                            <path d="M21.8 12.2c0-.7-.1-1.4-.2-2H12v3.8h5.5c-.2 1.2-.9 2.3-2 3v2.5h3.2c1.9-1.7 3.1-4.3 3.1-7.3z" fill="#4285F4" />
+                            <path d="M12 22c2.7 0 5-.9 6.7-2.5l-3.2-2.5c-.9.6-2.1 1-3.5 1-2.7 0-5-1.8-5.8-4.3H2.9v2.6C4.6 19.7 8 22 12 22z" fill="#34A853" />
+                            <path d="M6.2 13.7c-.2-.6-.3-1.1-.3-1.7s.1-1.2.3-1.7V7.7H2.9C2.3 9 2 10.5 2 12s.3 3 .9 4.3l3.3-2.6z" fill="#FBBC05" />
+                            <path d="M12 6c1.5 0 2.8.5 3.8 1.5l2.9-2.9C17 2.9 14.7 2 12 2 8 2 4.6 4.3 2.9 7.7l3.3 2.6C7 7.8 9.3 6 12 6z" fill="#EA4335" />
+                          </svg>
+                        </span>
+                        <span class="sw-item-label">Google</span>
+                      </span>
+                      <svg class="sw-item-chevron" width="13" height="13" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                        <path d="M6 3.5L10.5 8L6 12.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+                      </svg>
+                    </button>
+                  </li>
+                  <li role="none">
+                    <button type="button" class="sw-menu-item sw-brand-btn" data-sw-brand="zoho" role="menuitem" aria-haspopup="true" aria-expanded="false">
+                      <span class="sw-item-left">
+                        <span class="sw-logo-box" aria-hidden="true">
+                          <svg width="16" height="14" viewBox="0 0 32 18" fill="none">
+                            <rect x="1" y="4" width="6.5" height="9" rx="1.5" fill="#E42527" transform="rotate(-8 4 8)" />
+                            <rect x="8.5" y="4.5" width="6.5" height="9" rx="1.5" fill="#089949" transform="rotate(6 12 9)" />
+                            <rect x="16" y="4" width="6.5" height="9" rx="1.5" fill="#226DB4" transform="rotate(-5 19 8)" />
+                            <rect x="23.5" y="4.5" width="6.5" height="9" rx="1.5" fill="#F9B21D" transform="rotate(7 27 9)" />
+                          </svg>
+                        </span>
+                        <span class="sw-item-label">Zoho</span>
+                      </span>
+                      <svg class="sw-item-chevron" width="13" height="13" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                        <path d="M6 3.5L10.5 8L6 12.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+                      </svg>
+                    </button>
+                  </li>
+                  <li role="none">
+                    <button type="button" class="sw-menu-item sw-brand-btn" data-sw-brand="odoo" role="menuitem" aria-haspopup="true" aria-expanded="false">
+                      <span class="sw-item-left">
+                        <span class="sw-logo-box" aria-hidden="true">
+                          <svg width="16" height="14" viewBox="0 0 28 16" fill="none">
+                            <circle cx="5.5" cy="8" r="3.6" stroke="#714B67" stroke-width="2.1" />
+                            <circle cx="14" cy="8" r="3.6" stroke="#8F8F8F" stroke-width="2.1" />
+                            <circle cx="22.5" cy="8" r="3.6" stroke="#8F8F8F" stroke-width="2.1" />
+                          </svg>
+                        </span>
+                        <span class="sw-item-label">Odoo</span>
+                      </span>
+                      <svg class="sw-item-chevron" width="13" height="13" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                        <path d="M6 3.5L10.5 8L6 12.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+                      </svg>
+                    </button>
+                  </li>
+                  <li role="none">
+                    <button type="button" class="sw-menu-item sw-brand-btn" data-sw-brand="tally" role="menuitem" aria-haspopup="true" aria-expanded="false">
+                      <span class="sw-item-left">
+                        <span class="sw-logo-box" aria-hidden="true">
+                          <svg width="14" height="14" viewBox="0 0 24 24" fill="none">
+                            <rect x="3" y="4" width="18" height="4.2" rx="1.4" fill="#005BAC" />
+                            <rect x="9.6" y="8" width="4.8" height="12.5" rx="1.4" fill="#008C99" />
+                            <circle cx="18" cy="17.5" r="2.3" fill="#ED1C24" />
+                          </svg>
+                        </span>
+                        <span class="sw-item-label">Tally</span>
+                      </span>
+                      <svg class="sw-item-chevron" width="13" height="13" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                        <path d="M6 3.5L10.5 8L6 12.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+                      </svg>
+                    </button>
+                  </li>
+                  <li role="none">
+                    <button type="button" class="sw-menu-item sw-brand-btn" data-sw-brand="wasla" role="menuitem" aria-haspopup="true" aria-expanded="false">
+                      <span class="sw-item-left">
+                        <span class="sw-logo-box" aria-hidden="true">
+                          <svg width="14" height="14" viewBox="0 0 24 24" fill="none">
+                            <path d="M3.5 7.5L7.8 17.5L12 9.5L16.2 17.5L20.5 7.5" stroke="#00A8C6" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+                            <circle cx="12" cy="5.5" r="1.7" fill="#102B4E" />
+                          </svg>
+                        </span>
+                        <span class="sw-item-label">WaslaSoft</span>
+                      </span>
+                      <svg class="sw-item-chevron" width="13" height="13" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                        <path d="M6 3.5L10.5 8L6 12.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+                      </svg>
+                    </button>
+                  </li>
+                </ul>
+              </div>
+
+              <!-- Column 2: Software Solutions -->
+              <div class="sw-col sw-col-categories">
+                <div class="sw-col-heading">
+                  <span class="sw-heading-accent" aria-hidden="true"></span>
+                  <span>Software Solutions</span>
+                </div>
+                <ul class="sw-menu-list" role="none">
+                  <li role="none">
+                    <a href="/products?search=Universal-Sales-CRM" class="sw-menu-item sw-cat-link" role="menuitem">
+                      <span class="sw-item-left">
+                        <span class="sw-cat-ico" aria-hidden="true">
+                          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" />
+                            <circle cx="9" cy="7" r="4" />
+                            <path d="M22 21v-2a4 4 0 0 0-3-3.87" />
+                            <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+                          </svg>
+                        </span>
+                        <span class="sw-item-label">CRM</span>
+                      </span>
+                      <svg class="sw-item-chevron" width="13" height="13" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                        <path d="M6 3.5L10.5 8L6 12.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+                      </svg>
+                    </a>
+                  </li>
+                  <li role="none">
+                    <a href="/products?search=Universal-Finance-ERP" class="sw-menu-item sw-cat-link" role="menuitem">
+                      <span class="sw-item-left">
+                        <span class="sw-cat-ico" aria-hidden="true">
+                          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="3" y="3" width="7" height="7" rx="1.5" />
+                            <rect x="14" y="3" width="7" height="7" rx="1.5" />
+                            <rect x="3" y="14" width="7" height="7" rx="1.5" />
+                            <rect x="14" y="14" width="7" height="7" rx="1.5" />
+                          </svg>
+                        </span>
+                        <span class="sw-item-label">ERP</span>
+                      </span>
+                      <svg class="sw-item-chevron" width="13" height="13" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                        <path d="M6 3.5L10.5 8L6 12.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+                      </svg>
+                    </a>
+                  </li>
+                  <li role="none">
+                    <a href="/products?search=Universal-HR-People" class="sw-menu-item sw-cat-link" role="menuitem">
+                      <span class="sw-item-left">
+                        <span class="sw-cat-ico" aria-hidden="true">
+                          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="2" y="7" width="20" height="14" rx="2" />
+                            <path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2" />
+                          </svg>
+                        </span>
+                        <span class="sw-item-label">HR &amp; Payroll</span>
+                      </span>
+                      <svg class="sw-item-chevron" width="13" height="13" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                        <path d="M6 3.5L10.5 8L6 12.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+                      </svg>
+                    </a>
+                  </li>
+                  <li role="none">
+                    <a href="/products?search=Universal-Finance-ERP" class="sw-menu-item sw-cat-link" role="menuitem">
+                      <span class="sw-item-left">
+                        <span class="sw-cat-ico" aria-hidden="true">
+                          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="4" y="2" width="16" height="20" rx="2" />
+                            <path d="M8 6h8M8 10h8M8 14h2M14 14h2M8 18h2M14 18h2" />
+                          </svg>
+                        </span>
+                        <span class="sw-item-label">Accounting</span>
+                      </span>
+                      <svg class="sw-item-chevron" width="13" height="13" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                        <path d="M6 3.5L10.5 8L6 12.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+                      </svg>
+                    </a>
+                  </li>
+                  <li role="none">
+                    <a href="/products?search=Universal-Projects-Apps" class="sw-menu-item sw-cat-link" role="menuitem">
+                      <span class="sw-item-left">
+                        <span class="sw-cat-ico" aria-hidden="true">
+                          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="3" y="4" width="18" height="16" rx="2" />
+                            <path d="M8 9h8M8 13h5M8 17h3" />
+                          </svg>
+                        </span>
+                        <span class="sw-item-label">Project Management</span>
+                      </span>
+                      <svg class="sw-item-chevron" width="13" height="13" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                        <path d="M6 3.5L10.5 8L6 12.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+                      </svg>
+                    </a>
+                  </li>
+                  <li role="none">
+                    <a href="/products?brand=Wasla+Soft" class="sw-menu-item sw-cat-link" role="menuitem">
+                      <span class="sw-item-left">
+                        <span class="sw-cat-ico" aria-hidden="true">
+                          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="3" y="4" width="18" height="12" rx="2" />
+                            <path d="M7 20h10M12 16v4" />
+                          </svg>
+                        </span>
+                        <span class="sw-item-label">POS &amp; Retail</span>
+                      </span>
+                      <svg class="sw-item-chevron" width="13" height="13" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                        <path d="M6 3.5L10.5 8L6 12.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+                      </svg>
+                    </a>
+                  </li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="sw-mega-footer">
+              <span class="sw-footer-hint">Authorized enterprise software &amp; cloud suites</span>
+              <a href="/products" class="sw-explore-all-link" id="swExploreAll" role="menuitem">
+                <span>Explore All Software</span>
+                <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <path d="M3 8H13M13 8L9 4M13 8L9 12" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </a>
+            </div>
+
+            <!-- Dynamic Brand Submenu Flyout -->
+            <div class="sw-brand-submenu" id="swBrandSubmenu" role="menu" aria-label="Brand solutions">
+              <div class="sw-sub-header">
+                <span class="sw-sub-title" id="swSubTitle">Microsoft</span>
+                <span class="sw-sub-tag" id="swSubTag">Productivity</span>
+              </div>
+              <ul class="sw-sub-list" id="swSubList" role="none"></ul>
+            </div>
+          </div>
+        </li>
+
+        <li class="nav-item has-dropdown" role="none">
+          <button
+            type="button"
+            class="nav-link nav-dropdown-trigger"
+            aria-expanded="false"
+            aria-haspopup="true"
+            data-dropdown="collaboration"
+          >
+            <span>Email &amp; Collaboration</span>
+            <svg class="chevron-icon" width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true">
+              <path d="M3 4.5L6 7.5L9 4.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </button>
+          <div class="nav-dropdown-panel" id="dropdown-collaboration" role="menu">
+            <a href="/products?search=Universal-Email-Collab&amp;brand=Google+Workspace" class="dropdown-link" role="menuitem">
+              <span class="dropdown-title">Google Workspace</span>
+              <span class="dropdown-desc">Gmail, Drive, Docs &amp; Meet for teams</span>
+            </a>
+            <a href="/products?search=Universal-Email-Collab&amp;brand=Microsoft" class="dropdown-link" role="menuitem">
+              <span class="dropdown-title">Microsoft 365</span>
+              <span class="dropdown-desc">Word, Excel, PPT, Teams &amp; Exchange</span>
+            </a>
+            <a href="/products?search=Universal-Email-Collab&amp;brand=Zoho" class="dropdown-link" role="menuitem">
+              <span class="dropdown-title">Zoho Workplace</span>
+              <span class="dropdown-desc">Unified business mail &amp; team chat</span>
+            </a>
+          </div>
+        </li>
+
+        <li class="nav-item has-dropdown" role="none">
+          <button
+            type="button"
+            class="nav-link nav-dropdown-trigger"
+            aria-expanded="false"
+            aria-haspopup="true"
+            data-dropdown="hardware"
+          >
+            <span>Hardware</span>
+            <svg class="chevron-icon" width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true">
+              <path d="M3 4.5L6 7.5L9 4.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </button>
+          <div class="nav-dropdown-panel" id="dropdown-hardware" role="menu">
+            <a href="/products?category=electronics" class="dropdown-link" role="menuitem">
+              <span class="dropdown-title">VoIP &amp; Gateways</span>
+              <span class="dropdown-desc">Dinstar IP phones &amp; enterprise PBX</span>
+            </a>
+            <a href="/products?category=electronics" class="dropdown-link" role="menuitem">
+              <span class="dropdown-title">Servers &amp; Storage</span>
+              <span class="dropdown-desc">Rack servers, NAS &amp; datacenter gear</span>
+            </a>
+            <a href="/products?category=electronics" class="dropdown-link" role="menuitem">
+              <span class="dropdown-title">POS Terminals</span>
+              <span class="dropdown-desc">Touch POS hardware, scanners &amp; printers</span>
+            </a>
+          </div>
+        </li>
+
+        <li class="nav-item" role="none">
+          <a href="index.html#trending" class="nav-link" role="menuitem">
+            Deals &amp; Offers
+          </a>
+        </li>
+      </ul>
+
+      <!-- Right: Utility Controls -->
+      <div class="nav-utilities">
+        <div class="nav-divider" aria-hidden="true"></div>
+
+        <!-- Country Selector -->
+        <div class="utility-dropdown-wrap">
+          <button
+            type="button"
+            class="utility-select-btn"
+            id="countryBtn"
+            aria-expanded="false"
+            aria-label="Select country"
+          >
+            <span class="flag-icon" id="selectedFlag" aria-hidden="true">
+              <svg width="18" height="13" viewBox="0 0 18 13" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect width="18" height="13" rx="2" fill="#FFFFFF" />
+                <rect width="18" height="4.33" rx="1" fill="#FF9933" />
+                <rect y="8.67" width="18" height="4.33" rx="1" fill="#138808" />
+                <circle cx="9" cy="6.5" r="1.5" stroke="#000080" stroke-width="0.6" />
+                <circle cx="9" cy="6.5" r="0.35" fill="#000080" />
+              </svg>
+            </span>
+            <span id="selectedCountry">India</span>
+            <svg class="chevron-icon" width="11" height="11" viewBox="0 0 12 12" fill="none" aria-hidden="true">
+              <path d="M3 4.5L6 7.5L9 4.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </button>
+          <div class="utility-menu" id="countryMenu" role="menu">
+            <button type="button" class="utility-option is-selected" data-country="India" data-currency="INR (₹)">India (INR)</button>
+            <button type="button" class="utility-option" data-country="UAE" data-currency="AED">UAE (AED)</button>
+            <button type="button" class="utility-option" data-country="Oman" data-currency="OMR">Oman (OMR)</button>
+            <button type="button" class="utility-option" data-country="Global" data-currency="USD ($)">Global (USD)</button>
+          </div>
+        </div>
+
+        <!-- Currency Selector -->
+        <div class="utility-dropdown-wrap">
+          <button
+            type="button"
+            class="utility-select-btn"
+            id="currencyBtn"
+            aria-expanded="false"
+            aria-label="Select currency"
+          >
+            <span id="selectedCurrency">INR (₹)</span>
+            <svg class="chevron-icon" width="11" height="11" viewBox="0 0 12 12" fill="none" aria-hidden="true">
+              <path d="M3 4.5L6 7.5L9 4.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </button>
+          <div class="utility-menu" id="currencyMenu" role="menu">
+            <button type="button" class="utility-option is-selected" data-currency="INR (₹)">INR (₹)</button>
+            <button type="button" class="utility-option" data-currency="AED">AED (د.إ)</button>
+            <button type="button" class="utility-option" data-currency="OMR">OMR (ر.ع.)</button>
+            <button type="button" class="utility-option" data-currency="USD ($)">USD ($)</button>
+            <button type="button" class="utility-option" data-currency="EUR (€)">EUR (€)</button>
+          </div>
+        </div>
+
+        <!-- Search Button -->
+        <button type="button" class="icon-circle-btn" id="searchTrigger" aria-label="Search solutions">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2" />
+            <path d="M20 20L16.5 16.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+          </svg>
+        </button>
+
+        <!-- Cart Button -->
+        <button type="button" class="icon-circle-btn cart-btn" id="cartTrigger" aria-label="Shopping cart">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path
+              d="M3 4H5.2L7.4 14.5C7.6 15.4 8.4 16 9.3 16H17.8C18.7 16 19.4 15.4 19.7 14.6L21.2 8.5H6.2"
+              stroke="currentColor"
+              stroke-width="1.9"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            />
+            <circle cx="9.5" cy="19.8" r="1.4" fill="currentColor" />
+            <circle cx="17.5" cy="19.8" r="1.4" fill="currentColor" />
+          </svg>
+          <span class="cart-badge" id="cartBadge">0</span>
+        </button>
+
+        <!-- Sign In Button -->
+        <button type="button" class="signin-btn" id="signInTrigger">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <circle cx="12" cy="8" r="4" stroke="currentColor" stroke-width="1.9" />
+            <path d="M5 20C5.8 16.6 8.6 14.5 12 14.5C15.4 14.5 18.2 16.6 19 20" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" />
+          </svg>
+          <span>Sign In</span>
+        </button>
+
+        <!-- Mobile Menu Toggle -->
+        <button
+          type="button"
+          class="mobile-menu-toggle"
+          id="mobileMenuBtn"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </nav>
+
+    <!-- Mobile Drawer -->
+    <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+      <a href="index.html" class="mobile-link">Home</a>
+      <div class="mobile-sw-acc" id="mobileSoftwareAcc">
+        <button
+          type="button"
+          class="mobile-sw-trigger"
+          id="mobileSoftwareTrigger"
+          aria-expanded="false"
+          aria-controls="mobileSoftwarePanel"
+        >
+          <span>Software Solutions</span>
+          <svg class="mobile-sw-chev" width="14" height="14" viewBox="0 0 12 12" fill="none" aria-hidden="true">
+            <path d="M2.5 4.5L6 8L9.5 4.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </button>
+        <div class="mobile-sw-panel" id="mobileSoftwarePanel">
+          <div class="mobile-sw-panel-inner">
+            <div class="mobile-sw-body">
+              <div class="mobile-sw-group">
+                <div class="mobile-sw-group-title">Popular Brands</div>
+                <a href="/products?brand=Microsoft" class="mobile-sw-link">Microsoft</a>
+                <a href="/products?brand=Google+Workspace" class="mobile-sw-link">Google</a>
+                <a href="/products?brand=Zoho" class="mobile-sw-link">Zoho</a>
+                <a href="/products?brand=Odoo" class="mobile-sw-link">Odoo</a>
+                <a href="/products?brand=Tally" class="mobile-sw-link">Tally</a>
+                <a href="/products?brand=Wasla+Soft" class="mobile-sw-link">WaslaSoft</a>
+              </div>
+              <div class="mobile-sw-group">
+                <div class="mobile-sw-group-title">Solutions</div>
+                <a href="/products?search=Universal-Sales-CRM" class="mobile-sw-link">CRM</a>
+                <a href="/products?search=Universal-Finance-ERP" class="mobile-sw-link">ERP</a>
+                <a href="/products?search=Universal-HR-People" class="mobile-sw-link">HR &amp; Payroll</a>
+                <a href="/products?search=Universal-Finance-ERP" class="mobile-sw-link">Accounting</a>
+                <a href="/products?search=Universal-Projects-Apps" class="mobile-sw-link">Project Management</a>
+                <a href="/products?brand=Wasla+Soft" class="mobile-sw-link">POS &amp; Retail</a>
+              </div>
+              <a href="/products" class="mobile-sw-explore">Explore All Software &rarr;</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <a href="/products?search=Universal-Email-Collab" class="mobile-link">Email &amp; Collaboration</a>
+      <a href="/products?category=electronics" class="mobile-link">Hardware</a>
+      <a href="index.html#trending" class="mobile-link">Deals &amp; Offers</a>
+      <div class="mobile-drawer-footer">
+        <button type="button" class="btn-primary mobile-signin-btn" id="mobileSignInBtn">Sign In</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- =========================================================
+       MAIN PRODUCT LISTING EXPERIENCE
+  ========================================================== -->
+  <main class="pl-main">
+    <div class="pl-container">
+      <!-- 1. Breadcrumb -->
+      <nav class="pl-breadcrumb" aria-label="Breadcrumb">
+        <a href="index.html">Home</a>
+        <span class="pl-bc-sep" aria-hidden="true">&rsaquo;</span>
+        <span class="pl-bc-active" aria-current="page">Software Solutions</span>
+      </nav>
+
+      <!-- 2. Listing Header -->
+      <header class="pl-listing-header" id="plListingHeader">
+        <div class="pl-title-group">
+          <h1 class="pl-page-title">
+            All <span class="pl-title-pink">Products</span>
+          </h1>
+          <p class="pl-result-count" id="plResultCount">Loading products...</p>
+        </div>
+
+        <div class="pl-header-actions">
+          <button
+            type="button"
+            class="pl-mobile-filter-btn"
+            id="plMobileFilterBtn"
+            aria-expanded="false"
+            aria-controls="plSidebar"
+          >
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="4" y1="21" x2="4" y2="14" />
+              <line x1="4" y1="10" x2="4" y2="3" />
+              <line x1="12" y1="21" x2="12" y2="12" />
+              <line x1="12" y1="8" x2="12" y2="3" />
+              <line x1="20" y1="21" x2="20" y2="16" />
+              <line x1="20" y1="12" x2="20" y2="3" />
+              <line x1="1" y1="14" x2="7" y2="14" />
+              <line x1="9" y1="8" x2="15" y2="8" />
+              <line x1="17" y1="16" x2="23" y2="16" />
+            </svg>
+            <span>Filters</span>
+            <span class="pl-filter-badge" id="plActiveFilterCount" hidden>0</span>
+          </button>
+
+          <div class="pl-sort-wrap">
+            <label for="plSortSelect" class="pl-sort-label">Sort by:</label>
+            <select id="plSortSelect" class="pl-sort-select" aria-label="Sort products">
+              <option value="recommended">Recommended</option>
+              <option value="price_asc">Price: Low to High</option>
+              <option value="price_desc">Price: High to Low</option>
+              <option value="name_asc">Name: A to Z</option>
+              <option value="name_desc">Name: Z to A</option>
+              <option value="newest">Newest Products</option>
+            </select>
+          </div>
+        </div>
+      </header>
+
+      <!-- 3. Two-Column Layout -->
+      <div class="pl-layout">
+        <div class="pl-sidebar-backdrop" id="plSidebarBackdrop"></div>
+
+        <!-- Left Filter Sidebar (Sticky Desktop / Drawer Mobile) -->
+        <aside class="pl-sidebar" id="plSidebar" aria-label="Product filters">
+          <div class="pl-sidebar-drawer-header">
+            <span class="pl-drawer-title">Filter Products</span>
+            <button type="button" class="pl-drawer-close" id="plSidebarCloseBtn" aria-label="Close filters">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+                <path d="M6 6L18 18M18 6L6 18" />
+              </svg>
+            </button>
+          </div>
+
+          <!-- Price Range Card -->
+          <div class="pl-filter-card">
+            <div class="pl-filter-heading">
+              <span>Price Range</span>
+            </div>
+
+            <div class="pl-price-inputs">
+              <div class="pl-price-field">
+                <label for="plPriceMinInput">Min</label>
+                <div class="pl-input-prefix">
+                  <span id="plPriceMinPrefix">INR</span>
+                  <input type="number" id="plPriceMinInput" min="0" step="1" aria-label="Minimum price" />
+                </div>
+              </div>
+              <div class="pl-price-field">
+                <label for="plPriceMaxInput">Max</label>
+                <div class="pl-input-prefix">
+                  <span id="plPriceMaxPrefix">INR</span>
+                  <input type="number" id="plPriceMaxInput" min="0" step="1" aria-label="Maximum price" />
+                </div>
+              </div>
+            </div>
+
+            <div class="pl-range-wrap">
+              <div class="pl-range-track">
+                <div class="pl-range-fill" id="plRangeFill"></div>
+              </div>
+              <input type="range" id="plRangeMin" class="pl-range-input" min="0" max="15000" value="0" aria-label="Minimum price slider" />
+              <input type="range" id="plRangeMax" class="pl-range-input" min="0" max="15000" value="15000" aria-label="Maximum price slider" />
+            </div>
+            <div class="pl-range-bounds">
+              <span id="plRangeMinLabel">0</span>
+              <span id="plRangeMaxLabel">15,000+</span>
+            </div>
+
+            <button type="button" class="pl-apply-price-btn" id="plApplyPriceBtn">
+              Apply Price Range
+            </button>
+          </div>
+
+          <!-- Brand Filter Card -->
+          <div class="pl-filter-card">
+            <div class="pl-filter-heading">
+              <span>Brands</span>
+            </div>
+
+            <div class="pl-brand-search-wrap">
+              <svg class="pl-brand-search-ico" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <circle cx="11" cy="11" r="7" />
+                <path d="M20 20L16.5 16.5" stroke-linecap="round" />
+              </svg>
+              <input
+                type="search"
+                id="plBrandSearch"
+                class="pl-brand-search"
+                placeholder="Search brands..."
+                aria-label="Search brands"
+                autocomplete="off"
+              />
+            </div>
+
+            <ul class="pl-brand-list" id="plBrandList" role="group" aria-label="Filter by brand"></ul>
+          </div>
+
+          <button type="button" class="pl-reset-btn" id="plResetFiltersBtn">
+            Reset Filters
+          </button>
+        </aside>
+
+        <!-- Right Content Area -->
+        <section class="pl-content" aria-label="Software and IT products catalogue">
+          <!-- Category Tabs + Grid / List Toggle -->
+          <div class="pl-toolbar">
+            <nav class="pl-category-tabs" id="plCategoryTabs" aria-label="Product categories"></nav>
+
+            <div class="pl-view-controls" role="group" aria-label="Layout view switch">
+              <button
+                type="button"
+                class="pl-view-btn is-active"
+                id="plViewGridBtn"
+                aria-label="Grid view"
+                aria-pressed="true"
+                title="Grid view"
+              >
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="3" y="3" width="7" height="7" rx="1.5" />
+                  <rect x="14" y="3" width="7" height="7" rx="1.5" />
+                  <rect x="3" y="14" width="7" height="7" rx="1.5" />
+                  <rect x="14" y="14" width="7" height="7" rx="1.5" />
+                </svg>
+              </button>
+              <button
+                type="button"
+                class="pl-view-btn"
+                id="plViewListBtn"
+                aria-label="List view"
+                aria-pressed="false"
+                title="List view"
+              >
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="8" y1="6" x2="21" y2="6" />
+                  <line x1="8" y1="12" x2="21" y2="12" />
+                  <line x1="8" y1="18" x2="21" y2="18" />
+                  <line x1="3" y1="6" x2="3.01" y2="6" />
+                  <line x1="3" y1="12" x2="3.01" y2="12" />
+                  <line x1="3" y1="18" x2="3.01" y2="18" />
+                </svg>
+              </button>
+            </div>
+          </div>
+
+          <div class="pl-active-query-bar" id="plActiveQueryBar" hidden>
+            <span id="plActiveQueryText"></span>
+            <button type="button" class="pl-clear-query-btn" id="plClearQueryBtn">Clear Search</button>
+          </div>
+
+          <!-- Product Grid -->
+          <div class="pl-grid" id="plProductGrid" role="region" aria-live="polite" aria-label="Product results"></div>
+
+          <!-- Pagination -->
+          <nav class="pl-pagination" id="plPagination" aria-label="Pagination"></nav>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <!-- =========================================================
+       SHARED ENTERPRISE WEBSITE FOOTER (#080808)
+  ========================================================== -->
+  <footer class="tsf-footer" aria-label="TechnoStore360 footer">
+    <div class="tsf-main">
+      <div class="tsf-container">
+        <div class="tsf-grid">
+          <div class="tsf-col">
+            <a href="index.html" class="tsf-brand" aria-label="TechnoStore360 Home">
+              <span class="tsf-wordmark-top">TECHNO</span>
+              <span class="tsf-wordmark-bottom">
+                <span class="tsf-store">STORE</span><span class="tsf-360">360</span>
+              </span>
+            </a>
+            <p class="tsf-tagline">Empowering Diversity in Tech</p>
+            <div class="tsf-info-list">
+              <div class="tsf-info-item">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+                <a href="mailto:sales@technostore360.com" class="tsf-email-link">sales@technostore360.com</a>
+              </div>
+              <div class="tsf-info-item">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+                <span>Kinfra Tech Park, Kakkanchery, Kerala, India</span>
+              </div>
+            </div>
+            <div class="tsf-socials" aria-label="Social media links">
+              <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="tsf-social-btn" aria-label="Instagram">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+              </a>
+              <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" class="tsf-social-btn" aria-label="Twitter">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4l11.733 16h4.267l-11.733 -16zM4 20l6.768 -6.768m2.46 -2.46l6.772 -6.772"/></svg>
+              </a>
+              <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" class="tsf-social-btn" aria-label="Facebook">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+              </a>
+              <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="tsf-social-btn" aria-label="LinkedIn">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+              </a>
+            </div>
+          </div>
+
+          <div class="tsf-col">
+            <h3 class="tsf-col-title">Solutions &amp; Brands</h3>
+            <ul class="tsf-links">
+              <li><a href="/products?brand=Google+Workspace" class="tsf-link">Google Workspace</a></li>
+              <li><a href="/products?brand=Microsoft" class="tsf-link">Microsoft 365</a></li>
+              <li><a href="/products?brand=Zoho" class="tsf-link">Zoho</a></li>
+              <li><a href="/products?brand=Odoo" class="tsf-link">Odoo</a></li>
+              <li><a href="/products?brand=Wasla+Soft" class="tsf-link">WaslaSoft ERP</a></li>
+              <li><a href="case-studies.html?category=School+Management+System" class="tsf-link">School Management System</a></li>
+              <li><a href="/products?brand=Wasla+Soft" class="tsf-link">AutoWasla Garage Software</a></li>
+              <li><a href="/products?brand=Wasla+Soft" class="tsf-link">POS System Oman</a></li>
+              <li><a href="/products?brand=Microsoft" class="tsf-link">Microsoft 365 Oman</a></li>
+              <li><a href="case-studies.html?category=Biometric+Attendance+%26+Access+Control" class="tsf-link">Biometric Attendance Oman</a></li>
+              <li><a href="/products?search=Universal-HR-People" class="tsf-link">HR &amp; Payroll Software Oman</a></li>
+              <li><a href="/products?search=Universal-HR-People" class="tsf-link">HR &amp; Payroll Software</a></li>
+            </ul>
+          </div>
+
+          <div class="tsf-col">
+            <h3 class="tsf-col-title">Business</h3>
+            <ul class="tsf-links">
+              <li><a href="index.html#partner-program" class="tsf-link">Become a Reseller</a></li>
+              <li><a href="index.html#partner-program" class="tsf-link">Affiliate Program</a></li>
+              <li><a href="index.html#stack-recommendations" class="tsf-link">List your Product</a></li>
+              <li>
+                <span class="tsf-auth-pair">
+                  <a href="#sign-up" class="tsf-link" onclick="document.getElementById('signInTrigger')?.click(); return false;">Sign up</a>
+                  <span>|</span>
+                  <a href="#sign-in" class="tsf-link" onclick="document.getElementById('signInTrigger')?.click(); return false;">Sign in</a>
+                </span>
+              </li>
+              <li><a href="mailto:sales@technostore360.com" class="tsf-link">Advertise with Us</a></li>
+            </ul>
+          </div>
+
+          <div class="tsf-col">
+            <h3 class="tsf-col-title">About</h3>
+            <ul class="tsf-links">
+              <li><a href="index.html#why-technostore" class="tsf-link">About TechnoStore360</a></li>
+              <li><a href="case-studies.html" class="tsf-link">Blog</a></li>
+              <li><a href="case-studies.html" class="tsf-link">News</a></li>
+              <li><a href="case-studies.html" class="tsf-link">Case Studies</a></li>
+              <li><a href="mailto:sales@technostore360.com" class="tsf-link">Contact Support</a></li>
+              <li><a href="index.html#faq" class="tsf-link">Return and Refund Policy</a></li>
+              <li><a href="index.html#faq" class="tsf-link">Privacy Policy</a></li>
+              <li><a href="index.html#faq" class="tsf-link">Terms of Use</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="tsf-offices-band">
+      <div class="tsf-container">
+        <div class="tsf-offices-grid">
+          <div class="tsf-office-card">
+            <span class="tsf-office-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+            </span>
+            <div class="tsf-office-body">
+              <span class="tsf-office-country">India</span>
+              <div class="tsf-office-phones">
+                <a href="tel:+919633706212" class="tsf-phone-link">+91 96337 06212</a>
+              </div>
+              <p class="tsf-office-address">Kinfra Tech Park, Kakkanchery, Kerala</p>
+            </div>
+          </div>
+
+          <div class="tsf-office-card">
+            <span class="tsf-office-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M9 22v-4h6v4M8 6h.01M16 6h.01M12 6h.01M12 10h.01M12 14h.01M16 10h.01M16 14h.01M8 10h.01M8 14h.01"/></svg>
+            </span>
+            <div class="tsf-office-body">
+              <span class="tsf-office-country">UAE</span>
+              <div class="tsf-office-phones">
+                <a href="tel:+971544055999" class="tsf-phone-link">+971 54 405 5999</a>
+              </div>
+              <p class="tsf-office-address">Latifa Tower, 17th Floor, Sheikh Zayed Road, Dubai</p>
+            </div>
+          </div>
+
+          <div class="tsf-office-card">
+            <span class="tsf-office-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+            </span>
+            <div class="tsf-office-body">
+              <span class="tsf-office-country">Oman</span>
+              <div class="tsf-office-phones">
+                <a href="tel:+96897562244" class="tsf-phone-link">+968 9756 2244</a>
+                <span class="tsf-phone-sep">/</span>
+                <a href="tel:+96897197105" class="tsf-phone-link">+968 9719 7105</a>
+              </div>
+              <p class="tsf-office-address">2nd Floor, Tamimah Building, Al Wattayah, Muscat</p>
+            </div>
+          </div>
+
+          <div class="tsf-office-card">
+            <span class="tsf-office-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M9 22v-4h6v4M8 6h.01M16 6h.01M12 6h.01M12 10h.01M12 14h.01M16 10h.01M16 14h.01M8 10h.01M8 14h.01"/></svg>
+            </span>
+            <div class="tsf-office-body">
+              <span class="tsf-office-country">United Kingdom</span>
+              <div class="tsf-office-phones">
+                <a href="tel:+447892929280" class="tsf-phone-link">+44 7892 929280</a>
+              </div>
+              <p class="tsf-office-address">126 East Ferry Road, Canary Wharf, E14 9FP, London</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="tsf-trust-band">
+      <div class="tsf-container">
+        <div class="tsf-trust-grid">
+          <div class="tsf-trust-pill">
+            <span class="tsf-trust-icon tsf-ico-blue" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.5l7.5 3v6c0 5-3.2 8.8-7.5 10.5C7.7 20.3 4.5 16.5 4.5 11.5v-6L12 2.5Z"/><path d="m9 12 2 2 4-4"/></svg>
+            </span>
+            <span>Authorized Cloud Partner: Microsoft · Zoho · Odoo</span>
+          </div>
+
+          <div class="tsf-trust-pill">
+            <span class="tsf-trust-icon tsf-ico-green" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="10" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+            </span>
+            <span>256-Bit SSL Encrypted Checkout</span>
+          </div>
+
+          <div class="tsf-trust-pill">
+            <span class="tsf-trust-icon tsf-ico-amber" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z"/><path d="M14 2v6h6M9 15l2 2 4-4"/></svg>
+            </span>
+            <span>GST &amp; VAT Compliant Regional Invoicing</span>
+          </div>
+
+          <div class="tsf-trust-pill">
+            <span class="tsf-trust-icon tsf-ico-pink" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L3 7l9 5 9-5-9-5Z"/><path d="M3 12l9 5 9-5"/><path d="M3 17l9 5 9-5"/></svg>
+            </span>
+            <span>A Febno Technologies Enterprise Platform</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="tsf-bottom-band">
+      <div class="tsf-container">
+        <p class="tsf-copyright">&copy; 2026 TechnoStore360. Empowering Diversity in Tech. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =========================================================
+       INTERACTIVE MODALS (PRODUCT PREVIEW / SEARCH / SIGN IN)
+  ========================================================== -->
+  <div class="modal-backdrop" id="modalBackdrop" hidden>
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button type="button" class="modal-close" id="modalClose" aria-label="Close dialog">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+          <path d="M6 6L18 18M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+        </svg>
+      </button>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <script src="script.js?v=4"></script>
+  <script src="products-catalog.js"></script>
+  <script src="products.js"></script>
+  <script src="software-menu.js"></script>
+</body>
+</html>

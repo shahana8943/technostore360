@@ -1,0 +1,361 @@
+/* ==========================================================================
+   TECHNOSTORE360 — WHY BUY THROUGH TECHNOSTORE360 COMPARISON SECTION
+   Minimal, flat enterprise table matching reference + narrow centered container
+   ========================================================================== */
+
+.wc-section {
+  position: relative;
+  width: 100%;
+  padding: 76px 0 92px;
+  background: #FFFFFF;
+  border-top: 1px solid #E5E7EB;
+}
+
+.wc-bg {
+  display: none;
+}
+
+/* Reduced container width (~12% narrower than 93%/1700px -> centered 82%, max 1540px) */
+.wc-container {
+  width: 82%;
+  max-width: 1540px;
+  margin: 0 auto;
+}
+
+/* ==========================================================================
+   1. CENTERED SECTION HEADING & SUBTITLE (UNCHANGED CONTENT)
+   ========================================================================== */
+.wc-header {
+  text-align: center;
+  max-width: 820px;
+  margin: 0 auto 44px;
+}
+
+.wc-heading {
+  position: relative;
+  display: inline-block;
+  font-family: var(--font-display, 'Plus Jakarta Sans', sans-serif);
+  font-size: clamp(2.15rem, 3.05vw, 2.85rem);
+  font-weight: 800;
+  line-height: 1.15;
+  letter-spacing: -0.025em;
+  margin-bottom: 14px;
+  padding-bottom: 14px;
+  opacity: 0;
+  transform: translateY(12px);
+  transition: opacity 0.55s ease, transform 0.55s ease;
+}
+
+.wc-section.is-visible .wc-heading {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.wc-heading-navy {
+  color: #102B50;
+}
+
+.wc-heading-pink {
+  color: #E50070;
+}
+
+.wc-heading-underline {
+  position: absolute;
+  left: 50%;
+  bottom: 0;
+  width: 104px;
+  height: 3.5px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #102B50 0%, #E50070 100%);
+  transform: translateX(-50%) scaleX(0);
+  transform-origin: center;
+  opacity: 0;
+  transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1) 0.1s, opacity 0.45s ease 0.1s;
+}
+
+.wc-section.is-visible .wc-heading-underline {
+  transform: translateX(-50%) scaleX(1);
+  opacity: 1;
+}
+
+.wc-description {
+  font-size: clamp(1rem, 1.2vw, 1.15rem);
+  line-height: 1.6;
+  color: #526078;
+  opacity: 0;
+  transform: translateY(10px);
+  transition: opacity 0.55s ease 0.08s, transform 0.55s ease 0.08s;
+}
+
+.wc-section.is-visible .wc-description {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ==========================================================================
+   2. MINIMAL FLAT COMPARISON TABLE (18-20PX CORNERS, LIGHT BORDER)
+   ========================================================================== */
+.wc-table-shell {
+  border-radius: 20px;
+  background: #FFFFFF;
+  border: 1px solid #E5E7EB;
+  box-shadow: 0 4px 18px rgba(16, 43, 80, 0.04);
+  overflow: hidden;
+  opacity: 0;
+  transform: translateY(14px);
+  transition: opacity 0.6s ease 0.12s, transform 0.6s ease 0.12s;
+}
+
+.wc-section.is-visible .wc-table-shell {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.wc-scroll {
+  width: 100%;
+  overflow-x: auto;
+  overflow-y: visible;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(229, 0, 112, 0.3) transparent;
+}
+
+.wc-scroll::-webkit-scrollbar {
+  height: 5px;
+}
+
+.wc-scroll::-webkit-scrollbar-thumb {
+  background: rgba(229, 0, 112, 0.3);
+  border-radius: 999px;
+}
+
+.wc-table {
+  width: 100%;
+  table-layout: fixed;
+  border-collapse: separate;
+  border-spacing: 0;
+  background: #FFFFFF;
+}
+
+/* Exact 35% / 22% / 21% / 22% distribution */
+.wc-col-cap-w { width: 35%; }
+.wc-col-ts-w { width: 22%; }
+.wc-col-brand-w { width: 21%; }
+.wc-col-reseller-w { width: 22%; }
+
+/* ==========================================================================
+   3. LEFT-ALIGNED HEADERS (LIGHT GREY #F7F8FA & SOFT PINK #FFF5F9)
+   ========================================================================== */
+.wc-table thead th {
+  font-family: var(--font-display, 'Plus Jakarta Sans', sans-serif);
+  font-size: 16.5px;
+  font-weight: 700;
+  text-align: left;
+  padding: 20px 28px;
+  vertical-align: middle;
+  border-bottom: 1px solid #E5E7EB;
+  background: #F7F8FA;
+  color: #102B50;
+}
+
+.wc-table thead th.wc-th-ts {
+  background: #FFF5F9;
+  color: #E50070;
+}
+
+/* ==========================================================================
+   4. ROWS & LEFT-ALIGNED VALUES (65-75PX HEIGHT)
+   ========================================================================== */
+.wc-table tbody td {
+  height: 70px;
+  padding: 16px 28px;
+  text-align: left;
+  vertical-align: middle;
+  border-bottom: 1px solid #E5E7EB;
+  background: #FFFFFF;
+  transition: background-color 0.25s ease;
+}
+
+.wc-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.wc-table tbody td.wc-cell-cap {
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 1.45;
+  color: #102B50;
+}
+
+/* Highlighted TechnoStore360 column body */
+.wc-table tbody td.wc-col-ts {
+  background: #FFF5F9;
+  border-bottom-color: rgba(229, 0, 112, 0.08);
+}
+
+/* Subtle row hover highlight */
+.wc-row:hover td:not(.wc-col-ts) {
+  background-color: #F9FAFB;
+}
+
+.wc-row:hover td.wc-col-ts {
+  background-color: #FFEBF2;
+}
+
+/* ==========================================================================
+   5. PLAIN CHECKMARKS, PARTIAL TEXT & DASHES (NO CIRCULAR BACKGROUNDS)
+   ========================================================================== */
+.wc-check-ts {
+  display: inline-flex;
+  align-items: center;
+  justify-content: flex-start;
+  color: #E50070;
+}
+
+.wc-check-navy {
+  display: inline-flex;
+  align-items: center;
+  justify-content: flex-start;
+  color: #8A94A6;
+}
+
+.wc-partial {
+  display: inline-block;
+  font-size: 16px;
+  font-weight: 400;
+  color: #6B7280;
+}
+
+.wc-dash {
+  display: inline-block;
+  font-size: 18px;
+  font-weight: 400;
+  color: #9CA3AF;
+  line-height: 1;
+}
+
+/* Mobile horizontal scroll hint (hidden on desktop) */
+.wc-scroll-hint {
+  display: none;
+}
+
+/* ==========================================================================
+   6. RESPONSIVE BREAKPOINTS (TABLET & MOBILE)
+   ========================================================================== */
+@media (max-width: 1120px) {
+  .wc-container {
+    width: 90%;
+  }
+
+  .wc-table thead th {
+    padding: 18px 20px;
+    font-size: 15.5px;
+  }
+
+  .wc-table tbody td {
+    padding: 14px 20px;
+    height: 66px;
+  }
+
+  .wc-table tbody td.wc-cell-cap,
+  .wc-partial {
+    font-size: 15px;
+  }
+}
+
+@media (max-width: 720px) {
+  .wc-section {
+    padding: 52px 0 64px;
+  }
+
+  .wc-container {
+    width: calc(100% - 28px);
+  }
+
+  .wc-header {
+    margin-bottom: 28px;
+  }
+
+  .wc-table-shell {
+    border-radius: 18px;
+  }
+
+  .wc-table {
+    min-width: 670px;
+  }
+
+  .wc-col-cap-w { width: 175px; }
+  .wc-col-ts-w { width: 165px; }
+  .wc-col-brand-w { width: 165px; }
+  .wc-col-reseller-w { width: 165px; }
+
+  .wc-table thead th,
+  .wc-table tbody td {
+    padding: 14px 16px;
+  }
+
+  .wc-table tbody td.wc-cell-cap {
+    font-size: 14px;
+    padding: 14px;
+  }
+
+  .wc-th-cap,
+  .wc-cell-cap {
+    position: sticky;
+    left: 0;
+    z-index: 2;
+    box-shadow: 4px 0 10px -6px rgba(16, 43, 80, 0.08);
+  }
+
+  .wc-th-cap {
+    background: #F7F8FA;
+    z-index: 3;
+  }
+
+  .wc-cell-cap {
+    background: #FFFFFF;
+  }
+
+  .wc-row:hover td.wc-cell-cap {
+    background-color: #F9FAFB;
+  }
+
+  .wc-scroll-hint {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 10px 8px 12px;
+    border-top: 1px solid #E5E7EB;
+    background: #FFFFFF;
+    font-size: 12.5px;
+    font-weight: 600;
+    color: #6B7280;
+  }
+
+  .wc-scroll-track {
+    width: 56px;
+    height: 4px;
+    border-radius: 999px;
+    background: #E5E7EB;
+    overflow: hidden;
+  }
+
+  .wc-scroll-thumb {
+    width: 45%;
+    height: 100%;
+    border-radius: 999px;
+    background: #E50070;
+    transition: transform 0.12s linear;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .wc-heading,
+  .wc-heading-underline,
+  .wc-description,
+  .wc-table-shell {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+}

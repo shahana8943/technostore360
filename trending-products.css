@@ -1,0 +1,694 @@
+/* ==========================================================================
+   TECHNOSTORE360 — TOP TRENDING PRODUCTS SHOWCASE (ISOLATED COMPONENT)
+   Prefix: .tp-* (zero conflicts with hero or trusted-brands styles)
+   ========================================================================== */
+
+.tp-section {
+  position: relative;
+  width: 100%;
+  padding: 64px 0 72px;
+  background: linear-gradient(180deg, #F5F7FA 0%, #FFFFFF 34%, #F8FBFF 78%, #FFFFFF 100%);
+  border-top: 1px solid rgba(229, 234, 242, 0.85);
+  overflow: hidden;
+  isolation: isolate;
+}
+
+.tp-bg {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+  overflow: hidden;
+}
+
+.tp-bg-glow-left {
+  position: absolute;
+  width: 580px;
+  height: 440px;
+  top: 4%;
+  left: -6%;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(229, 0, 112, 0.04) 0%, rgba(229, 0, 112, 0) 70%);
+  filter: blur(75px);
+}
+
+.tp-bg-glow-right {
+  position: absolute;
+  width: 640px;
+  height: 480px;
+  bottom: -4%;
+  right: -6%;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(85, 197, 217, 0.1) 0%, rgba(237, 246, 252, 0) 70%);
+  filter: blur(75px);
+}
+
+/* Expanded container (~90% of viewport width) */
+.tp-container {
+  position: relative;
+  z-index: 1;
+  width: 90%;
+  max-width: 1680px;
+  margin: 0 auto;
+}
+
+/* ==========================================================================
+   CENTERED HEADER & SEPARATE CAROUSEL CONTROLS
+   ========================================================================== */
+.tp-header-wrap {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 36px;
+}
+
+.tp-header {
+  text-align: center;
+  max-width: 760px;
+  margin: 0 auto;
+}
+
+.tp-title {
+  position: relative;
+  display: inline-block;
+  font-family: var(--font-display, 'Plus Jakarta Sans', sans-serif);
+  font-size: clamp(2rem, 2.8vw, 2.75rem);
+  font-weight: 800;
+  line-height: 1.15;
+  letter-spacing: -0.025em;
+  margin-bottom: 14px;
+  padding-bottom: 14px;
+}
+
+.tp-title-navy {
+  color: #102B50;
+}
+
+.tp-title-pink {
+  background: linear-gradient(135deg, #E50070 0%, #F22B87 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Centered pink gradient underline animating outward */
+.tp-title-accent {
+  position: absolute;
+  left: 50%;
+  bottom: 0;
+  width: 112px;
+  height: 3.5px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, rgba(229, 0, 112, 0.25) 0%, #E50070 50%, #F22B87 100%);
+  transform: translateX(-50%) scaleX(0);
+  transform-origin: center;
+  opacity: 0;
+  transition: transform 0.75s cubic-bezier(0.16, 1, 0.3, 1) 0.15s, opacity 0.55s ease 0.15s;
+}
+
+.tp-section.is-visible .tp-title-accent {
+  transform: translateX(-50%) scaleX(1);
+  opacity: 1;
+}
+
+.tp-description {
+  font-size: 16px;
+  line-height: 1.6;
+  color: #526078;
+}
+
+/* Controls positioned on the right without disturbing centered heading */
+.tp-controls {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.tp-nav-btn {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.96);
+  border: 1px solid #E5EAF2;
+  color: #102B50;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 8px 20px -8px rgba(9, 35, 68, 0.14);
+  transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.22s ease, background-color 0.22s ease, color 0.22s ease, box-shadow 0.25s ease, opacity 0.2s ease;
+}
+
+.tp-nav-btn:hover:not(:disabled) {
+  background: linear-gradient(135deg, #E50070, #F22B87);
+  border-color: transparent;
+  color: #FFFFFF;
+  transform: translateY(-2px);
+  box-shadow: 0 12px 26px -8px rgba(229, 0, 112, 0.44);
+}
+
+.tp-nav-btn:disabled {
+  opacity: 0.38;
+  cursor: not-allowed;
+}
+
+/* ==========================================================================
+   HORIZONTAL CAROUSEL VIEWPORT & TRACK (4 SPACIOUS CARDS ON DESKTOP)
+   ========================================================================== */
+.tp-carousel-viewport {
+  width: 100%;
+  overflow-x: auto;
+  overflow-y: visible;
+  scroll-behavior: smooth;
+  scroll-snap-type: x proximity;
+  scrollbar-width: none;
+  padding: 16px 6px 26px;
+  margin: -16px -6px 8px;
+  cursor: grab;
+  user-select: none;
+}
+
+.tp-carousel-viewport.is-dragging {
+  cursor: grabbing;
+  scroll-behavior: auto;
+  scroll-snap-type: none;
+}
+
+.tp-carousel-viewport::-webkit-scrollbar {
+  display: none;
+}
+
+.tp-carousel-track {
+  display: flex;
+  align-items: stretch;
+  gap: 26px;
+  perspective: 1200px;
+}
+
+/* ==========================================================================
+   SPACIOUS BUTTON-FREE PRODUCT CARD (440-480px TALL, 26px RADIUS)
+   ========================================================================== */
+.tp-card {
+  flex: 0 0 calc((100% - 78px) / 4);
+  min-width: 0;
+  min-height: 452px;
+  scroll-snap-align: start;
+  position: relative;
+  border-radius: 26px;
+  background: #FFFFFF;
+  border: 1px solid #E5EAF2;
+  box-shadow: 0 14px 36px -14px rgba(16, 43, 80, 0.1), 0 4px 14px -4px rgba(16, 43, 80, 0.04);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  cursor: pointer;
+  transform-style: preserve-3d;
+  opacity: 0;
+  transform: translateY(22px);
+  transition:
+    opacity 0.65s cubic-bezier(0.16, 1, 0.3, 1),
+    transform 0.35s cubic-bezier(0.16, 1, 0.3, 1),
+    box-shadow 0.35s ease,
+    border-color 0.28s ease;
+  transition-delay: var(--tp-card-delay, 0s);
+}
+
+.tp-section.is-visible .tp-card {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Thin pink-to-navy gradient border overlay on hover */
+.tp-card::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: 26px;
+  padding: 1.5px;
+  background: linear-gradient(135deg, #E50070 0%, #F22B87 42%, #102B50 100%);
+  -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  opacity: 0;
+  pointer-events: none;
+  z-index: 4;
+  transition: opacity 0.32s ease;
+}
+
+.tp-card:hover,
+.tp-card:focus-visible {
+  transform: translateY(-7px) scale(1.015) rotateX(var(--tp-rx, 0deg)) rotateY(var(--tp-ry, 0deg));
+  border-color: transparent;
+  box-shadow: 0 28px 54px -14px rgba(16, 43, 80, 0.16), 0 10px 26px -6px rgba(229, 0, 112, 0.14);
+  outline: none;
+  z-index: 5;
+}
+
+.tp-card:hover::before,
+.tp-card:focus-visible::before {
+  opacity: 1;
+}
+
+/* Softly Colored Top Visual Area Blending Naturally Into White */
+.tp-card-visual {
+  position: relative;
+  height: 224px;
+  padding: 24px 26px 12px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  overflow: hidden;
+  transition: filter 0.35s ease;
+}
+
+/* Subtle brand-colored hover ambient glow */
+.tp-card-visual::after {
+  content: '';
+  position: absolute;
+  width: 220px;
+  height: 140px;
+  top: 44%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  border-radius: 50%;
+  opacity: 0;
+  filter: blur(28px);
+  pointer-events: none;
+  transition: opacity 0.35s ease;
+}
+
+.tp-card:hover .tp-card-visual::after {
+  opacity: 0.75;
+}
+
+.tp-theme-google {
+  background: linear-gradient(180deg, rgba(232, 242, 254, 0.72) 0%, rgba(254, 243, 232, 0.45) 45%, rgba(236, 253, 245, 0.25) 75%, #FFFFFF 100%);
+}
+.tp-theme-google::after { background: radial-gradient(circle, rgba(66, 133, 244, 0.22), rgba(251, 188, 5, 0.14), transparent 72%); }
+
+.tp-theme-microsoft {
+  background: linear-gradient(180deg, rgba(224, 242, 254, 0.78) 0%, rgba(237, 246, 252, 0.45) 68%, #FFFFFF 100%);
+}
+.tp-theme-microsoft::after { background: radial-gradient(circle, rgba(0, 164, 239, 0.24), transparent 72%); }
+
+.tp-theme-odoo {
+  background: linear-gradient(180deg, rgba(243, 236, 248, 0.8) 0%, rgba(248, 244, 252, 0.42) 68%, #FFFFFF 100%);
+}
+.tp-theme-odoo::after { background: radial-gradient(circle, rgba(113, 75, 103, 0.22), transparent 72%); }
+
+.tp-theme-wasla {
+  background: linear-gradient(180deg, rgba(224, 247, 252, 0.82) 0%, rgba(237, 248, 253, 0.44) 68%, #FFFFFF 100%);
+}
+.tp-theme-wasla::after { background: radial-gradient(circle, rgba(0, 164, 223, 0.24), transparent 72%); }
+
+.tp-theme-zoho {
+  background: linear-gradient(180deg, rgba(254, 242, 242, 0.65) 0%, rgba(239, 246, 255, 0.44) 68%, #FFFFFF 100%);
+}
+.tp-theme-zoho::after { background: radial-gradient(circle, rgba(0, 136, 206, 0.2), transparent 72%); }
+
+.tp-theme-dinstar {
+  background: linear-gradient(180deg, rgba(232, 240, 252, 0.78) 0%, rgba(240, 247, 255, 0.42) 68%, #FFFFFF 100%);
+}
+.tp-theme-dinstar::after { background: radial-gradient(circle, rgba(16, 43, 80, 0.2), transparent 72%); }
+
+.tp-visual-top {
+  width: 100%;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 8px;
+  z-index: 2;
+}
+
+.tp-badges-group {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
+}
+
+/* Vibrant Pink Popular Badge */
+.tp-badge-popular {
+  display: inline-flex;
+  align-items: center;
+  padding: 5px 12px;
+  border-radius: 999px;
+  background: linear-gradient(135deg, #E50070 0%, #F22B87 100%);
+  color: #FFFFFF;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  box-shadow: 0 6px 14px -4px rgba(229, 0, 112, 0.42);
+}
+
+/* Emerald-Green Discount Badge */
+.tp-badge-discount {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 5px 11px;
+  border-radius: 999px;
+  background: #00B884;
+  color: #FFFFFF;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  box-shadow: 0 6px 14px -4px rgba(0, 184, 132, 0.4);
+}
+
+/* Independent Wishlist Button */
+.tp-wishlist-btn {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.94);
+  border: 1px solid rgba(229, 234, 242, 0.95);
+  color: #6E7B91;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  box-shadow: 0 6px 14px -4px rgba(16, 43, 80, 0.12);
+  transition: transform 0.24s cubic-bezier(0.16, 1, 0.3, 1), color 0.2s ease, background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.tp-wishlist-btn:hover {
+  color: #E50070;
+  border-color: rgba(229, 0, 112, 0.35);
+  transform: scale(1.1);
+}
+
+.tp-wishlist-btn.is-saved {
+  background: #FCEAF2;
+  border-color: rgba(229, 0, 112, 0.4);
+  color: #E50070;
+}
+
+.tp-wishlist-btn.is-saved svg {
+  fill: #E50070;
+}
+
+/* Large Centered Product Logo (Direct — No White Box) */
+.tp-logo-stage {
+  position: relative;
+  z-index: 2;
+  flex: 1;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding-top: 4px;
+  transform: scale(0.94);
+  transition: transform 0.45s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.tp-section.is-visible .tp-logo-stage {
+  transform: scale(1);
+}
+
+.tp-card:hover .tp-logo-stage {
+  transform: scale(1.07);
+}
+
+/* ==========================================================================
+   SPACIOUS PRODUCT DETAILS & PROMINENT PINK PRICING
+   ========================================================================== */
+.tp-card-body {
+  flex: 1;
+  padding: 6px 28px 28px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.tp-category-tag {
+  display: inline-flex;
+  align-items: center;
+  padding: 5px 12px;
+  border-radius: 999px;
+  background: #F5F7FA;
+  border: 1px solid #E5EAF2;
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: #526078;
+}
+
+.tp-product-name {
+  font-family: var(--font-display, 'Plus Jakarta Sans', sans-serif);
+  font-size: clamp(1.25rem, 1.45vw, 1.5rem);
+  font-weight: 800;
+  line-height: 1.25;
+  letter-spacing: -0.02em;
+  color: #102B50;
+  transition: color 0.25s ease;
+}
+
+.tp-card:hover .tp-product-name {
+  color: #092344;
+}
+
+.tp-pricing-block {
+  margin-top: auto;
+  width: 100%;
+  padding-top: 14px;
+  border-top: 1px solid #EEF2F7;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.tp-starting-label {
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #6E7B91;
+}
+
+.tp-price-row {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.tp-price-value {
+  font-family: var(--font-display, 'Plus Jakarta Sans', sans-serif);
+  font-size: clamp(1.45rem, 1.7vw, 1.75rem);
+  font-weight: 800;
+  color: #E50070;
+  letter-spacing: -0.025em;
+  transition: color 0.25s ease;
+}
+
+.tp-card:hover .tp-price-value {
+  color: #CC0063;
+}
+
+.tp-price-unit {
+  font-size: 13px;
+  font-weight: 500;
+  color: #526078;
+}
+
+.tp-billing-row {
+  min-height: 20px;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 7px;
+  font-size: 12.5px;
+  color: #6E7B91;
+}
+
+.tp-original-price {
+  text-decoration: line-through;
+  color: #94A3B8;
+  font-weight: 500;
+}
+
+/* ==========================================================================
+   BOTTOM PROGRESS BAR & SHOW MORE BUTTON
+   ========================================================================== */
+.tp-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  margin-top: 18px;
+}
+
+.tp-progress-wrap {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex: 1;
+  max-width: 360px;
+}
+
+.tp-progress-track {
+  flex: 1;
+  height: 4px;
+  border-radius: 999px;
+  background: #E2E8F0;
+  overflow: hidden;
+}
+
+.tp-progress-fill {
+  width: 66.7%;
+  height: 100%;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #102B50 0%, #E50070 60%, #F22B87 100%);
+  transition: width 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.tp-progress-label {
+  font-size: 12px;
+  font-weight: 600;
+  color: #526078;
+  white-space: nowrap;
+}
+
+.tp-show-more-btn {
+  height: 46px;
+  padding: 0 24px;
+  border-radius: 14px;
+  background: #FFFFFF;
+  border: 1.5px solid rgba(229, 0, 112, 0.42);
+  color: #E50070;
+  font-size: 14px;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  box-shadow: 0 8px 20px -10px rgba(16, 43, 80, 0.12);
+  transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.tp-show-more-btn:hover {
+  background: linear-gradient(135deg, #E50070 0%, #F22B87 100%);
+  border-color: transparent;
+  color: #FFFFFF;
+  transform: translateY(-2px);
+  box-shadow: 0 12px 26px -8px rgba(229, 0, 112, 0.44);
+}
+
+.tp-btn-arrow {
+  transition: transform 0.24s ease;
+}
+
+.tp-show-more-btn:hover .tp-btn-arrow {
+  transform: translateX(4px);
+}
+
+/* Scroll Reveal */
+.tp-reveal {
+  opacity: 0;
+  transform: translateY(18px);
+  transition: opacity 0.65s cubic-bezier(0.16, 1, 0.3, 1), transform 0.65s cubic-bezier(0.16, 1, 0.3, 1);
+  transition-delay: var(--tp-delay, 0s);
+}
+
+.tp-section.is-visible .tp-reveal {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ==========================================================================
+   RESPONSIVE BREAKPOINTS (DESKTOP / TABLET / MOBILE)
+   ========================================================================== */
+@media (max-width: 1200px) {
+  .tp-container {
+    width: 92%;
+  }
+
+  .tp-card {
+    flex: 0 0 calc((100% - 52px) / 3);
+  }
+}
+
+@media (max-width: 1020px) {
+  .tp-controls {
+    position: static;
+    margin-top: 18px;
+  }
+}
+
+@media (max-width: 860px) {
+  .tp-card {
+    flex: 0 0 calc((100% - 26px) / 2);
+  }
+}
+
+@media (max-width: 640px) {
+  .tp-section {
+    padding: 48px 0 56px;
+  }
+
+  .tp-container {
+    width: 100%;
+    padding: 0 16px;
+  }
+
+  .tp-header-wrap {
+    margin-bottom: 24px;
+  }
+
+  .tp-carousel-viewport {
+    padding: 12px 0 20px;
+    margin: -12px -16px 8px;
+    scroll-padding-left: 16px;
+  }
+
+  .tp-carousel-track {
+    gap: 16px;
+    padding: 0 16px;
+  }
+
+  /* One full card + partial preview of next card on mobile */
+  .tp-card {
+    flex: 0 0 84%;
+    min-height: 416px;
+  }
+
+  .tp-card-visual {
+    height: 196px;
+    padding: 20px 20px 10px;
+  }
+
+  .tp-card-body {
+    padding: 6px 22px 22px;
+  }
+
+  .tp-footer {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .tp-progress-wrap {
+    max-width: 100%;
+  }
+
+  .tp-show-more-btn {
+    justify-content: center;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tp-reveal,
+  .tp-card,
+  .tp-title-accent,
+  .tp-logo-stage {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+}

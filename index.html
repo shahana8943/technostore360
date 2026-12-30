@@ -1,0 +1,3182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#FFFFFF" />
+  <title>TechnoStore360 — Premium Enterprise Technology Marketplace</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="preload" as="image" href="assets/hero-oman-muscat.jpg" fetchpriority="high" />
+  <link rel="preload" as="image" href="assets/hero-cloud-office.jpg" fetchpriority="high" />
+  <link rel="preload" as="image" href="assets/hero-tech-business.jpg" fetchpriority="high" />
+  <link rel="preload" as="image" href="assets/hero-waslasoft-pos.jpg" fetchpriority="high" />
+  <link rel="stylesheet" href="styles.css?v=4" />
+  <link rel="stylesheet" href="hero-slide-2.css" />
+  <link rel="stylesheet" href="hero-slide-3.css" />
+  <link rel="stylesheet" href="hero-slide-4.css" />
+  <link rel="stylesheet" href="trusted-brands.css" />
+  <link rel="stylesheet" href="trending-products.css" />
+  <link rel="stylesheet" href="ai-showcase.css" />
+  <link rel="stylesheet" href="partner-reseller.css" />
+  <link rel="stylesheet" href="smart-stack.css" />
+  <link rel="stylesheet" href="case-studies.css" />
+  <link rel="stylesheet" href="why-compare.css" />
+  <link rel="stylesheet" href="faq.css" />
+  <link rel="stylesheet" href="footer.css" />
+  <link rel="stylesheet" href="software-menu.css" />
+</head>
+<body>
+  <!-- =========================================================
+       FLOATING ENTERPRISE NAVIGATION BAR (SHARED ACROSS SLIDES)
+  ========================================================== -->
+  <header class="navbar-shell">
+    <nav class="navbar" aria-label="Main navigation">
+      <!-- Top-right signature navy & pink curved accent -->
+      <div class="navbar-corner-accent" aria-hidden="true">
+        <svg viewBox="0 0 180 64" fill="none" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+          <path d="M36 0C82 8 134 22 180 46V0H36Z" fill="#092344" />
+          <path d="M12 0C64 6 122 24 180 58V44C132 20 84 6 36 0H12Z" fill="url(#navAccentPink)" />
+          <defs>
+            <linearGradient id="navAccentPink" x1="12" y1="0" x2="180" y2="58" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#F22B87" />
+              <stop offset="100%" stop-color="#E50070" />
+            </linearGradient>
+          </defs>
+        </svg>
+      </div>
+
+      <!-- Left: Brand Logo -->
+      <a href="#top" class="brand-logo" aria-label="TechnoStore360 Home">
+        <div class="brand-wordmark">
+          <span class="brand-line-top">TECHNO</span>
+          <span class="brand-line-bottom">
+            <span class="brand-store">STORE</span><span class="brand-360">360</span>
+          </span>
+        </div>
+        <span class="brand-tagline">Empowering Businesses with Technology</span>
+      </a>
+
+      <!-- Center: Navigation Menu -->
+      <ul class="nav-menu" role="menubar">
+        <li class="nav-item" role="none">
+          <a href="#top" class="nav-link is-active" role="menuitem" aria-current="page">
+            Home
+          </a>
+        </li>
+
+        <li class="nav-item has-dropdown" role="none">
+          <button
+            type="button"
+            class="nav-link nav-dropdown-trigger"
+            aria-expanded="false"
+            aria-haspopup="true"
+            data-dropdown="software"
+          >
+            <span>Software Solutions</span>
+            <svg class="chevron-icon" width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true">
+              <path d="M3 4.5L6 7.5L9 4.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </button>
+          <div class="nav-dropdown-panel sw-mega-menu" id="dropdown-software" role="menu">
+            <div class="sw-columns">
+              <!-- Column 1: Popular Brands -->
+              <div class="sw-col sw-col-brands">
+                <div class="sw-col-heading">
+                  <span class="sw-heading-accent" aria-hidden="true"></span>
+                  <span>Popular Brands</span>
+                </div>
+                <ul class="sw-menu-list" role="none">
+                  <li role="none">
+                    <button type="button" class="sw-menu-item sw-brand-btn" data-sw-brand="microsoft" role="menuitem" aria-haspopup="true" aria-expanded="false">
+                      <span class="sw-item-left">
+                        <span class="sw-logo-box" aria-hidden="true">
+                          <svg width="14" height="14" viewBox="0 0 24 24" fill="none">
+                            <rect x="2" y="2" width="9" height="9" fill="#F25022" />
+                            <rect x="13" y="2" width="9" height="9" fill="#7FBA00" />
+                            <rect x="2" y="13" width="9" height="9" fill="#00A4EF" />
+                            <rect x="13" y="13" width="9" height="9" fill="#FFB900" />
+                          </svg>
+                        </span>
+                        <span class="sw-item-label">Microsoft</span>
+                      </span>
+                      <svg class="sw-item-chevron" width="13" height="13" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                        <path d="M6 3.5L10.5 8L6 12.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+                      </svg>
+                    </button>
+                  </li>
+                  <li role="none">
+                    <button type="button" class="sw-menu-item sw-brand-btn" data-sw-brand="google" role="menuitem" aria-haspopup="true" aria-expanded="false">
+                      <span class="sw-item-left">
+                        <span class="sw-logo-box" aria-hidden="true">
+                          <svg width="14" height="14" viewBox="0 0 24 24" fill="none">
+                            <path d="M21.8 12.2c0-.7-.1-1.4-.2-2H12v3.8h5.5c-.2 1.2-.9 2.3-2 3v2.5h3.2c1.9-1.7 3.1-4.3 3.1-7.3z" fill="#4285F4" />
+                            <path d="M12 22c2.7 0 5-.9 6.7-2.5l-3.2-2.5c-.9.6-2.1 1-3.5 1-2.7 0-5-1.8-5.8-4.3H2.9v2.6C4.6 19.7 8 22 12 22z" fill="#34A853" />
+                            <path d="M6.2 13.7c-.2-.6-.3-1.1-.3-1.7s.1-1.2.3-1.7V7.7H2.9C2.3 9 2 10.5 2 12s.3 3 .9 4.3l3.3-2.6z" fill="#FBBC05" />
+                            <path d="M12 6c1.5 0 2.8.5 3.8 1.5l2.9-2.9C17 2.9 14.7 2 12 2 8 2 4.6 4.3 2.9 7.7l3.3 2.6C7 7.8 9.3 6 12 6z" fill="#EA4335" />
+                          </svg>
+                        </span>
+                        <span class="sw-item-label">Google</span>
+                      </span>
+                      <svg class="sw-item-chevron" width="13" height="13" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                        <path d="M6 3.5L10.5 8L6 12.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+                      </svg>
+                    </button>
+                  </li>
+                  <li role="none">
+                    <button type="button" class="sw-menu-item sw-brand-btn" data-sw-brand="zoho" role="menuitem" aria-haspopup="true" aria-expanded="false">
+                      <span class="sw-item-left">
+                        <span class="sw-logo-box" aria-hidden="true">
+                          <svg width="16" height="14" viewBox="0 0 32 18" fill="none">
+                            <rect x="1" y="4" width="6.5" height="9" rx="1.5" fill="#E42527" transform="rotate(-8 4 8)" />
+                            <rect x="8.5" y="4.5" width="6.5" height="9" rx="1.5" fill="#089949" transform="rotate(6 12 9)" />
+                            <rect x="16" y="4" width="6.5" height="9" rx="1.5" fill="#226DB4" transform="rotate(-5 19 8)" />
+                            <rect x="23.5" y="4.5" width="6.5" height="9" rx="1.5" fill="#F9B21D" transform="rotate(7 27 9)" />
+                          </svg>
+                        </span>
+                        <span class="sw-item-label">Zoho</span>
+                      </span>
+                      <svg class="sw-item-chevron" width="13" height="13" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                        <path d="M6 3.5L10.5 8L6 12.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+                      </svg>
+                    </button>
+                  </li>
+                  <li role="none">
+                    <button type="button" class="sw-menu-item sw-brand-btn" data-sw-brand="odoo" role="menuitem" aria-haspopup="true" aria-expanded="false">
+                      <span class="sw-item-left">
+                        <span class="sw-logo-box" aria-hidden="true">
+                          <svg width="16" height="14" viewBox="0 0 28 16" fill="none">
+                            <circle cx="5.5" cy="8" r="3.6" stroke="#714B67" stroke-width="2.1" />
+                            <circle cx="14" cy="8" r="3.6" stroke="#8F8F8F" stroke-width="2.1" />
+                            <circle cx="22.5" cy="8" r="3.6" stroke="#8F8F8F" stroke-width="2.1" />
+                          </svg>
+                        </span>
+                        <span class="sw-item-label">Odoo</span>
+                      </span>
+                      <svg class="sw-item-chevron" width="13" height="13" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                        <path d="M6 3.5L10.5 8L6 12.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+                      </svg>
+                    </button>
+                  </li>
+                  <li role="none">
+                    <button type="button" class="sw-menu-item sw-brand-btn" data-sw-brand="tally" role="menuitem" aria-haspopup="true" aria-expanded="false">
+                      <span class="sw-item-left">
+                        <span class="sw-logo-box" aria-hidden="true">
+                          <svg width="14" height="14" viewBox="0 0 24 24" fill="none">
+                            <rect x="3" y="4" width="18" height="4.2" rx="1.4" fill="#005BAC" />
+                            <rect x="9.6" y="8" width="4.8" height="12.5" rx="1.4" fill="#008C99" />
+                            <circle cx="18" cy="17.5" r="2.3" fill="#ED1C24" />
+                          </svg>
+                        </span>
+                        <span class="sw-item-label">Tally</span>
+                      </span>
+                      <svg class="sw-item-chevron" width="13" height="13" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                        <path d="M6 3.5L10.5 8L6 12.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+                      </svg>
+                    </button>
+                  </li>
+                  <li role="none">
+                    <button type="button" class="sw-menu-item sw-brand-btn" data-sw-brand="wasla" role="menuitem" aria-haspopup="true" aria-expanded="false">
+                      <span class="sw-item-left">
+                        <span class="sw-logo-box" aria-hidden="true">
+                          <svg width="14" height="14" viewBox="0 0 24 24" fill="none">
+                            <path d="M3.5 7.5L7.8 17.5L12 9.5L16.2 17.5L20.5 7.5" stroke="#00A8C6" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+                            <circle cx="12" cy="5.5" r="1.7" fill="#102B4E" />
+                          </svg>
+                        </span>
+                        <span class="sw-item-label">WaslaSoft</span>
+                      </span>
+                      <svg class="sw-item-chevron" width="13" height="13" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                        <path d="M6 3.5L10.5 8L6 12.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+                      </svg>
+                    </button>
+                  </li>
+                </ul>
+              </div>
+
+              <!-- Column 2: Software Solutions -->
+              <div class="sw-col sw-col-categories">
+                <div class="sw-col-heading">
+                  <span class="sw-heading-accent" aria-hidden="true"></span>
+                  <span>Software Solutions</span>
+                </div>
+                <ul class="sw-menu-list" role="none">
+                  <li role="none">
+                    <a href="/products?search=Universal-Sales-CRM" class="sw-menu-item sw-cat-link" role="menuitem">
+                      <span class="sw-item-left">
+                        <span class="sw-cat-ico" aria-hidden="true">
+                          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" />
+                            <circle cx="9" cy="7" r="4" />
+                            <path d="M22 21v-2a4 4 0 0 0-3-3.87" />
+                            <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+                          </svg>
+                        </span>
+                        <span class="sw-item-label">CRM</span>
+                      </span>
+                      <svg class="sw-item-chevron" width="13" height="13" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                        <path d="M6 3.5L10.5 8L6 12.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+                      </svg>
+                    </a>
+                  </li>
+                  <li role="none">
+                    <a href="/products?search=Universal-Finance-ERP" class="sw-menu-item sw-cat-link" role="menuitem">
+                      <span class="sw-item-left">
+                        <span class="sw-cat-ico" aria-hidden="true">
+                          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="3" y="3" width="7" height="7" rx="1.5" />
+                            <rect x="14" y="3" width="7" height="7" rx="1.5" />
+                            <rect x="3" y="14" width="7" height="7" rx="1.5" />
+                            <rect x="14" y="14" width="7" height="7" rx="1.5" />
+                          </svg>
+                        </span>
+                        <span class="sw-item-label">ERP</span>
+                      </span>
+                      <svg class="sw-item-chevron" width="13" height="13" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                        <path d="M6 3.5L10.5 8L6 12.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+                      </svg>
+                    </a>
+                  </li>
+                  <li role="none">
+                    <a href="/products?search=Universal-HR-People" class="sw-menu-item sw-cat-link" role="menuitem">
+                      <span class="sw-item-left">
+                        <span class="sw-cat-ico" aria-hidden="true">
+                          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="2" y="7" width="20" height="14" rx="2" />
+                            <path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2" />
+                          </svg>
+                        </span>
+                        <span class="sw-item-label">HR &amp; Payroll</span>
+                      </span>
+                      <svg class="sw-item-chevron" width="13" height="13" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                        <path d="M6 3.5L10.5 8L6 12.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+                      </svg>
+                    </a>
+                  </li>
+                  <li role="none">
+                    <a href="/products?search=Universal-Finance-ERP" class="sw-menu-item sw-cat-link" role="menuitem">
+                      <span class="sw-item-left">
+                        <span class="sw-cat-ico" aria-hidden="true">
+                          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="4" y="2" width="16" height="20" rx="2" />
+                            <path d="M8 6h8M8 10h8M8 14h2M14 14h2M8 18h2M14 18h2" />
+                          </svg>
+                        </span>
+                        <span class="sw-item-label">Accounting</span>
+                      </span>
+                      <svg class="sw-item-chevron" width="13" height="13" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                        <path d="M6 3.5L10.5 8L6 12.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+                      </svg>
+                    </a>
+                  </li>
+                  <li role="none">
+                    <a href="/products?search=Universal-Projects-Apps" class="sw-menu-item sw-cat-link" role="menuitem">
+                      <span class="sw-item-left">
+                        <span class="sw-cat-ico" aria-hidden="true">
+                          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="3" y="4" width="18" height="16" rx="2" />
+                            <path d="M8 9h8M8 13h5M8 17h3" />
+                          </svg>
+                        </span>
+                        <span class="sw-item-label">Project Management</span>
+                      </span>
+                      <svg class="sw-item-chevron" width="13" height="13" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                        <path d="M6 3.5L10.5 8L6 12.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+                      </svg>
+                    </a>
+                  </li>
+                  <li role="none">
+                    <a href="/products?brand=Wasla+Soft" class="sw-menu-item sw-cat-link" role="menuitem">
+                      <span class="sw-item-left">
+                        <span class="sw-cat-ico" aria-hidden="true">
+                          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="3" y="4" width="18" height="12" rx="2" />
+                            <path d="M7 20h10M12 16v4" />
+                          </svg>
+                        </span>
+                        <span class="sw-item-label">POS &amp; Retail</span>
+                      </span>
+                      <svg class="sw-item-chevron" width="13" height="13" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                        <path d="M6 3.5L10.5 8L6 12.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+                      </svg>
+                    </a>
+                  </li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="sw-mega-footer">
+              <span class="sw-footer-hint">Authorized enterprise software &amp; cloud suites</span>
+              <a href="/products" class="sw-explore-all-link" id="swExploreAll" role="menuitem">
+                <span>Explore All Software</span>
+                <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <path d="M3 8H13M13 8L9 4M13 8L9 12" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </a>
+            </div>
+
+            <!-- Dynamic Brand Submenu Flyout -->
+            <div class="sw-brand-submenu" id="swBrandSubmenu" role="menu" aria-label="Brand solutions">
+              <div class="sw-sub-header">
+                <span class="sw-sub-title" id="swSubTitle">Microsoft</span>
+                <span class="sw-sub-tag" id="swSubTag">Productivity</span>
+              </div>
+              <ul class="sw-sub-list" id="swSubList" role="none"></ul>
+            </div>
+          </div>
+        </li>
+
+        <li class="nav-item has-dropdown" role="none">
+          <button
+            type="button"
+            class="nav-link nav-dropdown-trigger"
+            aria-expanded="false"
+            aria-haspopup="true"
+            data-dropdown="collaboration"
+          >
+            <span>Email &amp; Collaboration</span>
+            <svg class="chevron-icon" width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true">
+              <path d="M3 4.5L6 7.5L9 4.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </button>
+          <div class="nav-dropdown-panel" id="dropdown-collaboration" role="menu">
+            <a href="#solutions" class="dropdown-link" role="menuitem">
+              <span class="dropdown-title">Google Workspace</span>
+              <span class="dropdown-desc">Gmail, Drive, Docs &amp; Meet for teams</span>
+            </a>
+            <a href="#solutions" class="dropdown-link" role="menuitem">
+              <span class="dropdown-title">Microsoft 365</span>
+              <span class="dropdown-desc">Word, Excel, PPT, Teams &amp; Exchange</span>
+            </a>
+            <a href="#solutions" class="dropdown-link" role="menuitem">
+              <span class="dropdown-title">Zoho Workplace</span>
+              <span class="dropdown-desc">Unified business mail &amp; team chat</span>
+            </a>
+          </div>
+        </li>
+
+        <li class="nav-item has-dropdown" role="none">
+          <button
+            type="button"
+            class="nav-link nav-dropdown-trigger"
+            aria-expanded="false"
+            aria-haspopup="true"
+            data-dropdown="hardware"
+          >
+            <span>Hardware</span>
+            <svg class="chevron-icon" width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true">
+              <path d="M3 4.5L6 7.5L9 4.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </button>
+          <div class="nav-dropdown-panel" id="dropdown-hardware" role="menu">
+            <a href="#solutions" class="dropdown-link" role="menuitem">
+              <span class="dropdown-title">VoIP &amp; Gateways</span>
+              <span class="dropdown-desc">Dinstar IP phones &amp; enterprise PBX</span>
+            </a>
+            <a href="#solutions" class="dropdown-link" role="menuitem">
+              <span class="dropdown-title">Servers &amp; Storage</span>
+              <span class="dropdown-desc">Rack servers, NAS &amp; datacenter gear</span>
+            </a>
+            <a href="#solutions" class="dropdown-link" role="menuitem">
+              <span class="dropdown-title">POS Terminals</span>
+              <span class="dropdown-desc">Touch POS hardware, scanners &amp; printers</span>
+            </a>
+          </div>
+        </li>
+
+        <li class="nav-item" role="none">
+          <a href="#deals" class="nav-link" role="menuitem">
+            Deals &amp; Offers
+          </a>
+        </li>
+      </ul>
+
+      <!-- Right: Utility Controls -->
+      <div class="nav-utilities">
+        <div class="nav-divider" aria-hidden="true"></div>
+
+        <!-- Country Selector -->
+        <div class="utility-dropdown-wrap">
+          <button
+            type="button"
+            class="utility-select-btn"
+            id="countryBtn"
+            aria-expanded="false"
+            aria-label="Select country"
+          >
+            <span class="flag-icon" id="selectedFlag" aria-hidden="true">
+              <!-- India Flag SVG -->
+              <svg width="18" height="13" viewBox="0 0 18 13" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect width="18" height="13" rx="2" fill="#FFFFFF" />
+                <rect width="18" height="4.33" rx="1" fill="#FF9933" />
+                <rect y="8.67" width="18" height="4.33" rx="1" fill="#138808" />
+                <circle cx="9" cy="6.5" r="1.5" stroke="#000080" stroke-width="0.6" />
+                <circle cx="9" cy="6.5" r="0.35" fill="#000080" />
+              </svg>
+            </span>
+            <span id="selectedCountry">India</span>
+            <svg class="chevron-icon" width="11" height="11" viewBox="0 0 12 12" fill="none" aria-hidden="true">
+              <path d="M3 4.5L6 7.5L9 4.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </button>
+          <div class="utility-menu" id="countryMenu" role="menu">
+            <button type="button" class="utility-option is-selected" data-country="India" data-currency="INR (₹)">India (INR)</button>
+            <button type="button" class="utility-option" data-country="UAE" data-currency="AED">UAE (AED)</button>
+            <button type="button" class="utility-option" data-country="Singapore" data-currency="SGD">Singapore (SGD)</button>
+            <button type="button" class="utility-option" data-country="Global" data-currency="USD ($)">Global (USD)</button>
+          </div>
+        </div>
+
+        <!-- Currency Selector -->
+        <div class="utility-dropdown-wrap">
+          <button
+            type="button"
+            class="utility-select-btn"
+            id="currencyBtn"
+            aria-expanded="false"
+            aria-label="Select currency"
+          >
+            <span id="selectedCurrency">INR (₹)</span>
+            <svg class="chevron-icon" width="11" height="11" viewBox="0 0 12 12" fill="none" aria-hidden="true">
+              <path d="M3 4.5L6 7.5L9 4.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </button>
+          <div class="utility-menu" id="currencyMenu" role="menu">
+            <button type="button" class="utility-option is-selected" data-currency="INR (₹)">INR (₹)</button>
+            <button type="button" class="utility-option" data-currency="USD ($)">USD ($)</button>
+            <button type="button" class="utility-option" data-currency="AED">AED (د.إ)</button>
+            <button type="button" class="utility-option" data-currency="EUR (€)">EUR (€)</button>
+          </div>
+        </div>
+
+        <!-- Search Button -->
+        <button type="button" class="icon-circle-btn" id="searchTrigger" aria-label="Search solutions">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2" />
+            <path d="M20 20L16.5 16.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+          </svg>
+        </button>
+
+        <!-- Cart Button -->
+        <button type="button" class="icon-circle-btn cart-btn" id="cartTrigger" aria-label="Shopping cart">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path
+              d="M3 4H5.2L7.4 14.5C7.6 15.4 8.4 16 9.3 16H17.8C18.7 16 19.4 15.4 19.7 14.6L21.2 8.5H6.2"
+              stroke="currentColor"
+              stroke-width="1.9"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            />
+            <circle cx="9.5" cy="19.8" r="1.4" fill="currentColor" />
+            <circle cx="17.5" cy="19.8" r="1.4" fill="currentColor" />
+          </svg>
+          <span class="cart-badge" id="cartBadge">0</span>
+        </button>
+
+        <!-- Sign In Button -->
+        <button type="button" class="signin-btn" id="signInTrigger">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <circle cx="12" cy="8" r="4" stroke="currentColor" stroke-width="1.9" />
+            <path d="M5 20C5.8 16.6 8.6 14.5 12 14.5C15.4 14.5 18.2 16.6 19 20" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" />
+          </svg>
+          <span>Sign In</span>
+        </button>
+
+        <!-- Mobile Menu Toggle -->
+        <button
+          type="button"
+          class="mobile-menu-toggle"
+          id="mobileMenuBtn"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </nav>
+
+    <!-- Mobile Drawer -->
+    <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+      <a href="#top" class="mobile-link is-active">Home</a>
+      <div class="mobile-sw-acc" id="mobileSoftwareAcc">
+        <button
+          type="button"
+          class="mobile-sw-trigger"
+          id="mobileSoftwareTrigger"
+          aria-expanded="false"
+          aria-controls="mobileSoftwarePanel"
+        >
+          <span>Software Solutions</span>
+          <svg class="mobile-sw-chev" width="14" height="14" viewBox="0 0 12 12" fill="none" aria-hidden="true">
+            <path d="M2.5 4.5L6 8L9.5 4.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </button>
+        <div class="mobile-sw-panel" id="mobileSoftwarePanel">
+          <div class="mobile-sw-panel-inner">
+            <div class="mobile-sw-body">
+              <div class="mobile-sw-group">
+                <div class="mobile-sw-group-title">Popular Brands</div>
+                <a href="/products?brand=Microsoft" class="mobile-sw-link">Microsoft</a>
+                <a href="/products?brand=Google+Workspace" class="mobile-sw-link">Google</a>
+                <a href="/products?brand=Zoho" class="mobile-sw-link">Zoho</a>
+                <a href="/products?brand=Odoo" class="mobile-sw-link">Odoo</a>
+                <a href="/products?brand=Tally" class="mobile-sw-link">Tally</a>
+                <a href="/products?brand=Wasla+Soft" class="mobile-sw-link">WaslaSoft</a>
+              </div>
+              <div class="mobile-sw-group">
+                <div class="mobile-sw-group-title">Solutions</div>
+                <a href="/products?search=Universal-Sales-CRM" class="mobile-sw-link">CRM</a>
+                <a href="/products?search=Universal-Finance-ERP" class="mobile-sw-link">ERP</a>
+                <a href="/products?search=Universal-HR-People" class="mobile-sw-link">HR &amp; Payroll</a>
+                <a href="/products?search=Universal-Finance-ERP" class="mobile-sw-link">Accounting</a>
+                <a href="/products?search=Universal-Projects-Apps" class="mobile-sw-link">Project Management</a>
+                <a href="/products?brand=Wasla+Soft" class="mobile-sw-link">POS &amp; Retail</a>
+              </div>
+              <a href="/products" class="mobile-sw-explore">Explore All Software &rarr;</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <a href="#solutions" class="mobile-link">Email &amp; Collaboration</a>
+      <a href="#solutions" class="mobile-link">Hardware</a>
+      <a href="#deals" class="mobile-link">Deals &amp; Offers</a>
+      <div class="mobile-drawer-footer">
+        <button type="button" class="btn-primary mobile-signin-btn" id="mobileSignInBtn">Sign In</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- =========================================================
+       HERO CAROUSEL (SLIDE 1 OMAN LOCKED + SLIDE 2 CLOUD WORKSPACE)
+  ========================================================== -->
+  <main id="top" class="hero-section has-carousel" data-active-slide="all" aria-roledescription="carousel" aria-label="Featured Technology Solutions">
+    <!-- SLIDE 1 — EXACT PRESERVED OMAN-INSPIRED HERO SECTION -->
+    <div class="hero-slide-pane hero-slide-1 is-current" data-hero-index="0" aria-hidden="false">
+      <!-- Muscat Oman Waterfront & Atmospheric Background Layers -->
+      <div class="page-bg" aria-hidden="true">
+      <div class="bg-gradient-base"></div>
+      <div class="bg-mesh-flow"></div>
+
+      <!-- Hero Background: Slide 1 = Muscat Oman Waterfront -->
+      <div class="hero-tech-slides" id="heroTechSlides">
+        <div class="hero-tech-slide is-active" data-slide="all">
+          <img
+            src="assets/hero-oman-muscat.jpg"
+            alt=""
+            width="1344"
+            height="756"
+            loading="eager"
+            decoding="async"
+            fetchpriority="high"
+          />
+        </div>
+      </div>
+
+      <!-- Soft Left-Side Negative Space Veil for Crisp Typography -->
+      <div class="bg-tech-veil"></div>
+
+      <!-- Subtle Atmospheric Brand Glows -->
+      <div class="bg-glow bg-glow-cyan"></div>
+      <div class="bg-glow bg-glow-lavender"></div>
+      <div class="bg-glow bg-glow-pink"></div>
+
+      <!-- Elegant Flowing Digital Waves & Network Pulse (Slides 2 & 3) -->
+      <svg
+        class="bg-digital-waves"
+        viewBox="0 0 1440 640"
+        fill="none"
+        xmlns="http://www.w3.org/2000/svg"
+        preserveAspectRatio="none"
+      >
+        <defs>
+          <linearGradient id="heroWaveCyan" x1="0%" y1="50%" x2="100%" y2="50%">
+            <stop offset="0%" stop-color="#E5F5FC" stop-opacity="0" />
+            <stop offset="38%" stop-color="#7DD3FC" stop-opacity="0.34" />
+            <stop offset="72%" stop-color="#C4B5FD" stop-opacity="0.3" />
+            <stop offset="100%" stop-color="#E50070" stop-opacity="0.2" />
+          </linearGradient>
+          <linearGradient id="heroWavePink" x1="0%" y1="50%" x2="100%" y2="50%">
+            <stop offset="0%" stop-color="#FFF0F6" stop-opacity="0" />
+            <stop offset="46%" stop-color="#F9A8D4" stop-opacity="0.26" />
+            <stop offset="78%" stop-color="#E50070" stop-opacity="0.22" />
+            <stop offset="100%" stop-color="#E5F5FC" stop-opacity="0.26" />
+          </linearGradient>
+          <linearGradient id="heroPulseGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+            <stop offset="0%" stop-color="#38BDF8" stop-opacity="0" />
+            <stop offset="50%" stop-color="#E50070" stop-opacity="0.65" />
+            <stop offset="100%" stop-color="#A78BFA" stop-opacity="0" />
+          </linearGradient>
+        </defs>
+        <path
+          class="wave-path wave-path-1"
+          d="M360 476 C 600 390, 820 555, 1110 412 C 1265 338, 1370 394, 1480 332"
+          stroke="url(#heroWaveCyan)"
+        />
+        <path
+          class="wave-path wave-path-2"
+          d="M410 520 C 660 432, 870 572, 1170 448 C 1300 394, 1390 426, 1490 384"
+          stroke="url(#heroWavePink)"
+        />
+        <path
+          class="wave-pulse-beam"
+          d="M360 476 C 600 390, 820 555, 1110 412 C 1265 338, 1370 394, 1480 332"
+          stroke="url(#heroPulseGrad)"
+        />
+        <circle class="wave-node wave-node-1" cx="720" cy="462" r="3" />
+        <circle class="wave-node wave-node-2" cx="1005" cy="452" r="3.4" />
+        <circle class="wave-node wave-node-3" cx="1235" cy="378" r="3" />
+      </svg>
+
+      <!-- Minimal Dot Matrix & Slow-Floating Particles -->
+      <div class="bg-grid-pattern"></div>
+      <div class="bg-particles">
+        <span class="bg-particle p-1"></span>
+        <span class="bg-particle p-2"></span>
+        <span class="bg-particle p-3"></span>
+        <span class="bg-particle p-4"></span>
+        <span class="bg-particle p-5"></span>
+        <span class="bg-particle p-6"></span>
+      </div>
+    </div>
+
+    <div class="hero-container">
+      <!-- LEFT COLUMN (45%) -->
+      <div class="hero-content">
+        <div class="hero-eyebrow reveal-item" style="--delay: 0.05s">
+          <span class="eyebrow-line" aria-hidden="true"></span>
+          <span class="eyebrow-text">SMARTER TECHNOLOGY. BETTER BUSINESS.</span>
+        </div>
+
+        <h1 class="hero-title reveal-item" style="--delay: 0.14s">
+          Everything Your<br />
+          Business<br />
+          Needs to <span class="highlight-grow">GROW</span>
+        </h1>
+
+        <p class="hero-description reveal-item" style="--delay: 0.24s">
+          From business software and cloud platforms to cybersecurity and IT infrastructure, find, compare and manage your technology solutions in one place.
+        </p>
+
+        <div class="hero-actions">
+          <button type="button" class="btn-explore reveal-item" id="exploreBtn" style="--delay: 0.34s">
+            <span>Explore Solutions</span>
+            <svg class="btn-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M5 12H19M19 12L13.5 6.5M19 12L13.5 17.5" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </button>
+
+          <button type="button" class="btn-quote reveal-item" id="quoteBtn" style="--delay: 0.42s">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path
+                d="M14 3H7C5.9 3 5 3.9 5 5V19C5 20.1 5.9 21 7 21H17C18.1 21 19 20.1 19 19V8L14 3Z"
+                stroke="currentColor"
+                stroke-width="1.9"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+              <path d="M14 3V8H19" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" />
+              <path d="M9 13H15M9 16.5H13" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+            </svg>
+            <span>Get a Quote</span>
+          </button>
+        </div>
+
+        <!-- Slide Indicator Dots (4 Hero Slides) -->
+        <div class="hero-indicators reveal-item" style="--delay: 0.5s" role="tablist" aria-label="Hero slides">
+          <button type="button" class="indicator-dot is-active" data-hero-dot="0" role="tab" aria-selected="true" aria-label="Slide 1: Unified Enterprise IT Ecosystem"></button>
+          <button type="button" class="indicator-dot" data-hero-dot="1" role="tab" aria-selected="false" aria-label="Slide 2: Cloud Workspace for Modern Business"></button>
+          <button type="button" class="indicator-dot" data-hero-dot="2" role="tab" aria-selected="false" aria-label="Slide 3: Cloud &amp; Security Solutions"></button>
+          <button type="button" class="indicator-dot" data-hero-dot="3" role="tab" aria-selected="false" aria-label="Slide 4: WaslaSoft POS &amp; Business Solutions"></button>
+        </div>
+      </div>
+
+      <!-- RIGHT COLUMN (55%) — 3D TECHNOLOGY MARKETPLACE ECOSYSTEM -->
+      <div class="hero-visual" id="solutions">
+        <div class="ecosystem-stage" id="ecosystemStage">
+          <!-- Subtle atmospheric halo for crisp readability over waterfront -->
+          <div class="ecosystem-atmosphere" aria-hidden="true"></div>
+          <!-- Subtle concentric orbital rings -->
+          <div class="orbit-ring orbit-ring-outer" aria-hidden="true"></div>
+          <div class="orbit-ring orbit-ring-inner" aria-hidden="true"></div>
+
+          <!-- Fine SVG Connecting Lines & Glowing Nodes -->
+          <svg
+            class="ecosystem-connectors"
+            viewBox="0 0 760 540"
+            fill="none"
+            xmlns="http://www.w3.org/2000/svg"
+            aria-hidden="true"
+          >
+            <defs>
+              <linearGradient id="lineGradPinkNavy" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#102B50" stop-opacity="0.28" />
+                <stop offset="50%" stop-color="#E50070" stop-opacity="0.65" />
+                <stop offset="100%" stop-color="#102B50" stop-opacity="0.32" />
+              </linearGradient>
+              <linearGradient id="lineGradNavyPink" x1="100%" y1="0%" x2="0%" y2="100%">
+                <stop offset="0%" stop-color="#102B50" stop-opacity="0.28" />
+                <stop offset="50%" stop-color="#F22B87" stop-opacity="0.65" />
+                <stop offset="100%" stop-color="#102B50" stop-opacity="0.32" />
+              </linearGradient>
+              <linearGradient id="lineGradHoriz" x1="0%" y1="50%" x2="100%" y2="50%">
+                <stop offset="0%" stop-color="#94A3B8" stop-opacity="0.45" />
+                <stop offset="50%" stop-color="#E50070" stop-opacity="0.55" />
+                <stop offset="100%" stop-color="#102B50" stop-opacity="0.35" />
+              </linearGradient>
+              <filter id="nodeGlow" x="-60%" y="-60%" width="220%" height="220%">
+                <feGaussianBlur stdDeviation="2.5" result="blur" />
+                <feMerge>
+                  <feMergeNode in="blur" />
+                  <feMergeNode in="SourceGraphic" />
+                </feMerge>
+              </filter>
+            </defs>
+
+            <!-- 1. Google Workspace (Upper Left) -> Hub -->
+            <g class="connector-group" data-brand="google">
+              <path id="path-google" class="connector-line" d="M 214 132 L 278 196" stroke="url(#lineGradPinkNavy)" />
+              <path class="connector-pulse" d="M 214 132 L 278 196" />
+              <circle cx="214" cy="132" r="3" class="node-dot node-dot-navy" />
+              <circle cx="278" cy="196" r="3.2" class="node-dot node-dot-pink" filter="url(#nodeGlow)" />
+            </g>
+
+            <!-- 2. Microsoft 365 (Upper Right) -> Hub -->
+            <g class="connector-group" data-brand="microsoft">
+              <path id="path-microsoft" class="connector-line" d="M 546 132 L 482 196" stroke="url(#lineGradNavyPink)" />
+              <path class="connector-pulse" d="M 546 132 L 482 196" />
+              <circle cx="546" cy="132" r="3" class="node-dot node-dot-navy" />
+              <circle cx="482" cy="196" r="3.2" class="node-dot node-dot-pink" filter="url(#nodeGlow)" />
+            </g>
+
+            <!-- 3. Zoho (Middle Left) -> Hub -->
+            <g class="connector-group" data-brand="zoho">
+              <path id="path-zoho" class="connector-line" d="M 184 270 L 262 270" stroke="url(#lineGradHoriz)" />
+              <path class="connector-pulse" d="M 184 270 L 262 270" />
+              <circle cx="184" cy="270" r="3" class="node-dot node-dot-navy" />
+              <circle cx="262" cy="270" r="3.2" class="node-dot node-dot-pink" filter="url(#nodeGlow)" />
+            </g>
+
+            <!-- 4. Odoo (Middle Right) -> Hub -->
+            <g class="connector-group" data-brand="odoo">
+              <path id="path-odoo" class="connector-line" d="M 576 270 L 498 270" stroke="url(#lineGradHoriz)" />
+              <path class="connector-pulse" d="M 576 270 L 498 270" />
+              <circle cx="576" cy="270" r="3" class="node-dot node-dot-navy" />
+              <circle cx="498" cy="270" r="3.2" class="node-dot node-dot-pink" filter="url(#nodeGlow)" />
+            </g>
+
+            <!-- 5. Wasla Soft (Bottom Left) -> Hub -->
+            <g class="connector-group" data-brand="wasla">
+              <path id="path-wasla" class="connector-line" d="M 214 408 L 278 344" stroke="url(#lineGradPinkNavy)" />
+              <path class="connector-pulse" d="M 214 408 L 278 344" />
+              <circle cx="214" cy="408" r="3" class="node-dot node-dot-navy" />
+              <circle cx="278" cy="344" r="3.2" class="node-dot node-dot-pink" filter="url(#nodeGlow)" />
+            </g>
+
+            <!-- 6. Dinstar (Bottom Right) -> Hub -->
+            <g class="connector-group" data-brand="dinstar">
+              <path id="path-dinstar" class="connector-line" d="M 546 408 L 482 344" stroke="url(#lineGradNavyPink)" />
+              <path class="connector-pulse" d="M 546 408 L 482 344" />
+              <circle cx="546" cy="408" r="3" class="node-dot node-dot-navy" />
+              <circle cx="482" cy="344" r="3.2" class="node-dot node-dot-pink" filter="url(#nodeGlow)" />
+            </g>
+          </svg>
+
+          <!-- =================================================
+               CENTRAL FLOATING HUB DASHBOARD
+          ================================================== -->
+          <div class="central-hub" id="centralHub" tabindex="0" aria-label="TechnoStore360 Unified IT Hub">
+            <!-- Dark Navy Header -->
+            <div class="hub-header">
+              <div class="hub-brand">
+                <span class="hub-brand-main">TECHNOSTORE</span><span class="hub-brand-360">360</span>
+              </div>
+              <div class="hub-status-pill">
+                <span class="hub-status-dot" aria-hidden="true"></span>
+                <span>Hub</span>
+              </div>
+            </div>
+
+            <!-- 6 Compact Solution Categories -->
+            <div class="hub-grid">
+              <button type="button" class="hub-category-card" data-category="cloud">
+                <span class="hub-cat-icon icon-blue" aria-hidden="true">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none">
+                    <path d="M6.5 18.5H17.5C19.7 18.5 21.5 16.7 21.5 14.5C21.5 12.5 20 10.8 18 10.6C17.4 7.4 14.6 5 11.2 5C7.4 5 4.4 8 4.4 11.8C4.4 12.1 4.4 12.4 4.5 12.7C3.1 13.3 2.2 14.6 2.2 16.1C2.2 17.5 3.3 18.5 4.7 18.5H6.5Z" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" />
+                  </svg>
+                </span>
+                <span class="hub-cat-label">Cloud</span>
+              </button>
+
+              <button type="button" class="hub-category-card" data-category="security">
+                <span class="hub-cat-icon icon-pink" aria-hidden="true">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none">
+                    <path d="M12 3L4.5 6.2V11.8C4.5 16.5 7.7 20.6 12 22C16.3 20.6 19.5 16.5 19.5 11.8V6.2L12 3Z" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" />
+                    <path d="M9.2 12.3L11.2 14.3L15 10.3" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                </span>
+                <span class="hub-cat-label">Security</span>
+              </button>
+
+              <button type="button" class="hub-category-card" data-category="ai">
+                <span class="hub-cat-icon icon-navy" aria-hidden="true">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none">
+                    <path d="M4 19H20M7 16V11M12 16V7M17 16V10" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+                  </svg>
+                </span>
+                <span class="hub-cat-label">AI Analytics</span>
+              </button>
+
+              <button type="button" class="hub-category-card" data-category="servers">
+                <span class="hub-cat-icon icon-pink" aria-hidden="true">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none">
+                    <rect x="4" y="4.5" width="16" height="6" rx="1.6" stroke="currentColor" stroke-width="1.9" />
+                    <rect x="4" y="13.5" width="16" height="6" rx="1.6" stroke="currentColor" stroke-width="1.9" />
+                    <circle cx="8" cy="7.5" r="0.9" fill="currentColor" />
+                    <circle cx="8" cy="16.5" r="0.9" fill="currentColor" />
+                  </svg>
+                </span>
+                <span class="hub-cat-label">Servers</span>
+              </button>
+
+              <button type="button" class="hub-category-card" data-category="apps">
+                <span class="hub-cat-icon icon-navy" aria-hidden="true">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none">
+                    <rect x="4" y="4" width="6.5" height="6.5" rx="1.5" stroke="currentColor" stroke-width="1.9" />
+                    <rect x="13.5" y="4" width="6.5" height="6.5" rx="1.5" stroke="currentColor" stroke-width="1.9" />
+                    <rect x="4" y="13.5" width="6.5" height="6.5" rx="1.5" stroke="currentColor" stroke-width="1.9" />
+                    <rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1.5" stroke="currentColor" stroke-width="1.9" />
+                  </svg>
+                </span>
+                <span class="hub-cat-label">Apps</span>
+              </button>
+
+              <button type="button" class="hub-category-card" data-category="licensing">
+                <span class="hub-cat-icon icon-pink" aria-hidden="true">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none">
+                    <circle cx="12" cy="12" r="8" stroke="currentColor" stroke-width="1.9" />
+                    <path d="M9.2 12.2L11.1 14.1L15 10.1" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                </span>
+                <span class="hub-cat-label">Licensing</span>
+              </button>
+            </div>
+
+            <!-- Unified IT Progress Bar Footer -->
+            <div class="hub-footer">
+              <div class="hub-progress-track" aria-hidden="true">
+                <div class="hub-progress-fill"></div>
+              </div>
+              <span class="hub-footer-label">Unified IT</span>
+            </div>
+          </div>
+
+          <!-- =================================================
+               SIX SURROUNDING TECHNOLOGY BRAND CARDS
+          ================================================== -->
+
+          <!-- CARD 1: Google Workspace (Upper Left) -->
+          <article
+            class="brand-card card-google"
+            data-brand="google"
+            data-categories="cloud,apps,licensing,security"
+            tabindex="0"
+            role="button"
+            aria-label="Google Workspace: Gmail, Drive, Docs, Meet"
+          >
+            <div class="brand-card-header">
+              <svg class="brand-svg-icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true">
+                <path fill="#4285F4" d="M23.52 12.27c0-.85-.08-1.68-.22-2.48H12v4.69h6.46c-.28 1.5-1.12 2.77-2.39 3.62v3.01h3.87c2.26-2.08 3.58-5.15 3.58-8.84z" />
+                <path fill="#34A853" d="M12 24c3.24 0 5.95-1.07 7.94-2.9l-3.87-3.01c-1.07.72-2.45 1.15-4.07 1.15-3.13 0-5.78-2.11-6.73-4.96H1.27v3.1C3.25 21.31 7.31 24 12 24z" />
+                <path fill="#FBBC05" d="M5.27 14.28A7.19 7.19 0 0 1 4.89 12c0-.79.14-1.56.38-2.28v-3.1H1.27A11.98 11.98 0 0 0 0 12c0 1.94.46 3.77 1.27 5.38l4-3.1z" />
+                <path fill="#EA4335" d="M12 4.76c1.76 0 3.34.61 4.59 1.8l3.44-3.44C17.95 1.19 15.24 0 12 0 7.31 0 3.25 2.69 1.27 6.62l4 3.1c.95-2.85 3.6-4.96 6.73-4.96z" />
+              </svg>
+              <span class="brand-card-title">Google Workspace</span>
+            </div>
+
+            <!-- Official-style Google Workspace Mini App Badges -->
+            <div class="mini-app-row" aria-hidden="true">
+              <!-- Gmail -->
+              <span class="mini-badge badge-gmail" title="Gmail">
+                <svg width="13" height="10" viewBox="0 0 16 12" fill="none">
+                  <path d="M1.5 11V2.5L8 7.3L14.5 2.5V11" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </span>
+              <!-- Drive -->
+              <span class="mini-badge badge-drive" title="Drive">
+                <svg width="13" height="12" viewBox="0 0 16 14" fill="none">
+                  <path d="M5.3 1.5H10.7L14.8 8.5H9.4L5.3 1.5Z" fill="#FBBC05" />
+                  <path d="M5.3 1.5L1.2 8.5L3.9 13L8 6L5.3 1.5Z" fill="#34A853" />
+                  <path d="M3.9 13H12.1L14.8 8.5H6.6L3.9 13Z" fill="#4285F4" />
+                </svg>
+              </span>
+              <!-- Docs -->
+              <span class="mini-badge badge-docs" title="Docs">
+                <svg width="12" height="13" viewBox="0 0 14 16" fill="none">
+                  <rect x="2" y="1" width="10" height="14" rx="1.8" fill="#FFFFFF" fill-opacity="0.22" />
+                  <path d="M4.5 5.5H9.5M4.5 8.5H9.5M4.5 11.5H7.8" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round" />
+                </svg>
+              </span>
+              <!-- Meet -->
+              <span class="mini-badge badge-meet" title="Meet">
+                <svg width="13" height="11" viewBox="0 0 16 12" fill="none">
+                  <rect x="1.5" y="2" width="9" height="8" rx="1.6" fill="#FFFFFF" />
+                  <path d="M11 4.8L14.5 2.5V9.5L11 7.2V4.8Z" fill="#FFFFFF" />
+                </svg>
+              </span>
+            </div>
+
+            <p class="brand-card-sub">Gmail · Drive · Docs · Meet</p>
+          </article>
+
+          <!-- CARD 2: Microsoft 365 (Upper Right) -->
+          <article
+            class="brand-card card-microsoft"
+            data-brand="microsoft"
+            data-categories="cloud,apps,security,licensing"
+            tabindex="0"
+            role="button"
+            aria-label="Microsoft 365: Word, Excel, PPT, Teams"
+          >
+            <div class="brand-card-header">
+              <svg class="brand-svg-icon" width="18" height="18" viewBox="0 0 21 21" aria-hidden="true">
+                <rect x="1" y="1" width="9" height="9" fill="#F25022" />
+                <rect x="11" y="1" width="9" height="9" fill="#7FBA00" />
+                <rect x="1" y="11" width="9" height="9" fill="#00A4EF" />
+                <rect x="11" y="11" width="9" height="9" fill="#FFB900" />
+              </svg>
+              <span class="brand-card-title">Microsoft 365</span>
+            </div>
+
+            <div class="mini-app-row" aria-hidden="true">
+              <span class="mini-badge badge-word">W</span>
+              <span class="mini-badge badge-excel">X</span>
+              <span class="mini-badge badge-ppt">P</span>
+              <span class="mini-badge badge-teams">T</span>
+            </div>
+
+            <p class="brand-card-sub">Word · Excel · PPT · Teams</p>
+          </article>
+
+          <!-- CARD 3: Zoho (Middle Left) -->
+          <article
+            class="brand-card card-zoho"
+            data-brand="zoho"
+            data-categories="cloud,apps,ai,licensing"
+            tabindex="0"
+            role="button"
+            aria-label="Zoho: CRM, Books, Workplace"
+          >
+            <div class="brand-card-header brand-zoho-lockup">
+              <svg class="zoho-cubes" width="44" height="18" viewBox="0 0 48 20" fill="none" aria-hidden="true">
+                <rect x="1" y="3" width="10" height="10" rx="2" transform="rotate(-7 1 3)" fill="#FFFFFF" stroke="#E42527" stroke-width="1.6" />
+                <rect x="12" y="2" width="10" height="10" rx="2" transform="rotate(6 12 2)" fill="#FFFFFF" stroke="#00A651" stroke-width="1.6" />
+                <rect x="23" y="3.5" width="10" height="10" rx="2" transform="rotate(-5 23 3.5)" fill="#FFFFFF" stroke="#0088CE" stroke-width="1.6" />
+                <rect x="34" y="2.5" width="10" height="10" rx="2" transform="rotate(7 34 2.5)" fill="#FFFFFF" stroke="#F7B500" stroke-width="1.6" />
+              </svg>
+              <span class="zoho-wordmark">ZOHO</span>
+            </div>
+            <p class="brand-card-sub">CRM · Books · Workplace</p>
+          </article>
+
+          <!-- CARD 4: Odoo (Middle Right) -->
+          <article
+            class="brand-card card-odoo"
+            data-brand="odoo"
+            data-categories="apps,ai,cloud"
+            tabindex="0"
+            role="button"
+            aria-label="Odoo: ERP, CRM, Accounting"
+          >
+            <div class="brand-card-header brand-odoo-lockup">
+              <span class="odoo-wordmark">
+                <span class="odoo-o">o</span><span class="odoo-doo">doo</span>
+              </span>
+            </div>
+            <p class="brand-card-sub">ERP · CRM · Accounting</p>
+          </article>
+
+          <!-- CARD 5: Wasla Soft (Bottom Left) -->
+          <article
+            class="brand-card card-wasla"
+            data-brand="wasla"
+            data-categories="apps,licensing,servers"
+            tabindex="0"
+            role="button"
+            aria-label="Wasla Soft: Retail POS, Business"
+          >
+            <div class="brand-card-header brand-wasla-lockup">
+              <div class="wasla-logo-stack">
+                <span class="wasla-ar" lang="ar" dir="rtl">وصلة سوفت</span>
+                <span class="wasla-en">
+                  <span class="wasla-navy">wasla</span><span class="wasla-cyan">soft</span>
+                </span>
+              </div>
+            </div>
+            <p class="brand-card-sub">Retail POS · Business</p>
+          </article>
+
+          <!-- CARD 6: Dinstar (Bottom Right) -->
+          <article
+            class="brand-card card-dinstar"
+            data-brand="dinstar"
+            data-categories="servers,security,apps"
+            tabindex="0"
+            role="button"
+            aria-label="Dinstar: VoIP, Communication"
+          >
+            <div class="brand-card-header brand-dinstar-lockup">
+              <svg class="dinstar-waves" width="22" height="16" viewBox="0 0 24 18" fill="none" aria-hidden="true">
+                <path d="M2 14C6 7.5 11.5 4.5 19.5 4.5" stroke="#0088CE" stroke-width="2.1" stroke-linecap="round" />
+                <path d="M5.5 15C8.6 10.2 13 7.8 19.5 7.8" stroke="#189AD6" stroke-width="2" stroke-linecap="round" />
+                <path d="M9.5 15.8C11.6 12.8 14.6 11.2 19.5 11.2" stroke="#4BB5E7" stroke-width="1.9" stroke-linecap="round" />
+              </svg>
+              <span class="dinstar-wordmark">DINSTAR</span>
+            </div>
+            <p class="brand-card-sub">VoIP · Communication</p>
+          </article>
+        </div>
+      </div>
+    </div>
+    </div><!-- /.hero-slide-1 -->
+
+    <!-- =========================================================
+         SLIDE 2 — CLOUD WORKSPACE FOR MODERN BUSINESS (45:55)
+    ========================================================== -->
+    <div class="hero-slide-pane hero-slide-2 is-off-right" data-hero-index="1" aria-hidden="true">
+      <!-- Photorealistic Corporate Office Backdrop + Left Blend Veil -->
+      <div class="cw-bg" aria-hidden="true">
+        <div class="cw-photo-layer">
+          <img
+            src="assets/hero-cloud-office.jpg"
+            alt=""
+            width="1344"
+            height="756"
+            loading="eager"
+            decoding="async"
+            fetchpriority="high"
+          />
+        </div>
+        <div class="cw-white-veil"></div>
+        <div class="cw-ambient-blue"></div>
+        <div class="cw-ambient-pink"></div>
+      </div>
+
+      <div class="hero-container">
+        <!-- LEFT COLUMN (45%) -->
+        <div class="hero-content">
+          <div class="hero-eyebrow cw-anim" style="--cw-delay: 0.05s">
+            <span class="eyebrow-line" aria-hidden="true"></span>
+            <span class="eyebrow-text">SMARTER TECHNOLOGY. BETTER BUSINESS.</span>
+          </div>
+
+          <h2 class="cw-title cw-anim" style="--cw-delay: 0.14s">
+            Cloud Workspace<br />
+            <span class="cw-title-pink">for Modern Business</span>
+          </h2>
+
+          <p class="cw-description cw-anim" style="--cw-delay: 0.22s">
+            Empower your team with Google Workspace — a secure, collaborative and scalable cloud platform for productivity, communication and growth.
+          </p>
+
+          <!-- 4 Minimal Pink Feature Highlights -->
+          <div class="cw-features cw-anim" style="--cw-delay: 0.3s">
+            <div class="cw-feature-pill">
+              <span class="cw-feature-icon" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="7" r="3.2"/><path d="M2.5 20v-1.8a4.5 4.5 0 0 1 4.5-4.5h4a4.5 4.5 0 0 1 4.5 4.5V20"/><circle cx="17.5" cy="8.5" r="2.5"/><path d="M17.5 13.5a3.8 3.8 0 0 1 4 3.8V20"/></svg>
+              </span>
+              <span class="cw-feature-label">Team Collaboration</span>
+            </div>
+
+            <div class="cw-feature-pill">
+              <span class="cw-feature-icon" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.5l7.5 3v6c0 5-3.2 8.8-7.5 10.5C7.7 20.3 4.5 16.5 4.5 11.5v-6L12 2.5Z"/><path d="m9.2 12 2 2 3.8-4"/></svg>
+              </span>
+              <span class="cw-feature-label">Enterprise Security</span>
+            </div>
+
+            <div class="cw-feature-pill">
+              <span class="cw-feature-icon" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3.6 9h16.8M3.6 15h16.8M12 3a13.5 13.5 0 0 1 0 18M12 3a13.5 13.5 0 0 0 0 18"/></svg>
+              </span>
+              <span class="cw-feature-label">Anywhere Access</span>
+            </div>
+
+            <div class="cw-feature-pill">
+              <span class="cw-feature-icon" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-8"/><path d="M17 7h4v4"/></svg>
+              </span>
+              <span class="cw-feature-label">Scalable for Any Business</span>
+            </div>
+          </div>
+
+          <div class="hero-actions cw-actions cw-anim" style="--cw-delay: 0.38s">
+            <button type="button" class="btn-explore" id="cwExploreBtn">
+              <span>Explore Google Workspace</span>
+              <svg class="btn-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M5 12H19M19 12L13.5 6.5M19 12L13.5 17.5" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </button>
+
+            <button type="button" class="btn-quote" id="cwQuoteBtn">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M14 3H7C5.9 3 5 3.9 5 5V19C5 20.1 5.9 21 7 21H17C18.1 21 19 20.1 19 19V8L14 3Z" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" />
+                <path d="M14 3V8H19" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" />
+                <path d="M9 13H15M9 16.5H13" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+              </svg>
+              <span>Get a Quote</span>
+            </button>
+          </div>
+
+          <div class="hero-indicators cw-anim" style="--cw-delay: 0.45s" role="tablist" aria-label="Hero slides">
+            <button type="button" class="indicator-dot" data-hero-dot="0" role="tab" aria-selected="false" aria-label="Slide 1: Unified Enterprise IT Ecosystem"></button>
+            <button type="button" class="indicator-dot is-active" data-hero-dot="1" role="tab" aria-selected="true" aria-label="Slide 2: Cloud Workspace for Modern Business"></button>
+            <button type="button" class="indicator-dot" data-hero-dot="2" role="tab" aria-selected="false" aria-label="Slide 3: Cloud &amp; Security Solutions"></button>
+            <button type="button" class="indicator-dot" data-hero-dot="3" role="tab" aria-selected="false" aria-label="Slide 4: WaslaSoft POS &amp; Business Solutions"></button>
+            <button type="button" class="hero-pause-btn" data-hero-pause aria-pressed="false" aria-label="Pause automatic slide transition" title="Pause autoplay">
+              <svg width="11" height="11" viewBox="0 0 12 12" fill="currentColor" aria-hidden="true"><rect x="2" y="1.5" width="2.8" height="9" rx="0.8"/><rect x="7.2" y="1.5" width="2.8" height="9" rx="0.8"/></svg>
+            </button>
+          </div>
+        </div>
+
+        <!-- RIGHT COLUMN (55%) — INTERACTIVE CLOUD GRAPHIC + 8 APP ICONS + 4 FLOATING CARDS OVER REAL OFFICE SCENE -->
+        <div class="cw-visual">
+          <div class="cw-stage" id="cwStage">
+            <!-- Animated Connection Lines from Cloud to Feature Cards -->
+            <svg class="cw-connectors" viewBox="0 0 720 500" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path class="cw-conn-line" d="M 300 92 L 185 110" />
+              <path class="cw-conn-pulse" d="M 300 92 L 185 110" />
+              <path class="cw-conn-line" d="M 420 92 L 535 110" />
+              <path class="cw-conn-pulse" d="M 420 92 L 535 110" />
+              <path class="cw-conn-line" d="M 275 135 L 155 375" />
+              <path class="cw-conn-pulse" d="M 275 135 L 155 375" />
+              <path class="cw-conn-line" d="M 445 135 L 565 375" />
+              <path class="cw-conn-pulse" d="M 445 135 L 565 375" />
+              <circle cx="185" cy="110" r="3.5" class="cw-conn-dot" />
+              <circle cx="535" cy="110" r="3.5" class="cw-conn-dot" />
+              <circle cx="155" cy="375" r="3.5" class="cw-conn-dot" />
+              <circle cx="565" cy="375" r="3.5" class="cw-conn-dot" />
+            </svg>
+
+            <!-- Central Floating Cloud Hub with Google Branding -->
+            <div class="cw-cloud-hub" role="group" aria-label="Google Workspace Cloud Platform">
+              <span class="cw-cloud-icon-wrap" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24">
+                  <path fill="#4285F4" d="M23.52 12.27c0-.85-.08-1.68-.22-2.48H12v4.69h6.46c-.28 1.5-1.12 2.77-2.39 3.62v3.01h3.87c2.26-2.08 3.58-5.15 3.58-8.84z" />
+                  <path fill="#34A853" d="M12 24c3.24 0 5.95-1.07 7.94-2.9l-3.87-3.01c-1.07.72-2.45 1.15-4.07 1.15-3.13 0-5.78-2.11-6.73-4.96H1.27v3.1C3.25 21.31 7.31 24 12 24z" />
+                  <path fill="#FBBC05" d="M5.27 14.28A7.19 7.19 0 0 1 4.89 12c0-.79.14-1.56.38-2.28v-3.1H1.27A11.98 11.98 0 0 0 0 12c0 1.94.46 3.77 1.27 5.38l4-3.1z" />
+                  <path fill="#EA4335" d="M12 4.76c1.76 0 3.34.61 4.59 1.8l3.44-3.44C17.95 1.19 15.24 0 12 0 7.31 0 3.25 2.69 1.27 6.62l4 3.1c.95-2.85 3.6-4.96 6.73-4.96z" />
+                </svg>
+              </span>
+              <div class="cw-cloud-text">
+                <span class="cw-cloud-brand">Google Workspace</span>
+                <span class="cw-cloud-sub">Cloud Productivity Suite</span>
+              </div>
+            </div>
+
+            <!-- 8 Google Workspace Application Icons -->
+            <div class="cw-apps-bar" role="group" aria-label="Google Workspace applications">
+              <!-- Gmail -->
+              <button type="button" class="cw-app-tile" style="--cw-app-delay: 0s" aria-label="Gmail">
+                <svg width="20" height="16" viewBox="0 0 24 18" fill="none" aria-hidden="true">
+                  <path d="M2 16V4l10 7.5L22 4v12" stroke="#EA4335" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+                  <rect x="2" y="2" width="20" height="14" rx="2" stroke="#4285F4" stroke-width="1.6" />
+                </svg>
+                <span class="cw-app-label">Gmail</span>
+              </button>
+
+              <!-- Drive -->
+              <button type="button" class="cw-app-tile" style="--cw-app-delay: -0.6s" aria-label="Google Drive">
+                <svg width="19" height="17" viewBox="0 0 24 22" fill="none" aria-hidden="true">
+                  <path d="M8 2h8l7 12H15L8 2Z" fill="#FBBC05" />
+                  <path d="M8 2 1 14l4 6 7-12L8 2Z" fill="#34A853" />
+                  <path d="M5 20h14l4-6H9l-4 6Z" fill="#4285F4" />
+                </svg>
+                <span class="cw-app-label">Drive</span>
+              </button>
+
+              <!-- Docs -->
+              <button type="button" class="cw-app-tile" style="--cw-app-delay: -1.2s" aria-label="Google Docs">
+                <svg width="16" height="19" viewBox="0 0 18 22" fill="none" aria-hidden="true">
+                  <rect x="1" y="1" width="16" height="20" rx="2.5" fill="#4285F4" />
+                  <path d="M5 8h8M5 12h8M5 16h5" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" />
+                </svg>
+                <span class="cw-app-label">Docs</span>
+              </button>
+
+              <!-- Sheets -->
+              <button type="button" class="cw-app-tile" style="--cw-app-delay: -1.8s" aria-label="Google Sheets">
+                <svg width="16" height="19" viewBox="0 0 18 22" fill="none" aria-hidden="true">
+                  <rect x="1" y="1" width="16" height="20" rx="2.5" fill="#34A853" />
+                  <rect x="4.5" y="7" width="9" height="8" rx="1" stroke="#FFFFFF" stroke-width="1.5" />
+                  <path d="M4.5 11h9M9 7v8" stroke="#FFFFFF" stroke-width="1.4" />
+                </svg>
+                <span class="cw-app-label">Sheets</span>
+              </button>
+
+              <!-- Slides -->
+              <button type="button" class="cw-app-tile" style="--cw-app-delay: -2.4s" aria-label="Google Slides">
+                <svg width="16" height="19" viewBox="0 0 18 22" fill="none" aria-hidden="true">
+                  <rect x="1" y="1" width="16" height="20" rx="2.5" fill="#FBBC05" />
+                  <rect x="4.5" y="7.5" width="9" height="7" rx="1.2" fill="#FFFFFF" fill-opacity="0.92" />
+                </svg>
+                <span class="cw-app-label">Slides</span>
+              </button>
+
+              <!-- Meet -->
+              <button type="button" class="cw-app-tile" style="--cw-app-delay: -3.0s" aria-label="Google Meet">
+                <svg width="20" height="15" viewBox="0 0 24 18" fill="none" aria-hidden="true">
+                  <rect x="1" y="2" width="14" height="14" rx="2.5" fill="#00897B" />
+                  <path d="M16 6.5 22.5 2.5v13L16 11.5v-5Z" fill="#34A853" />
+                </svg>
+                <span class="cw-app-label">Meet</span>
+              </button>
+
+              <!-- Calendar -->
+              <button type="button" class="cw-app-tile" style="--cw-app-delay: -3.6s" aria-label="Google Calendar">
+                <svg width="18" height="18" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                  <rect x="1.5" y="2.5" width="17" height="16" rx="2.5" fill="#FFFFFF" stroke="#4285F4" stroke-width="1.8" />
+                  <path d="M1.5 7h17" stroke="#4285F4" stroke-width="1.8" />
+                  <text x="10" y="15" text-anchor="middle" font-size="7.5" font-weight="800" fill="#102B4E">31</text>
+                </svg>
+                <span class="cw-app-label">Calendar</span>
+              </button>
+
+              <!-- Chat -->
+              <button type="button" class="cw-app-tile" style="--cw-app-delay: -4.2s" aria-label="Google Chat">
+                <svg width="18" height="18" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                  <path d="M3 4.5A2.5 2.5 0 0 1 5.5 2h9A2.5 2.5 0 0 1 17 4.5v7a2.5 2.5 0 0 1-2.5 2.5H8L4 17.5V14h-.5A2.5 2.5 0 0 1 1 11.5v-7Z" fill="#00AC47" />
+                  <path d="M6.5 7.5h7M6.5 10.2h4.5" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" />
+                </svg>
+                <span class="cw-app-label">Chat</span>
+              </button>
+            </div>
+
+            <!-- 4 Floating Feature Cards -->
+            <button type="button" class="cw-float-card cw-fc-collaborate">
+              <span class="cw-fc-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="7" r="3.2"/><path d="M2.5 20v-1.8a4.5 4.5 0 0 1 4.5-4.5h4a4.5 4.5 0 0 1 4.5 4.5V20"/><circle cx="17.5" cy="8.5" r="2.5"/><path d="M17.5 13.5a3.8 3.8 0 0 1 4 3.8V20"/></svg>
+              </span>
+              <div>
+                <div class="cw-fc-title">Collaborate</div>
+                <div class="cw-fc-sub">Real-time Docs &amp; Meet</div>
+              </div>
+            </button>
+
+            <button type="button" class="cw-float-card cw-fc-secure">
+              <span class="cw-fc-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.5l7.5 3v6c0 5-3.2 8.8-7.5 10.5C7.7 20.3 4.5 16.5 4.5 11.5v-6L12 2.5Z"/><path d="m9.2 12 2 2 3.8-4"/></svg>
+              </span>
+              <div>
+                <div class="cw-fc-title">Stay Secure</div>
+                <div class="cw-fc-sub">Zero-trust DLP &amp; Vault</div>
+              </div>
+            </button>
+
+            <button type="button" class="cw-float-card cw-fc-anywhere">
+              <span class="cw-fc-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+              </span>
+              <div>
+                <div class="cw-fc-title">Work Anywhere</div>
+                <div class="cw-fc-sub">Cloud sync on any device</div>
+              </div>
+            </button>
+
+            <button type="button" class="cw-float-card cw-fc-grow">
+              <span class="cw-fc-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-8"/><path d="M17 7h4v4"/></svg>
+              </span>
+              <div>
+                <div class="cw-fc-title">Grow Together</div>
+                <div class="cw-fc-sub">Scale seats on demand</div>
+              </div>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div><!-- /.hero-slide-2 -->
+
+    <!-- =========================================================
+         SLIDE 3 — CLOUD & SECURITY SOLUTIONS (45:55)
+    ========================================================== -->
+    <div class="hero-slide-pane hero-slide-3 is-off-right" data-hero-index="2" aria-hidden="true">
+      <!-- Enterprise Data Centre Backdrop + Left White Blend Veil -->
+      <div class="cs3-bg" aria-hidden="true">
+        <div class="cs3-photo-layer">
+          <img
+            src="assets/hero-tech-business.jpg"
+            alt=""
+            width="1344"
+            height="756"
+            loading="eager"
+            decoding="async"
+            fetchpriority="high"
+          />
+        </div>
+
+        <!-- Subtle Architectural Enterprise Server Rack Silhouette Corridor -->
+        <svg class="cs3-racks-svg" viewBox="0 0 820 560" fill="none" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMaxYMax slice">
+          <defs>
+            <linearGradient id="rackBody" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#E2ECF7" stop-opacity="0.7" />
+              <stop offset="100%" stop-color="#CBD8EA" stop-opacity="0.45" />
+            </linearGradient>
+            <linearGradient id="rackGlow" x1="0" y1="0" x2="1" y2="0">
+              <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.1" />
+              <stop offset="50%" stop-color="#0078D4" stop-opacity="0.45" />
+              <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.1" />
+            </linearGradient>
+          </defs>
+          <!-- Enterprise Server Racks in Perspective -->
+          <rect x="440" y="60" width="108" height="440" rx="10" fill="url(#rackBody)" stroke="#B8C9E0" stroke-width="1.2" />
+          <rect x="564" y="40" width="116" height="465" rx="10" fill="url(#rackBody)" stroke="#B8C9E0" stroke-width="1.2" />
+          <rect x="696" y="20" width="118" height="490" rx="10" fill="url(#rackBody)" stroke="#B8C9E0" stroke-width="1.2" />
+          <!-- Subtle Blue Server Shelf Illumination -->
+          <g fill="url(#rackGlow)">
+            <rect x="454" y="96" width="80" height="5" rx="2.5" />
+            <rect x="454" y="138" width="80" height="5" rx="2.5" />
+            <rect x="454" y="180" width="80" height="5" rx="2.5" />
+            <rect x="454" y="222" width="80" height="5" rx="2.5" />
+            <rect x="578" y="82" width="88" height="5.5" rx="2.5" />
+            <rect x="578" y="128" width="88" height="5.5" rx="2.5" />
+            <rect x="578" y="174" width="88" height="5.5" rx="2.5" />
+            <rect x="578" y="220" width="88" height="5.5" rx="2.5" />
+            <rect x="710" y="66" width="90" height="6" rx="3" />
+            <rect x="710" y="114" width="90" height="6" rx="3" />
+            <rect x="710" y="162" width="90" height="6" rx="3" />
+            <rect x="710" y="210" width="90" height="6" rx="3" />
+          </g>
+        </svg>
+
+        <div class="cs3-white-veil"></div>
+        <div class="cs3-glow-blue"></div>
+        <div class="cs3-glow-pink"></div>
+      </div>
+
+      <div class="hero-container">
+        <!-- LEFT COLUMN (45%) -->
+        <div class="hero-content">
+          <div class="hero-eyebrow cs3-anim" style="--cs3-delay: 0.05s">
+            <span class="eyebrow-line" aria-hidden="true"></span>
+            <span class="eyebrow-text">SECURE INFRASTRUCTURE. SMARTER BUSINESS.</span>
+          </div>
+
+          <h2 class="cs3-title cs3-anim" style="--cs3-delay: 0.14s">
+            Discover, Compare &amp; Choose<br />
+            <span class="cs3-title-pink">Cloud &amp; Security Solutions</span>
+          </h2>
+
+          <p class="cs3-description cs3-anim" style="--cs3-delay: 0.22s">
+            Empower your business with secure cloud infrastructure, advanced cybersecurity solutions and reliable IT hardware — all compared, consolidated and managed through one powerful platform.
+          </p>
+
+          <!-- 4 Minimal Pink Feature Highlights -->
+          <div class="cs3-features cs3-anim" style="--cs3-delay: 0.3s">
+            <div class="cw-feature-pill">
+              <span class="cw-feature-icon" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6.5 18.5H17.5a4 4 0 0 0 .5-7.9A5.5 5.5 0 0 0 7.2 9 3.8 3.8 0 0 0 6.5 18.5Z"/></svg>
+              </span>
+              <span class="cw-feature-label">Cloud Infrastructure</span>
+            </div>
+
+            <div class="cw-feature-pill">
+              <span class="cw-feature-icon" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.5l7.5 3v6c0 5-3.2 8.8-7.5 10.5C7.7 20.3 4.5 16.5 4.5 11.5v-6L12 2.5Z"/><path d="m9.2 12 2 2 3.8-4"/></svg>
+              </span>
+              <span class="cw-feature-label">Advanced Cybersecurity</span>
+            </div>
+
+            <div class="cw-feature-pill">
+              <span class="cw-feature-icon" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4.5" width="18" height="6" rx="2"/><rect x="3" y="13.5" width="18" height="6" rx="2"/><circle cx="7.5" cy="7.5" r="0.9" fill="currentColor"/><circle cx="7.5" cy="16.5" r="0.9" fill="currentColor"/></svg>
+              </span>
+              <span class="cw-feature-label">Data Protection</span>
+            </div>
+
+            <div class="cw-feature-pill">
+              <span class="cw-feature-icon" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7.5a4 4 0 0 1 8 0V11"/></svg>
+              </span>
+              <span class="cw-feature-label">Secure Business Operations</span>
+            </div>
+          </div>
+
+          <div class="hero-actions cs3-actions cs3-anim" style="--cs3-delay: 0.38s">
+            <button type="button" class="btn-explore" id="cs3ExploreBtn">
+              <span>Explore Solutions</span>
+              <svg class="btn-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M5 12H19M19 12L13.5 6.5M19 12L13.5 17.5" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </button>
+
+            <button type="button" class="btn-quote" id="cs3QuoteBtn">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M14 3H7C5.9 3 5 3.9 5 5V19C5 20.1 5.9 21 7 21H17C18.1 21 19 20.1 19 19V8L14 3Z" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" />
+                <path d="M14 3V8H19" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" />
+                <path d="M9 13H15M9 16.5H13" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+              </svg>
+              <span>Get a Quote</span>
+            </button>
+          </div>
+
+          <div class="hero-indicators cs3-anim" style="--cs3-delay: 0.45s" role="tablist" aria-label="Hero slides">
+            <button type="button" class="indicator-dot" data-hero-dot="0" role="tab" aria-selected="false" aria-label="Slide 1: Unified Enterprise IT Ecosystem"></button>
+            <button type="button" class="indicator-dot" data-hero-dot="1" role="tab" aria-selected="false" aria-label="Slide 2: Cloud Workspace for Modern Business"></button>
+            <button type="button" class="indicator-dot is-active" data-hero-dot="2" role="tab" aria-selected="true" aria-label="Slide 3: Cloud &amp; Security Solutions"></button>
+            <button type="button" class="indicator-dot" data-hero-dot="3" role="tab" aria-selected="false" aria-label="Slide 4: WaslaSoft POS &amp; Business Solutions"></button>
+            <button type="button" class="hero-pause-btn" data-hero-pause aria-pressed="false" aria-label="Pause automatic slide transition" title="Pause autoplay">
+              <svg width="11" height="11" viewBox="0 0 12 12" fill="currentColor" aria-hidden="true"><rect x="2" y="1.5" width="2.8" height="9" rx="0.8"/><rect x="7.2" y="1.5" width="2.8" height="9" rx="0.8"/></svg>
+            </button>
+          </div>
+        </div>
+
+        <!-- RIGHT COLUMN (55%) — INTERACTIVE CLOUD INFRASTRUCTURE + SECURITY SHIELD + AZURE & SITELOCK -->
+        <div class="cs3-visual">
+          <div class="cs3-stage" id="cs3Stage">
+            <!-- Animated Data Flow Connection Lines -->
+            <svg class="cs3-connectors" viewBox="0 0 720 500" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path class="cs3-conn-line" d="M 360 220 L 145 106" />
+              <path class="cs3-conn-pulse-blue" d="M 360 220 L 145 106" />
+              <path class="cs3-conn-line" d="M 360 220 L 575 106" />
+              <path class="cs3-conn-pulse-pink" d="M 360 220 L 575 106" />
+              <path class="cs3-conn-line" d="M 240 270 L 95 268" />
+              <path class="cs3-conn-pulse-blue" d="M 240 270 L 95 268" />
+              <path class="cs3-conn-line" d="M 480 270 L 625 268" />
+              <path class="cs3-conn-pulse-pink" d="M 480 270 L 625 268" />
+              <path class="cs3-conn-line" d="M 280 330 L 140 422" />
+              <path class="cs3-conn-pulse-pink" d="M 280 330 L 140 422" />
+              <path class="cs3-conn-line" d="M 440 330 L 580 422" />
+              <path class="cs3-conn-pulse-blue" d="M 440 330 L 580 422" />
+              <circle cx="145" cy="106" r="3" class="cs3-conn-dot" />
+              <circle cx="575" cy="106" r="3" class="cs3-conn-dot" />
+              <circle cx="140" cy="422" r="3" class="cs3-conn-dot" />
+              <circle cx="580" cy="422" r="3" class="cs3-conn-dot" />
+            </svg>
+
+            <!-- Floating Cloud Security Shield Badge -->
+            <div class="cs3-shield-hub" role="group" aria-label="Zero-Trust Cloud Security">
+              <span class="cs3-shield-icon" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.5l7.5 3v6c0 5-3.2 8.8-7.5 10.5C7.7 20.3 4.5 16.5 4.5 11.5v-6L12 2.5Z"/><path d="m9.2 12 2 2 3.8-4"/></svg>
+              </span>
+              <span class="cs3-shield-title">Cloud Security Shield</span>
+              <span class="cs3-shield-badge">Active</span>
+            </div>
+
+            <!-- Central Cloud Infrastructure Dashboard -->
+            <div class="cs3-dashboard" role="region" aria-label="Cloud Infrastructure Dashboard">
+              <div class="cs3-dash-header">
+                <span class="cs3-dash-brand">CLOUD INFRASTRUCTURE</span>
+                <span class="cs3-dash-status"><span class="cs3-dash-dot"></span>Protected</span>
+              </div>
+              <div class="cs3-dash-body">
+                <div class="cs3-dash-metrics">
+                  <div class="cs3-dash-metric-box">
+                    <div class="cs3-dm-val">99.99%</div>
+                    <div class="cs3-dm-lbl">Server Uptime</div>
+                  </div>
+                  <div class="cs3-dash-metric-box">
+                    <div class="cs3-dm-val is-pink">256-Bit</div>
+                    <div class="cs3-dm-lbl">Zero-Trust SSL</div>
+                  </div>
+                </div>
+                <div class="cs3-dash-bars">
+                  <div>
+                    <div class="cs3-bar-row"><span>Cloud Availability</span><span>Optimal</span></div>
+                    <div class="cs3-bar-track"><div class="cs3-bar-fill-blue"></div></div>
+                  </div>
+                  <div>
+                    <div class="cs3-bar-row"><span>Threat Defense</span><span>Verified</span></div>
+                    <div class="cs3-bar-track"><div class="cs3-bar-fill-pink"></div></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Microsoft Azure Floating Card -->
+            <button type="button" class="cs3-float-card cs3-brand-azure" data-cs3-action="azure">
+              <svg width="28" height="28" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+                <path d="M17.4 4L9.2 26.8H14.6L20.5 9.8L17.4 4Z" fill="#0078D4" />
+                <path d="M18.6 14.5L13.5 23.2L22.5 26.8H28L18.6 14.5Z" fill="#38BDF8" />
+                <path d="M4 26.8H14.6L9.5 18.2L4 26.8Z" fill="#0284C7" />
+              </svg>
+              <div style="text-align:left">
+                <div class="cs3-brand-title">Microsoft Azure</div>
+                <div class="cs3-brand-sub">Cloud Compute &amp; Servers</div>
+              </div>
+            </button>
+
+            <!-- SiteLock Floating Card -->
+            <button type="button" class="cs3-float-card cs3-brand-sitelock" data-cs3-action="sitelock">
+              <svg width="28" height="28" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+                <path d="M16 3L6 7.2V15.4C6 21.8 10.2 27.2 16 29.5C21.8 27.2 26 21.8 26 15.4V7.2L16 3Z" fill="#FFF7ED" stroke="#EA580C" stroke-width="2" />
+                <rect x="11.5" y="14.5" width="9" height="7" rx="1.6" fill="#EA580C" />
+                <path d="M13.5 14.5V12.5a2.5 2.5 0 0 1 5 0v2" stroke="#EA580C" stroke-width="1.8" stroke-linecap="round" />
+              </svg>
+              <div style="text-align:left">
+                <div class="cs3-brand-title">SiteLock</div>
+                <div class="cs3-brand-sub">WAF &amp; Malware Security</div>
+              </div>
+            </button>
+
+            <!-- 4 Smaller Floating Feature Cards -->
+            <button type="button" class="cs3-float-card cs3-mini-card cs3-card-hosting" data-cs3-action="azure">
+              <span class="cs3-mini-icon" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4.5" width="18" height="6" rx="1.8"/><rect x="3" y="13.5" width="18" height="6" rx="1.8"/></svg>
+              </span>
+              <div style="text-align:left">
+                <div class="cs3-mini-title">Cloud Hosting</div>
+                <div class="cs3-mini-sub">Dedicated VMs &amp; Clusters</div>
+              </div>
+            </button>
+
+            <button type="button" class="cs3-float-card cs3-mini-card cs3-card-threat" data-cs3-action="sitelock">
+              <span class="cs3-mini-icon" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2.5l7.5 3v6c0 5-3.2 8.8-7.5 10.5C7.7 20.3 4.5 16.5 4.5 11.5v-6L12 2.5Z"/></svg>
+              </span>
+              <div style="text-align:left">
+                <div class="cs3-mini-title">Threat Protection</div>
+                <div class="cs3-mini-sub">Real-time Malware Defense</div>
+              </div>
+            </button>
+
+            <button type="button" class="cs3-float-card cs3-mini-card cs3-card-access" data-cs3-action="sitelock">
+              <span class="cs3-mini-icon" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7.5a4 4 0 0 1 8 0V11"/></svg>
+              </span>
+              <div style="text-align:left">
+                <div class="cs3-mini-title">Secure Access</div>
+                <div class="cs3-mini-sub">Zero-Trust Identity Controls</div>
+              </div>
+            </button>
+
+            <button type="button" class="cs3-float-card cs3-mini-card cs3-card-backup" data-cs3-action="azure">
+              <span class="cs3-mini-icon" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6.5 18.5H17.5a4 4 0 0 0 .5-7.9A5.5 5.5 0 0 0 7.2 9 3.8 3.8 0 0 0 6.5 18.5Z"/><path d="M12 12v6m0 0-2-2m2 2 2-2"/></svg>
+              </span>
+              <div style="text-align:left">
+                <div class="cs3-mini-title">Data Backup</div>
+                <div class="cs3-mini-sub">Automated DR Recovery</div>
+              </div>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div><!-- /.hero-slide-3 -->
+
+    <!-- =========================================================
+         SLIDE 4 — WASLASOFT POS, RESTAURANT, RETAIL & ZOHO (45:55)
+    ========================================================== -->
+    <div class="hero-slide-pane hero-slide-4 is-off-right" data-hero-index="3" aria-hidden="true">
+      <!-- Realistic Restaurant & Retail Checkout Counter Photography -->
+      <div class="ws4-bg" aria-hidden="true">
+        <div class="ws4-photo-layer">
+          <img
+            src="assets/hero-waslasoft-pos.jpg"
+            alt=""
+            width="1344"
+            height="756"
+            loading="eager"
+            decoding="async"
+            fetchpriority="high"
+          />
+        </div>
+        <div class="ws4-white-veil"></div>
+      </div>
+
+      <div class="hero-container">
+        <!-- LEFT COLUMN (45%) -->
+        <div class="hero-content">
+          <div class="hero-eyebrow ws4-anim" style="--ws4-delay: 0.05s">
+            <span class="eyebrow-line" aria-hidden="true"></span>
+            <span class="eyebrow-text">SMARTER OPERATIONS. BETTER BUSINESS.</span>
+          </div>
+
+          <h2 class="ws4-title ws4-anim" style="--ws4-delay: 0.14s">
+            Transform Your Business<br />
+            <span class="ws4-title-pink">with WaslaSoft Solutions</span>
+          </h2>
+
+          <p class="ws4-description ws4-anim" style="--ws4-delay: 0.22s">
+            Simplify your restaurant, retail and business operations with intelligent POS systems, inventory management, billing and integrated business software solutions — all through TechnoStore360.
+          </p>
+
+          <!-- 4 Minimal Pink Feature Highlights -->
+          <div class="ws4-features ws4-anim" style="--ws4-delay: 0.3s">
+            <div class="cw-feature-pill">
+              <span class="cw-feature-icon" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M7 20h10M12 16v4"/></svg>
+              </span>
+              <span class="cw-feature-label">Smart POS &amp; Billing</span>
+            </div>
+
+            <div class="cw-feature-pill">
+              <span class="cw-feature-icon" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"/><path d="m3.3 7 8.7 5 8.7-5M12 22V12"/></svg>
+              </span>
+              <span class="cw-feature-label">Inventory Management</span>
+            </div>
+
+            <div class="cw-feature-pill">
+              <span class="cw-feature-icon" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9h18v11a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9Z"/><path d="M3 9l1.8-5h14.4L21 9"/><path d="M9 21V14h6v7"/></svg>
+              </span>
+              <span class="cw-feature-label">Restaurant &amp; Retail</span>
+            </div>
+
+            <div class="cw-feature-pill">
+              <span class="cw-feature-icon" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19h16M7 16v-5M12 16V8M17 16v-7"/></svg>
+              </span>
+              <span class="cw-feature-label">Business Analytics</span>
+            </div>
+          </div>
+
+          <div class="hero-actions ws4-actions ws4-anim" style="--ws4-delay: 0.38s">
+            <button type="button" class="btn-explore" id="ws4ExploreBtn">
+              <span>Explore Solutions</span>
+              <svg class="btn-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M5 12H19M19 12L13.5 6.5M19 12L13.5 17.5" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </button>
+
+            <button type="button" class="btn-quote" id="ws4QuoteBtn">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M14 3H7C5.9 3 5 3.9 5 5V19C5 20.1 5.9 21 7 21H17C18.1 21 19 20.1 19 19V8L14 3Z" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" />
+                <path d="M14 3V8H19" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" />
+                <path d="M9 13H15M9 16.5H13" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+              </svg>
+              <span>Get a Quote</span>
+            </button>
+          </div>
+
+          <div class="hero-indicators ws4-anim" style="--ws4-delay: 0.45s" role="tablist" aria-label="Hero slides">
+            <button type="button" class="indicator-dot" data-hero-dot="0" role="tab" aria-selected="false" aria-label="Slide 1: Unified Enterprise IT Ecosystem"></button>
+            <button type="button" class="indicator-dot" data-hero-dot="1" role="tab" aria-selected="false" aria-label="Slide 2: Cloud Workspace for Modern Business"></button>
+            <button type="button" class="indicator-dot" data-hero-dot="2" role="tab" aria-selected="false" aria-label="Slide 3: Cloud &amp; Security Solutions"></button>
+            <button type="button" class="indicator-dot is-active" data-hero-dot="3" role="tab" aria-selected="true" aria-label="Slide 4: WaslaSoft POS &amp; Business Solutions"></button>
+            <button type="button" class="hero-pause-btn" data-hero-pause aria-pressed="false" aria-label="Pause automatic slide transition" title="Pause autoplay">
+              <svg width="11" height="11" viewBox="0 0 12 12" fill="currentColor" aria-hidden="true"><rect x="2" y="1.5" width="2.8" height="9" rx="0.8"/><rect x="7.2" y="1.5" width="2.8" height="9" rx="0.8"/></svg>
+            </button>
+          </div>
+        </div>
+
+        <!-- RIGHT COLUMN (55%) — INTERACTIVE POS ANALYTICS + WASLASOFT & ZOHO CARDS OVER REAL CHECKOUT COUNTER -->
+        <div class="ws4-visual">
+          <div class="ws4-stage" id="ws4Stage">
+            <!-- Animated Connection Lines -->
+            <svg class="ws4-connectors" viewBox="0 0 720 500" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path class="ws4-conn-line" d="M 195 72 L 245 72" />
+              <path class="ws4-conn-pulse" d="M 195 72 L 245 72" />
+              <path class="ws4-conn-line" d="M 475 72 L 525 72" />
+              <path class="ws4-conn-pulse" d="M 475 72 L 525 72" />
+              <path class="ws4-conn-line" d="M 110 112 L 95 162" />
+              <path class="ws4-conn-pulse" d="M 110 112 L 95 162" />
+              <path class="ws4-conn-line" d="M 610 112 L 625 162" />
+              <path class="ws4-conn-pulse" d="M 610 112 L 625 162" />
+              <path class="ws4-conn-line" d="M 95 224 L 110 416" />
+              <path class="ws4-conn-pulse" d="M 95 224 L 110 416" />
+              <path class="ws4-conn-line" d="M 625 224 L 610 416" />
+              <path class="ws4-conn-pulse" d="M 625 224 L 610 416" />
+              <circle cx="95" cy="162" r="3" class="ws4-conn-dot" />
+              <circle cx="625" cy="162" r="3" class="ws4-conn-dot" />
+              <circle cx="110" cy="416" r="3" class="ws4-conn-dot" />
+              <circle cx="610" cy="416" r="3" class="ws4-conn-dot" />
+            </svg>
+
+            <!-- Original WaslaSoft Floating Card -->
+            <button type="button" class="ws4-float-card ws4-brand-wasla" data-brand-trigger="wasla">
+              <div class="wasla-logo-stack">
+                <span class="wasla-ar" lang="ar" dir="rtl">وصلة سوفت</span>
+                <span class="wasla-en">
+                  <span class="wasla-navy">wasla</span><span class="wasla-cyan">soft</span>
+                </span>
+              </div>
+              <span class="ws4-mini-sub">Retail POS · Restaurant ERP</span>
+            </button>
+
+            <!-- Top-Center Animated Sales Analytics & POS Billing Dashboard -->
+            <div class="ws4-sales-widget" role="region" aria-label="Live POS and Sales Analytics">
+              <div class="ws4-widget-top">
+                <span class="ws4-widget-title">LIVE POS ANALYTICS</span>
+                <span class="ws4-widget-pill"><span class="ws4-live-dot"></span>Synced</span>
+              </div>
+              <div class="ws4-chart-bars" aria-hidden="true">
+                <span class="ws4-bar" style="height: 48%; --bar-d: 0s"></span>
+                <span class="ws4-bar" style="height: 64%; --bar-d: -0.4s"></span>
+                <span class="ws4-bar is-pink" style="height: 82%; --bar-d: -0.8s"></span>
+                <span class="ws4-bar" style="height: 58%; --bar-d: -1.2s"></span>
+                <span class="ws4-bar" style="height: 76%; --bar-d: -1.6s"></span>
+                <span class="ws4-bar is-pink" style="height: 95%; --bar-d: -2s"></span>
+                <span class="ws4-bar" style="height: 86%; --bar-d: -2.4s"></span>
+              </div>
+              <div class="ws4-widget-foot">
+                <span>Multi-Store Orders</span>
+                <strong>Real-Time Billing</strong>
+              </div>
+            </div>
+
+            <!-- Original Zoho Floating Card -->
+            <button type="button" class="ws4-float-card ws4-brand-zoho" data-brand-trigger="zoho">
+              <div class="brand-card-header brand-zoho-lockup">
+                <svg class="zoho-cubes" width="44" height="18" viewBox="0 0 48 20" fill="none" aria-hidden="true">
+                  <rect x="1" y="3" width="10" height="10" rx="2" transform="rotate(-7 1 3)" fill="#FFFFFF" stroke="#E42527" stroke-width="1.6" />
+                  <rect x="12" y="2" width="10" height="10" rx="2" transform="rotate(6 12 2)" fill="#FFFFFF" stroke="#00A651" stroke-width="1.6" />
+                  <rect x="23" y="3.5" width="10" height="10" rx="2" transform="rotate(-5 23 3.5)" fill="#FFFFFF" stroke="#0088CE" stroke-width="1.6" />
+                  <rect x="34" y="2.5" width="10" height="10" rx="2" transform="rotate(7 34 2.5)" fill="#FFFFFF" stroke="#F7B500" stroke-width="1.6" />
+                </svg>
+                <span class="zoho-wordmark">ZOHO</span>
+              </div>
+              <span class="ws4-mini-sub">CRM · Books · Workplace</span>
+            </button>
+
+            <!-- 4 Smaller Feature Cards -->
+            <button type="button" class="ws4-float-card ws4-mini-card ws4-card-pos" data-brand-trigger="wasla">
+              <span class="ws4-mini-icon" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M7 20h10M12 16v4"/></svg>
+              </span>
+              <div style="text-align:left">
+                <div class="ws4-mini-title">POS &amp; Billing</div>
+                <div class="ws4-mini-sub">Fast Touch Checkout</div>
+              </div>
+            </button>
+
+            <button type="button" class="ws4-float-card ws4-mini-card ws4-card-inventory" data-brand-trigger="wasla">
+              <span class="ws4-mini-icon" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"/><path d="m3.3 7 8.7 5 8.7-5M12 22V12"/></svg>
+              </span>
+              <div style="text-align:left">
+                <div class="ws4-mini-title">Inventory Control</div>
+                <div class="ws4-mini-sub">Multi-Branch Stock Sync</div>
+              </div>
+            </button>
+
+            <button type="button" class="ws4-float-card ws4-mini-card ws4-card-analytics" data-brand-trigger="zoho">
+              <span class="ws4-mini-icon" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19h16M7 16v-5M12 16V8M17 16v-7"/></svg>
+              </span>
+              <div style="text-align:left">
+                <div class="ws4-mini-title">Sales Analytics</div>
+                <div class="ws4-mini-sub">Daily Reports &amp; Tax</div>
+              </div>
+            </button>
+
+            <button type="button" class="ws4-float-card ws4-mini-card ws4-card-management" data-brand-trigger="zoho">
+              <span class="ws4-mini-icon" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09a1.65 1.65 0 0 0-1-1.51 1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09a1.65 1.65 0 0 0 1.51-1 1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33h.09a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82v.09a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1Z"/></svg>
+              </span>
+              <div style="text-align:left">
+                <div class="ws4-mini-title">Business Management</div>
+                <div class="ws4-mini-sub">Unified POS &amp; Accounting</div>
+              </div>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div><!-- /.hero-slide-4 -->
+  </main>
+
+  <!-- =========================================================
+       TRUSTED BRANDS SHOWCASE — FLOATING BRAND CONSTELLATION
+  ========================================================== -->
+  <section
+    id="trusted-brands"
+    class="tb-section"
+    data-component="TrustedBrandsShowcase"
+    aria-labelledby="tbHeading"
+  >
+    <!-- Innovative Light Background + Subtle Oman Mountain Contour + Flowing Network & Light Trail -->
+    <div class="tb-bg" aria-hidden="true">
+      <div class="tb-bg-gradient"></div>
+      <div class="tb-glow tb-glow-pink"></div>
+      <div class="tb-glow tb-glow-blue"></div>
+
+      <!-- Faint Oman-inspired Al Hajar mountain & arch contour silhouette -->
+      <svg class="tb-oman-silhouette" viewBox="0 0 1440 240" fill="none" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+        <path
+          d="M0 240V190C110 175 190 142 290 156C390 170 460 112 580 124C690 135 760 88 880 104C995 120 1085 68 1210 92C1310 112 1380 86 1440 96V240H0Z"
+          fill="url(#tbMountainGrad)"
+        />
+        <path
+          d="M0 240V212C180 185 320 198 480 172C640 146 780 168 960 138C1130 110 1290 148 1440 128V240H0Z"
+          fill="url(#tbWaveGrad)"
+        />
+        <defs>
+          <linearGradient id="tbMountainGrad" x1="720" y1="68" x2="720" y2="240" gradientUnits="userSpaceOnUse">
+            <stop offset="0%" stop-color="#102B50" stop-opacity="0.045" />
+            <stop offset="100%" stop-color="#EDF6FC" stop-opacity="0" />
+          </linearGradient>
+          <linearGradient id="tbWaveGrad" x1="720" y1="110" x2="720" y2="240" gradientUnits="userSpaceOnUse">
+            <stop offset="0%" stop-color="#55C5D9" stop-opacity="0.06" />
+            <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0" />
+          </linearGradient>
+        </defs>
+      </svg>
+
+      <!-- Subtle Flowing Network Lines & Animated Connection Points -->
+      <svg class="tb-network-svg" viewBox="0 0 1440 440" fill="none" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+        <defs>
+          <linearGradient id="tbTrailGrad" x1="0%" y1="50%" x2="100%" y2="50%">
+            <stop offset="0%" stop-color="#102B50" stop-opacity="0" />
+            <stop offset="28%" stop-color="#102B50" stop-opacity="0.18" />
+            <stop offset="50%" stop-color="#E50070" stop-opacity="0.42" />
+            <stop offset="72%" stop-color="#3B82F6" stop-opacity="0.28" />
+            <stop offset="100%" stop-color="#55C5D9" stop-opacity="0" />
+          </linearGradient>
+          <linearGradient id="tbLightPulse" x1="0%" y1="0%" x2="100%" y2="0%">
+            <stop offset="0%" stop-color="#E50070" stop-opacity="0" />
+            <stop offset="50%" stop-color="#E50070" stop-opacity="0.75" />
+            <stop offset="100%" stop-color="#60A5FA" stop-opacity="0" />
+          </linearGradient>
+        </defs>
+
+        <path class="tb-net-line" d="M-40 236 C 240 186, 480 286, 760 232 C 1040 178, 1260 272, 1480 224" stroke="url(#tbTrailGrad)" />
+        <path class="tb-net-line tb-net-line-secondary" d="M-40 256 C 280 296, 520 202, 820 248 C 1100 290, 1290 210, 1480 246" stroke="url(#tbTrailGrad)" />
+        <path class="tb-light-trail-beam" d="M-40 236 C 240 186, 480 286, 760 232 C 1040 178, 1260 272, 1480 224" stroke="url(#tbLightPulse)" />
+
+        <circle cx="230" cy="215" r="3" class="tb-net-node" />
+        <circle cx="520" cy="256" r="3.2" class="tb-net-node tb-node-pink" />
+        <circle cx="760" cy="232" r="3" class="tb-net-node" />
+        <circle cx="1030" cy="206" r="3.2" class="tb-net-node tb-node-pink" />
+        <circle cx="1260" cy="242" r="3" class="tb-net-node" />
+      </svg>
+
+      <!-- Minimal Floating Particles -->
+      <span class="tb-particle tb-p1"></span>
+      <span class="tb-particle tb-p2"></span>
+      <span class="tb-particle tb-p3"></span>
+      <span class="tb-particle tb-p4"></span>
+      <span class="tb-particle tb-p5"></span>
+    </div>
+
+    <div class="tb-container">
+      <!-- Top Area: Eyebrow, Heading & Supporting Description -->
+      <header class="tb-header">
+        <div class="tb-eyebrow tb-reveal" style="--tb-delay: 0.04s">
+          <span class="tb-eyebrow-line" aria-hidden="true"></span>
+          <span class="tb-eyebrow-text">GLOBAL TECHNOLOGY BRANDS</span>
+          <span class="tb-eyebrow-line" aria-hidden="true"></span>
+        </div>
+
+        <h2 class="tb-title tb-reveal" id="tbHeading" style="--tb-delay: 0.12s">
+          <span class="tb-title-navy">Explore Our</span> <span class="tb-title-pink">Trusted Brands</span>
+        </h2>
+
+        <p class="tb-description tb-reveal" style="--tb-delay: 0.2s">
+          Leading technology brands for every business need.
+        </p>
+      </header>
+
+      <!-- Middle Area: Animated Floating Brand Constellation -->
+      <div class="tb-constellation-wrap tb-reveal" style="--tb-delay: 0.28s">
+        <!-- Travelling Ambient Light Trail Behind Cards -->
+        <div class="tb-ambient-trail" aria-hidden="true"></div>
+
+        <div
+          class="tb-marquee-viewport"
+          id="tbMarqueeViewport"
+          role="region"
+          aria-label="Trusted technology brands showcase"
+        >
+          <div class="tb-marquee-track" id="tbMarqueeTrack"></div>
+        </div>
+      </div>
+
+      <!-- Bottom Area: Minimal Divider, Caption & CTA -->
+      <footer class="tb-footer tb-reveal" style="--tb-delay: 0.36s">
+        <div class="tb-divider" aria-hidden="true"></div>
+        <div class="tb-footer-row">
+          <p class="tb-footer-caption">Leading Technology. One Unified Marketplace.</p>
+          <button type="button" class="tb-explore-all-btn" id="tbExploreAllBtn">
+            <span>Explore All Brands</span>
+            <svg class="tb-cta-arrow" width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M5 12H19M19 12L13.5 6.5M19 12L13.5 17.5" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </button>
+        </div>
+      </footer>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       TOP TRENDING PRODUCTS — FLOATING PRODUCT DISCOVERY GALLERY
+  ========================================================== -->
+  <section
+    id="trending"
+    class="tp-section"
+    data-component="TrendingProductsShowcase"
+    aria-labelledby="trendingHeading"
+  >
+    <div class="tp-bg" aria-hidden="true">
+      <div class="tp-bg-glow-left"></div>
+      <div class="tp-bg-glow-right"></div>
+    </div>
+
+    <div class="tp-container">
+      <!-- Centered Section Header + Separate Carousel Arrows -->
+      <div class="tp-header-wrap">
+        <header class="tp-header tp-reveal" style="--tp-delay: 0.05s">
+          <h2 class="tp-title" id="trendingHeading">
+            <span class="tp-title-navy">Top Trending</span>
+            <span class="tp-title-pink">Products</span>
+            <span class="tp-title-accent" aria-hidden="true"></span>
+          </h2>
+          <p class="tp-description">
+            Top-rated tools and platforms trusted by thousands of teams around the world.
+          </p>
+        </header>
+
+        <!-- Subtle Carousel Prev / Next Controls -->
+        <div class="tp-controls tp-reveal" style="--tp-delay: 0.14s" aria-label="Product carousel controls">
+          <button type="button" class="tp-nav-btn" id="tpPrevBtn" aria-label="Previous products">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M15 18L9 12L15 6" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </button>
+          <button type="button" class="tp-nav-btn" id="tpNextBtn" aria-label="Next products">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M9 18L15 12L9 6" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Horizontal Product Discovery Carousel -->
+      <div class="tp-carousel-viewport" id="tpViewport">
+        <div class="tp-carousel-track" id="tpTrack" role="list"></div>
+      </div>
+
+      <!-- Bottom Progress Indicator & Show More CTA -->
+      <div class="tp-footer tp-reveal" style="--tp-delay: 0.25s">
+        <div class="tp-progress-wrap" aria-hidden="true">
+          <div class="tp-progress-track">
+            <div class="tp-progress-fill" id="tpProgressFill"></div>
+          </div>
+          <span class="tp-progress-label" id="tpProgressLabel">1–4 of 6</span>
+        </div>
+
+        <button type="button" class="tp-show-more-btn" id="tpShowMoreBtn">
+          <span>Show More Products</span>
+          <svg class="tp-btn-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M5 12H19M19 12L13.5 6.5M19 12L13.5 17.5" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       AI & INNOVATIVE PRODUCTS — STICKY VISUAL & SCROLLABLE CATEGORIES
+  ========================================================== -->
+  <section
+    id="ai-products"
+    class="ai-section-wrap"
+    data-component="AIInnovationShowcase"
+    aria-labelledby="aiProductsHeading"
+  >
+    <div class="ai-container">
+      <div class="ai-showcase-card">
+        <!-- Seamless Atmospheric Wave, Particle & Light Trail Backdrop -->
+        <div class="ai-backdrop-fx" aria-hidden="true">
+          <div class="ai-ambient-glow-pink"></div>
+          <div class="ai-ambient-glow-navy"></div>
+
+          <!-- Abstract Flowing Waves Behind Robot -->
+          <svg class="ai-waves-svg" viewBox="0 0 1440 600" fill="none" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+            <defs>
+              <linearGradient id="aiWaveGradA" x1="200" y1="300" x2="1440" y2="260" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#102B50" stop-opacity="0" />
+                <stop offset="45%" stop-color="#E50070" stop-opacity="0.28" />
+                <stop offset="100%" stop-color="#F20B60" stop-opacity="0.45" />
+              </linearGradient>
+              <linearGradient id="aiWaveGradB" x1="160" y1="520" x2="1420" y2="470" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#E50070" stop-opacity="0" />
+                <stop offset="35%" stop-color="#E50070" stop-opacity="0.6" />
+                <stop offset="70%" stop-color="#F22B87" stop-opacity="0.85" />
+                <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.35" />
+              </linearGradient>
+            </defs>
+            <path class="ai-wave-path ai-wave-1" d="M 180 420 C 480 280, 820 460, 1440 210" stroke="url(#aiWaveGradA)" stroke-width="1.5" />
+            <path class="ai-wave-path ai-wave-2" d="M 120 465 C 460 350, 860 510, 1440 290" stroke="url(#aiWaveGradA)" stroke-width="1.2" />
+            <!-- Thin Animated Pink Light Wave Near Bottom -->
+            <path class="ai-bottom-light-wave" d="M 0 546 C 320 512, 680 572, 1080 524 C 1250 504, 1360 518, 1440 532" stroke="url(#aiWaveGradB)" stroke-width="2" />
+          </svg>
+
+          <!-- Minimal Floating Particles -->
+          <span class="ai-particle ai-pt-1"></span>
+          <span class="ai-particle ai-pt-2"></span>
+          <span class="ai-particle ai-pt-3"></span>
+          <span class="ai-particle ai-pt-4"></span>
+          <span class="ai-particle ai-pt-5"></span>
+        </div>
+
+        <!-- Two-Column Composition (Left 58% / Right 42%) -->
+        <div class="ai-layout">
+          <!-- LEFT 58%: Fixed Heading/Description + Scrollable Categories + Slim Progress Rail -->
+          <div class="ai-left-col">
+            <header class="ai-fixed-header">
+              <h2 class="ai-main-heading ai-reveal" id="aiProductsHeading" style="--ai-delay: 0.06s">
+                AI and <span class="ai-heading-innovative">Innovative</span> Products
+              </h2>
+              <p class="ai-main-desc ai-reveal" style="--ai-delay: 0.14s">
+                Explore our range of AI-driven and innovative products designed to simplify complex challenges. From intelligent automation tools to smart gadgets, we bring future-ready solutions that empower businesses and individuals to achieve more with technology.
+              </p>
+            </header>
+
+            <!-- Scrollable Categories + Slim Vertical Progress Indicator -->
+            <div class="ai-scroll-shell ai-reveal" style="--ai-delay: 0.22s">
+              <!-- Slim Vertical Progress Indicator (01 - 04) -->
+              <nav class="ai-progress-rail" aria-label="AI product categories navigation">
+                <div class="ai-rail-track" aria-hidden="true">
+                  <div class="ai-rail-fill" id="aiRailFill"></div>
+                </div>
+                <div class="ai-rail-markers" id="aiRailMarkers" role="tablist" aria-label="AI category steps">
+                  <button type="button" class="ai-rail-marker is-active" data-ai-index="0" role="tab" aria-selected="true" aria-label="01 AI Chatbots and Virtual Assistants">01</button>
+                  <button type="button" class="ai-rail-marker" data-ai-index="1" role="tab" aria-selected="false" aria-label="02 AI Analytics and Automation Tools">02</button>
+                  <button type="button" class="ai-rail-marker" data-ai-index="2" role="tab" aria-selected="false" aria-label="03 AI Image and Video Generators">03</button>
+                  <button type="button" class="ai-rail-marker" data-ai-index="3" role="tab" aria-selected="false" aria-label="04 Smart Integrations">04</button>
+                </div>
+              </nav>
+
+              <!-- Vertically Scrollable Editorial Category List -->
+              <div
+                class="ai-categories-scroller"
+                id="aiCategoriesScroller"
+                tabindex="0"
+                aria-label="Scrollable AI product categories"
+              >
+                <!-- 01: AI Chatbots & Virtual Assistants -->
+                <article class="ai-cat-item is-active" data-ai-cat="0" tabindex="0">
+                  <div class="ai-cat-accent-bar" aria-hidden="true"></div>
+                  <div class="ai-cat-icon-box" aria-hidden="true">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
+                      <circle cx="9.5" cy="12" r="0.8" fill="currentColor" />
+                      <circle cx="12.5" cy="12" r="0.8" fill="currentColor" />
+                      <circle cx="15.5" cy="12" r="0.8" fill="currentColor" />
+                    </svg>
+                  </div>
+                  <div class="ai-cat-body">
+                    <div class="ai-cat-title-row">
+                      <span class="ai-cat-num">01</span>
+                      <h3 class="ai-cat-title">AI Chatbots &amp; Virtual Assistants</h3>
+                    </div>
+                    <p class="ai-cat-desc">
+                      Intelligent conversational solutions that improve customer engagement and automate everyday interactions.
+                    </p>
+                    <ul class="ai-cat-features">
+                      <li>Intelligent customer support</li>
+                      <li>Automated conversations</li>
+                      <li>24/7 virtual assistance</li>
+                    </ul>
+                  </div>
+                </article>
+
+                <!-- 02: AI Analytics & Automation Tools -->
+                <article class="ai-cat-item" data-ai-cat="1" tabindex="0">
+                  <div class="ai-cat-accent-bar" aria-hidden="true"></div>
+                  <div class="ai-cat-icon-box" aria-hidden="true">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                      <rect x="6" y="6" width="12" height="12" rx="2.5" />
+                      <path d="M9 1v3M15 1v3M9 20v3M15 20v3M20 9h3M20 15h3M1 9h3M1 15h3" />
+                      <path d="M9.5 14v-2.5M12 14V9.5M14.5 14v-3.5" />
+                    </svg>
+                  </div>
+                  <div class="ai-cat-body">
+                    <div class="ai-cat-title-row">
+                      <span class="ai-cat-num">02</span>
+                      <h3 class="ai-cat-title">AI Analytics &amp; Automation Tools</h3>
+                    </div>
+                    <p class="ai-cat-desc">
+                      Transform business data into actionable insights and simplify repetitive workflows.
+                    </p>
+                    <ul class="ai-cat-features">
+                      <li>Intelligent data analytics</li>
+                      <li>Automated business workflows</li>
+                      <li>Smarter decision-making</li>
+                    </ul>
+                  </div>
+                </article>
+
+                <!-- 03: AI Image & Video Generators -->
+                <article class="ai-cat-item" data-ai-cat="2" tabindex="0">
+                  <div class="ai-cat-accent-bar" aria-hidden="true"></div>
+                  <div class="ai-cat-icon-box" aria-hidden="true">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                      <rect x="3" y="5" width="16" height="14" rx="2.5" />
+                      <path d="M7 15l3.2-3.2a1.2 1.2 0 0 1 1.7 0L15 15" />
+                      <path d="M19 3v3M20.5 4.5h-3M19 10v2M20 11h-2" />
+                    </svg>
+                  </div>
+                  <div class="ai-cat-body">
+                    <div class="ai-cat-title-row">
+                      <span class="ai-cat-num">03</span>
+                      <h3 class="ai-cat-title">AI Image &amp; Video Generators</h3>
+                    </div>
+                    <p class="ai-cat-desc">
+                      Create professional visual content using advanced generative AI technologies.
+                    </p>
+                    <ul class="ai-cat-features">
+                      <li>AI-powered image generation</li>
+                      <li>Intelligent video creation</li>
+                      <li>Creative content automation</li>
+                    </ul>
+                  </div>
+                </article>
+
+                <!-- 04: Smart Integrations -->
+                <article class="ai-cat-item" data-ai-cat="3" tabindex="0">
+                  <div class="ai-cat-accent-bar" aria-hidden="true"></div>
+                  <div class="ai-cat-icon-box" aria-hidden="true">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                      <circle cx="12" cy="12" r="2.8" />
+                      <path d="M12 7.5V9.2M12 14.8v1.7M7.5 12h1.7M14.8 12h1.7" />
+                      <circle cx="5" cy="5.5" r="2" />
+                      <circle cx="19" cy="5.5" r="2" />
+                      <circle cx="5" cy="18.5" r="2" />
+                      <circle cx="19" cy="18.5" r="2" />
+                      <path d="M6.6 7l3.2 3M17.4 7l-3.2 3M6.6 17l3.2-3M17.4 17l-3.2-3" />
+                    </svg>
+                  </div>
+                  <div class="ai-cat-body">
+                    <div class="ai-cat-title-row">
+                      <span class="ai-cat-num">04</span>
+                      <h3 class="ai-cat-title">Smart Integrations</h3>
+                    </div>
+                    <p class="ai-cat-desc">
+                      Connect business applications, systems and intelligent technologies into a unified digital ecosystem.
+                    </p>
+                    <ul class="ai-cat-features">
+                      <li>Seamless application integration</li>
+                      <li>Connected business workflows</li>
+                      <li>Intelligent system automation</li>
+                    </ul>
+                  </div>
+                </article>
+              </div>
+            </div>
+          </div>
+
+          <!-- RIGHT 42%: Fixed Seamless Humanoid Robot Visual -->
+          <div class="ai-right-col ai-reveal-robot" aria-hidden="false">
+            <div class="ai-robot-backdrop-sheen" aria-hidden="true"></div>
+            <img
+              src="assets/ai-robot.jpg"
+              alt="TechnoStore360 Futuristic Humanoid AI Robot"
+              class="ai-robot-visual"
+              loading="lazy"
+            />
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       PARTNER & RESELLER PROGRAM — BUSINESS GROWTH SHOWCASE
+  ========================================================== -->
+  <section
+    id="partner-program"
+    class="pr-section-wrap"
+    data-component="PartnerResellerShowcase"
+    aria-labelledby="partnerHeading"
+  >
+    <div class="pr-container">
+      <div class="pr-banner" id="prBanner">
+        <!-- Layered Soft White -> Blush Pink -> Lavender / Ice Blue Backdrop & Subtle Curves -->
+        <div class="pr-bg" aria-hidden="true">
+          <div class="pr-glow-pink"></div>
+          <div class="pr-glow-blue"></div>
+
+          <svg class="pr-bg-lines" viewBox="0 0 1440 380" fill="none" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+            <defs>
+              <linearGradient id="prCurveGrad" x1="0" y1="190" x2="1440" y2="190" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#E50070" stop-opacity="0" />
+                <stop offset="38%" stop-color="#E50070" stop-opacity="0.14" />
+                <stop offset="72%" stop-color="#102B50" stop-opacity="0.12" />
+                <stop offset="100%" stop-color="#55C5D9" stop-opacity="0" />
+              </linearGradient>
+            </defs>
+            <path d="M -40 310 C 320 220, 680 350, 1080 180 C 1250 110, 1380 130, 1480 95" stroke="url(#prCurveGrad)" stroke-width="1.3" />
+            <path d="M -40 90 C 380 170, 740 60, 1180 220 C 1320 270, 1410 240, 1480 225" stroke="url(#prCurveGrad)" stroke-width="1" stroke-dasharray="6 7" />
+            <circle cx="385" cy="264" r="3" fill="#E50070" fill-opacity="0.28" />
+            <circle cx="1010" cy="196" r="3" fill="#102B50" fill-opacity="0.24" />
+          </svg>
+        </div>
+
+        <!-- Unified 3-Area Horizontal Layout (22% / 48% / 30%) -->
+        <div class="pr-layout">
+          <!-- LEFT 22%: Animated 25% Highlight + Partial Circular Ring + Growth Accents -->
+          <div class="pr-stat-col pr-reveal" style="--pr-delay: 0.08s">
+            <div class="pr-stat-orbit" id="prStatOrbit">
+              <!-- Thin Partially Completed Circular Ring & Upward Accents -->
+              <svg class="pr-ring-svg" viewBox="0 0 210 210" fill="none" aria-hidden="true">
+                <defs>
+                  <linearGradient id="prRingGrad" x1="20" y1="190" x2="190" y2="20" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stop-color="#F22B87" />
+                    <stop offset="60%" stop-color="#E50070" />
+                    <stop offset="100%" stop-color="#102B50" />
+                  </linearGradient>
+                </defs>
+                <!-- Faint outer track -->
+                <circle cx="105" cy="105" r="88" stroke="#E50070" stroke-opacity="0.1" stroke-width="2" stroke-dasharray="4 6" />
+                <!-- Animated partial arc (~72% circle) -->
+                <circle
+                  id="prRingArc"
+                  class="pr-ring-arc"
+                  cx="105"
+                  cy="105"
+                  r="82"
+                  stroke="url(#prRingGrad)"
+                  stroke-width="3.5"
+                  stroke-linecap="round"
+                  transform="rotate(-118 105 105)"
+                />
+                <!-- Subtle upward-trending accent lines -->
+                <path class="pr-trend-line" d="M 38 158 L 58 144 L 72 150 L 96 128" stroke="#E50070" stroke-opacity="0.35" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+                <circle cx="174" cy="54" r="4" fill="#E50070" class="pr-orbit-dot" />
+                <circle cx="44" cy="58" r="2.8" fill="#102B50" fill-opacity="0.45" />
+              </svg>
+
+              <div class="pr-stat-glow" aria-hidden="true"></div>
+              <div class="pr-stat-value" aria-label="25 percent">
+                <span id="prCounterNum">25</span><span class="pr-stat-pct">%</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- CENTER 48%: Heading, Description & Become a Reseller CTA -->
+          <div class="pr-content-col">
+            <h2 class="pr-heading pr-reveal" id="partnerHeading" style="--pr-delay: 0.14s">
+              <span class="pr-heading-navy">Partner &amp;</span>
+              <span class="pr-heading-pink">Reseller Program</span>
+            </h2>
+
+            <p class="pr-description pr-reveal" style="--pr-delay: 0.22s">
+              Access wholesale margins, deal registration support, and high recurring payouts across leading software and tech brands.
+            </p>
+
+            <div class="pr-actions pr-reveal" style="--pr-delay: 0.3s">
+              <button type="button" class="pr-cta-btn" id="becomeResellerBtn">
+                <span>Become a Reseller</span>
+                <svg class="pr-cta-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d="M5 12H19M19 12L13.5 6.5M19 12L13.5 17.5" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </button>
+            </div>
+          </div>
+
+          <!-- RIGHT 30%: Floating 3D Partnership & Growth Illustration -->
+          <div class="pr-visual-col pr-reveal-visual">
+            <div class="pr-visual-stage" id="prVisualStage">
+              <div class="pr-visual-aura" aria-hidden="true"></div>
+              <div class="pr-metallic-sheen" aria-hidden="true"></div>
+
+              <!-- Subtle Animated Network Nodes & Chart Accent Overlay -->
+              <svg class="pr-visual-fx" viewBox="0 0 420 320" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <path class="pr-fx-orbit" d="M 52 210 C 120 75, 295 55, 368 175" stroke="#E50070" stroke-opacity="0.28" stroke-width="1.3" stroke-dasharray="5 6" />
+                <circle cx="84" cy="154" r="4" class="pr-fx-node pr-fx-node-pink" />
+                <circle cx="332" cy="126" r="4" class="pr-fx-node pr-fx-node-navy" />
+                <circle cx="352" cy="218" r="3.5" class="pr-fx-node pr-fx-node-pink" />
+              </svg>
+
+              <img
+                src="assets/partner-handshake.jpg"
+                alt="TechnoStore360 3D Enterprise Partnership Handshake and Growth Analytics"
+                class="pr-handshake-img"
+                loading="lazy"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       GET SMART STACK RECOMMENDATIONS — CENTERED 5-STEP ADVISOR
+  ========================================================== -->
+  <section
+    id="stack-recommendations"
+    class="sr-section-wrap"
+    data-component="SmartStackRecommendations"
+    aria-labelledby="srHeading"
+  >
+    <div class="sr-container">
+      <div class="sr-card">
+        <!-- Subtle Ice-Blue & Blush-Pink Ambient Gradient -->
+        <div class="sr-bg" aria-hidden="true">
+          <div class="sr-glow-blue"></div>
+          <div class="sr-glow-pink"></div>
+        </div>
+
+        <div class="sr-inner">
+          <!-- Centered Heading & Description -->
+          <header class="sr-header">
+            <h2 class="sr-heading sr-reveal" id="srHeading" style="--sr-delay: 0.05s">
+              <span class="sr-heading-navy">Get Smart Stack</span>
+              <span class="sr-heading-pink">Recommendations</span>
+              <span class="sr-heading-underline" aria-hidden="true"></span>
+            </h2>
+            <p class="sr-description sr-reveal" style="--sr-delay: 0.12s">
+              Answer 5 quick questions about your company, budget, and workflows, and our algorithm will suggest optimal tech packs.
+            </p>
+          </header>
+
+          <!-- Centered Horizontal 5-Step Progress Indicator -->
+          <div class="sr-stepper sr-reveal" id="srStepper" style="--sr-delay: 0.18s" role="tablist" aria-label="Recommendation steps">
+            <div class="sr-stepper-track" aria-hidden="true">
+              <div class="sr-stepper-fill" id="srStepperFill"></div>
+            </div>
+            <button type="button" class="sr-step-node is-active" data-sr-step="0" role="tab" aria-selected="true" aria-label="Step 1">1</button>
+            <button type="button" class="sr-step-node" data-sr-step="1" role="tab" aria-selected="false" aria-label="Step 2">2</button>
+            <button type="button" class="sr-step-node" data-sr-step="2" role="tab" aria-selected="false" aria-label="Step 3">3</button>
+            <button type="button" class="sr-step-node" data-sr-step="3" role="tab" aria-selected="false" aria-label="Step 4">4</button>
+            <button type="button" class="sr-step-node" data-sr-step="4" role="tab" aria-selected="false" aria-label="Step 5">5</button>
+          </div>
+
+          <!-- Centered Question / Results Stage -->
+          <div class="sr-stage" id="srStage">
+            <!-- STEP 1: Business Type -->
+            <div class="sr-step-view is-active" data-sr-panel="0">
+              <h3 class="sr-question sr-reveal" style="--sr-delay: 0.24s">What is your business type?</h3>
+
+              <div class="sr-cards-row sr-reveal" style="--sr-delay: 0.3s">
+                <button type="button" class="sr-option-card" data-sr-biz="Startup" aria-pressed="false">
+                  <span class="sr-opt-check" aria-hidden="true">
+                    <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+                  </span>
+                  <span class="sr-opt-icon-circle" aria-hidden="true">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"/>
+                      <path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"/>
+                      <path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0"/>
+                      <path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"/>
+                    </svg>
+                  </span>
+                  <span class="sr-opt-label">Startup</span>
+                </button>
+
+                <button type="button" class="sr-option-card" data-sr-biz="SMB (Mid-Market)" aria-pressed="false">
+                  <span class="sr-opt-check" aria-hidden="true">
+                    <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+                  </span>
+                  <span class="sr-opt-icon-circle" aria-hidden="true">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round">
+                      <rect x="6" y="3" width="12" height="18" rx="1.5"/>
+                      <path d="M10 7h1M13 7h1M10 11h1M13 11h1M10 15h4"/>
+                    </svg>
+                  </span>
+                  <span class="sr-opt-label">SMB (Mid-Market)</span>
+                </button>
+
+                <button type="button" class="sr-option-card" data-sr-biz="Enterprise" aria-pressed="false">
+                  <span class="sr-opt-check" aria-hidden="true">
+                    <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+                  </span>
+                  <span class="sr-opt-icon-circle" aria-hidden="true">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M3 21h18"/>
+                      <path d="M5 21V6l7-3 7 3v15"/>
+                      <path d="M9 9h1M14 9h1M9 13h1M14 13h1M9 17h1M14 17h1"/>
+                    </svg>
+                  </span>
+                  <span class="sr-opt-label">Enterprise</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- STEP 2: Solutions (Multi-select) -->
+            <div class="sr-step-view" data-sr-panel="1">
+              <h3 class="sr-question">What solutions are you looking for?</h3>
+
+              <div class="sr-cards-grid-3">
+                <button type="button" class="sr-option-card sr-card-sm" data-sr-solution="Cloud Workspace &amp; Collaboration" aria-pressed="false">
+                  <span class="sr-opt-check" aria-hidden="true"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6 9 17l-5-5"/></svg></span>
+                  <span class="sr-opt-icon-circle sr-circle-sm" aria-hidden="true">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85"><path d="M6.5 19h11a4.5 4.5 0 0 0 .9-8.9A5.5 5.5 0 0 0 7.6 8.4 4 4 0 0 0 6.5 19Z"/></svg>
+                  </span>
+                  <span class="sr-opt-label">Cloud Workspace &amp; Collaboration</span>
+                </button>
+
+                <button type="button" class="sr-option-card sr-card-sm" data-sr-solution="ERP &amp; Business Management" aria-pressed="false">
+                  <span class="sr-opt-check" aria-hidden="true"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6 9 17l-5-5"/></svg></span>
+                  <span class="sr-opt-icon-circle sr-circle-sm" aria-hidden="true">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85"><path d="M12 3L3 7.5l9 4.5 9-4.5L12 3Z"/><path d="M3 12l9 4.5 9-4.5"/><path d="M3 16.5L12 21l9-4.5"/></svg>
+                  </span>
+                  <span class="sr-opt-label">ERP &amp; Business Management</span>
+                </button>
+
+                <button type="button" class="sr-option-card sr-card-sm" data-sr-solution="IT Security &amp; Compliance" aria-pressed="false">
+                  <span class="sr-opt-check" aria-hidden="true"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6 9 17l-5-5"/></svg></span>
+                  <span class="sr-opt-icon-circle sr-circle-sm" aria-hidden="true">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85"><path d="M12 2.5l7.5 3v6c0 5-3.2 8.8-7.5 10.5C7.7 20.3 4.5 16.5 4.5 11.5v-6L12 2.5Z"/></svg>
+                  </span>
+                  <span class="sr-opt-label">IT Security &amp; Compliance</span>
+                </button>
+
+                <button type="button" class="sr-option-card sr-card-sm" data-sr-solution="Hardware &amp; Networking" aria-pressed="false">
+                  <span class="sr-opt-check" aria-hidden="true"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6 9 17l-5-5"/></svg></span>
+                  <span class="sr-opt-icon-circle sr-circle-sm" aria-hidden="true">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85"><rect x="3" y="4" width="18" height="6" rx="2"/><rect x="3" y="14" width="18" height="6" rx="2"/></svg>
+                  </span>
+                  <span class="sr-opt-label">Hardware &amp; Networking</span>
+                </button>
+
+                <button type="button" class="sr-option-card sr-card-sm" data-sr-solution="Email &amp; Communication" aria-pressed="false">
+                  <span class="sr-opt-check" aria-hidden="true"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6 9 17l-5-5"/></svg></span>
+                  <span class="sr-opt-icon-circle sr-circle-sm" aria-hidden="true">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+                  </span>
+                  <span class="sr-opt-label">Email &amp; Communication</span>
+                </button>
+
+                <button type="button" class="sr-option-card sr-card-sm" data-sr-solution="AI &amp; Business Analytics" aria-pressed="false">
+                  <span class="sr-opt-check" aria-hidden="true"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6 9 17l-5-5"/></svg></span>
+                  <span class="sr-opt-icon-circle sr-circle-sm" aria-hidden="true">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85"><path d="M3 3v18h18"/><path d="m7 14 4-4 3 3 5-6"/></svg>
+                  </span>
+                  <span class="sr-opt-label">AI &amp; Business Analytics</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- STEP 3: Budget -->
+            <div class="sr-step-view" data-sr-panel="2">
+              <h3 class="sr-question">Set your preferred budget range</h3>
+
+              <div class="sr-cards-row">
+                <button type="button" class="sr-option-card" data-sr-budget="Under INR 25,000 / month" aria-pressed="false">
+                  <span class="sr-opt-check" aria-hidden="true"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6 9 17l-5-5"/></svg></span>
+                  <span class="sr-opt-icon-circle" aria-hidden="true">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85"><circle cx="12" cy="12" r="9"/><path d="M12 7v10M9.5 10h5"/></svg>
+                  </span>
+                  <span class="sr-opt-label">Under INR 25,000 / month</span>
+                </button>
+
+                <button type="button" class="sr-option-card" data-sr-budget="INR 25,000 – 1,00,000 / month" aria-pressed="false">
+                  <span class="sr-opt-check" aria-hidden="true"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6 9 17l-5-5"/></svg></span>
+                  <span class="sr-opt-icon-circle" aria-hidden="true">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85"><circle cx="12" cy="12" r="9"/><path d="M12 7v10M8.5 10h7M9 14h6"/></svg>
+                  </span>
+                  <span class="sr-opt-label">INR 25,000 – 1,00,000 / month</span>
+                </button>
+
+                <button type="button" class="sr-option-card" data-sr-budget="Enterprise Volume Licensing" aria-pressed="false">
+                  <span class="sr-opt-check" aria-hidden="true"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6 9 17l-5-5"/></svg></span>
+                  <span class="sr-opt-icon-circle" aria-hidden="true">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85"><path d="M12 2l3 7h7l-5.5 4.2 2 7.3L12 16.5l-6.5 4 2-7.3L2 9h7l3-7Z"/></svg>
+                  </span>
+                  <span class="sr-opt-label">Enterprise Volume Licensing</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- STEP 4: Workflows -->
+            <div class="sr-step-view" data-sr-panel="3">
+              <h3 class="sr-question">Analyse your primary workflow</h3>
+
+              <div class="sr-cards-row">
+                <button type="button" class="sr-option-card" data-sr-workflow="Remote &amp; Hybrid Collaboration" aria-pressed="false">
+                  <span class="sr-opt-check" aria-hidden="true"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6 9 17l-5-5"/></svg></span>
+                  <span class="sr-opt-icon-circle" aria-hidden="true">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85"><circle cx="9" cy="7" r="3"/><path d="M3 20v-2a4 4 0 0 1 4-4h4a4 4 0 0 1 4 4v2"/><circle cx="18" cy="9" r="2.5"/><path d="M18 14a3.5 3.5 0 0 1 3.5 3.5V20"/></svg>
+                  </span>
+                  <span class="sr-opt-label">Remote &amp; Hybrid Collaboration</span>
+                </button>
+
+                <button type="button" class="sr-option-card" data-sr-workflow="Retail POS &amp; ERP Automation" aria-pressed="false">
+                  <span class="sr-opt-check" aria-hidden="true"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6 9 17l-5-5"/></svg></span>
+                  <span class="sr-opt-icon-circle" aria-hidden="true">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M7 20h10M12 16v4"/></svg>
+                  </span>
+                  <span class="sr-opt-label">Retail POS &amp; ERP Automation</span>
+                </button>
+
+                <button type="button" class="sr-option-card" data-sr-workflow="Security &amp; Infrastructure Resilience" aria-pressed="false">
+                  <span class="sr-opt-check" aria-hidden="true"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6 9 17l-5-5"/></svg></span>
+                  <span class="sr-opt-icon-circle" aria-hidden="true">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85"><path d="M12 2.5l7.5 3v6c0 5-3.2 8.8-7.5 10.5C7.7 20.3 4.5 16.5 4.5 11.5v-6L12 2.5Z"/></svg>
+                  </span>
+                  <span class="sr-opt-label">Security &amp; Infrastructure Resilience</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- STEP 5: Smart Stack Recommendations Summary -->
+            <div class="sr-step-view" data-sr-panel="4">
+              <h3 class="sr-question">Your Smart Stack Recommendations</h3>
+              <div class="sr-rec-tags" id="srRecTags"></div>
+              <div class="sr-rec-list" id="srRecList"></div>
+            </div>
+          </div>
+
+          <!-- Centered Navigation Controls -->
+          <div class="sr-nav sr-reveal" style="--sr-delay: 0.36s">
+            <button type="button" class="sr-btn-prev" id="srPrevBtn" hidden>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M19 12H5M5 12L11 6M5 12L11 18" />
+              </svg>
+              <span>Previous</span>
+            </button>
+
+            <button type="button" class="sr-btn-restart" id="srRestartBtn" hidden>
+              <span>Restart</span>
+            </button>
+
+            <button type="button" class="sr-btn-next" id="srNextBtn" disabled>
+              <span id="srNextLabel">Next Step</span>
+              <svg class="sr-btn-arrow" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12H19M19 12L13 6M19 12L13 18" />
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       CUSTOMER CASE STUDIES — ENTERPRISE SUCCESS SHOWCASE
+  ========================================================== -->
+  <section
+    id="case-studies"
+    class="cs-section-wrap"
+    data-component="CustomerSuccessShowcase"
+    aria-labelledby="caseStudiesHeading"
+  >
+    <div class="cs-bg" aria-hidden="true">
+      <div class="cs-glow-blue"></div>
+      <div class="cs-glow-pink"></div>
+      <div class="cs-glow-lavender"></div>
+    </div>
+
+    <div class="cs-container">
+      <header class="cs-header">
+        <h2 class="cs-heading cs-reveal" id="caseStudiesHeading" style="--cs-delay: 0.05s">
+          <span class="cs-heading-navy">Customer</span>
+          <span class="cs-heading-pink">Case Studies</span>
+          <span class="cs-heading-underline" aria-hidden="true"></span>
+        </h2>
+        <p class="cs-description cs-reveal" style="--cs-delay: 0.14s">
+          Real results from businesses scaling with the right software and infrastructure.
+        </p>
+      </header>
+
+      <!-- Dynamic 3-Card Horizontal Case Study Showcase -->
+      <div class="cs-viewport" id="csViewport">
+        <div class="cs-track" id="csTrack" role="list"></div>
+      </div>
+
+      <!-- Centered Bottom CTA -->
+      <div class="cs-footer cs-reveal" style="--cs-delay: 0.36s">
+        <button type="button" class="cs-view-all-btn" id="csViewAllBtn">
+          <span>View all case studies</span>
+          <svg class="cs-view-all-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M5 12H19M19 12L13 6M19 12L13 18" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       WHY BUY THROUGH TECHNOSTORE360 — COMPARISON TABLE
+  ========================================================== -->
+  <section
+    id="why-technostore"
+    class="wc-section"
+    data-component="WhyCompareSection"
+    aria-labelledby="wcCompareHeading"
+  >
+    <div class="wc-bg" aria-hidden="true">
+      <div class="wc-glow-blue"></div>
+      <div class="wc-glow-pink"></div>
+    </div>
+
+    <div class="wc-container">
+      <header class="wc-header">
+        <h2 class="wc-heading" id="wcCompareHeading">
+          <span class="wc-heading-navy">Why Buy Through</span>
+          <span class="wc-heading-pink">TechnoStore360</span>
+          <span class="wc-heading-underline" aria-hidden="true"></span>
+        </h2>
+        <p class="wc-description">
+          Compare direct vendor procurement with our consolidated business marketplace advantages.
+        </p>
+      </header>
+
+      <div class="wc-table-shell">
+        <div class="wc-scroll" id="wcScroll">
+          <table class="wc-table" id="wcTable">
+            <colgroup>
+              <col class="wc-col-cap-w" />
+              <col class="wc-col-ts-w" />
+              <col class="wc-col-brand-w" />
+              <col class="wc-col-reseller-w" />
+            </colgroup>
+            <thead>
+              <tr>
+                <th scope="col" class="wc-th-cap">Capability</th>
+                <th scope="col" class="wc-th-ts wc-col-ts">TechnoStore360</th>
+                <th scope="col" class="wc-th-neutral">Direct from Brand</th>
+                <th scope="col" class="wc-th-neutral wc-th-last">Generic IT Reseller</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr class="wc-row" style="--wc-row-delay: 0.2s">
+                <td class="wc-cell-cap">Instant multi-vendor checkout (Google, Zoho, etc.)</td>
+                <td class="wc-cell-val wc-col-ts">
+                  <span class="wc-check-ts" aria-label="Included">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg>
+                  </span>
+                </td>
+                <td class="wc-cell-val"><span class="wc-dash" aria-label="Not available">—</span></td>
+                <td class="wc-cell-val"><span class="wc-dash" aria-label="Not available">—</span></td>
+              </tr>
+              <tr class="wc-row" style="--wc-row-delay: 0.26s">
+                <td class="wc-cell-cap">Dynamic regional pricing (OMR / AED / INR)</td>
+                <td class="wc-cell-val wc-col-ts">
+                  <span class="wc-check-ts" aria-label="Included">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg>
+                  </span>
+                </td>
+                <td class="wc-cell-val"><span class="wc-partial">partial</span></td>
+                <td class="wc-cell-val"><span class="wc-dash" aria-label="Not available">—</span></td>
+              </tr>
+              <tr class="wc-row" style="--wc-row-delay: 0.32s">
+                <td class="wc-cell-cap">Automated license provisioning &amp; delivery</td>
+                <td class="wc-cell-val wc-col-ts">
+                  <span class="wc-check-ts" aria-label="Included">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg>
+                  </span>
+                </td>
+                <td class="wc-cell-val">
+                  <span class="wc-check-navy" aria-label="Included">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg>
+                  </span>
+                </td>
+                <td class="wc-cell-val"><span class="wc-dash" aria-label="Not available">—</span></td>
+              </tr>
+              <tr class="wc-row" style="--wc-row-delay: 0.38s">
+                <td class="wc-cell-cap">Centralized dashboard for all software renewals</td>
+                <td class="wc-cell-val wc-col-ts">
+                  <span class="wc-check-ts" aria-label="Included">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg>
+                  </span>
+                </td>
+                <td class="wc-cell-val"><span class="wc-dash" aria-label="Not available">—</span></td>
+                <td class="wc-cell-val"><span class="wc-partial">partial</span></td>
+              </tr>
+              <tr class="wc-row" style="--wc-row-delay: 0.44s">
+                <td class="wc-cell-cap">Built-in volume tier discounts</td>
+                <td class="wc-cell-val wc-col-ts">
+                  <span class="wc-check-ts" aria-label="Included">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg>
+                  </span>
+                </td>
+                <td class="wc-cell-val">
+                  <span class="wc-check-navy" aria-label="Included">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg>
+                  </span>
+                </td>
+                <td class="wc-cell-val"><span class="wc-partial">partial</span></td>
+              </tr>
+              <tr class="wc-row" style="--wc-row-delay: 0.5s">
+                <td class="wc-cell-cap">Local tax compliance &amp; invoicing</td>
+                <td class="wc-cell-val wc-col-ts">
+                  <span class="wc-check-ts" aria-label="Included">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg>
+                  </span>
+                </td>
+                <td class="wc-cell-val"><span class="wc-partial">partial</span></td>
+                <td class="wc-cell-val">
+                  <span class="wc-check-navy" aria-label="Included">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg>
+                  </span>
+                </td>
+              </tr>
+              <tr class="wc-row" style="--wc-row-delay: 0.56s">
+                <td class="wc-cell-cap">Renewal price protection guarantees</td>
+                <td class="wc-cell-val wc-col-ts">
+                  <span class="wc-check-ts" aria-label="Included">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg>
+                  </span>
+                </td>
+                <td class="wc-cell-val"><span class="wc-dash" aria-label="Not available">—</span></td>
+                <td class="wc-cell-val"><span class="wc-dash" aria-label="Not available">—</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="wc-scroll-hint" aria-hidden="true">
+          <span>Scroll to compare</span>
+          <span class="wc-scroll-track"><span class="wc-scroll-thumb" id="wcScrollThumb"></span></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       FREQUENTLY ASKED QUESTIONS — INTERACTIVE ACCORDION
+  ========================================================== -->
+  <section
+    id="faq"
+    class="faq-section"
+    data-component="FaqAccordionSection"
+    aria-labelledby="faqHeading"
+  >
+    <div class="faq-container">
+      <header class="faq-header">
+        <h2 class="faq-heading" id="faqHeading">
+          <span class="faq-heading-navy">Frequently Asked</span>
+          <span class="faq-heading-pink">Questions</span>
+          <span class="faq-heading-underline" aria-hidden="true"></span>
+        </h2>
+        <p class="faq-subtitle">
+          Clear answers about software licensing, cloud migrations, ERP solutions, and 24/7 technical support.
+        </p>
+      </header>
+
+      <div class="faq-list" id="faqList">
+        <!-- FAQ 1 (Expanded by default) -->
+        <article class="faq-item is-open">
+          <button
+            type="button"
+            class="faq-trigger"
+            id="faqBtn1"
+            aria-expanded="true"
+            aria-controls="faqPanel1"
+          >
+            <span class="faq-question">How do I choose the right hardware and software for my business needs?</span>
+            <span class="faq-chevron-badge" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6" /></svg>
+            </span>
+          </button>
+          <div class="faq-panel" id="faqPanel1" role="region" aria-labelledby="faqBtn1" aria-hidden="false">
+            <div class="faq-panel-inner">
+              <p class="faq-answer">
+                To choose the right hardware and software for your business, assess your operational needs, scalability, and security requirements. TechnoStore360 offers a wide range of budget-friendly solutions to help you find the best software for your business.
+              </p>
+            </div>
+          </div>
+        </article>
+
+        <!-- FAQ 2 -->
+        <article class="faq-item">
+          <button
+            type="button"
+            class="faq-trigger"
+            id="faqBtn2"
+            aria-expanded="false"
+            aria-controls="faqPanel2"
+          >
+            <span class="faq-question">How can I protect my business from cyber threats and data breaches?</span>
+            <span class="faq-chevron-badge" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6" /></svg>
+            </span>
+          </button>
+          <div class="faq-panel" id="faqPanel2" role="region" aria-labelledby="faqBtn2" aria-hidden="true">
+            <div class="faq-panel-inner">
+              <p class="faq-answer">
+                To protect your business from cyber threats and data breaches, TechnoStore360 offers Acronis cybersecurity solutions, which provide advanced data protection, real-time threat detection, and secure backup for your critical business data.
+              </p>
+            </div>
+          </div>
+        </article>
+
+        <!-- FAQ 3 -->
+        <article class="faq-item">
+          <button
+            type="button"
+            class="faq-trigger"
+            id="faqBtn3"
+            aria-expanded="false"
+            aria-controls="faqPanel3"
+          >
+            <span class="faq-question">How can I reduce IT costs without compromising performance?</span>
+            <span class="faq-chevron-badge" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6" /></svg>
+            </span>
+          </button>
+          <div class="faq-panel" id="faqPanel3" role="region" aria-labelledby="faqBtn3" aria-hidden="true">
+            <div class="faq-panel-inner">
+              <p class="faq-answer">
+                To reduce IT costs without compromising performance, TechnoStore360 offers cost-effective, feature-packed software, hardware, and cybersecurity solutions that optimize resources, improve efficiency, and automate operations for your business.
+              </p>
+            </div>
+          </div>
+        </article>
+
+        <!-- FAQ 4 -->
+        <article class="faq-item">
+          <button
+            type="button"
+            class="faq-trigger"
+            id="faqBtn4"
+            aria-expanded="false"
+            aria-controls="faqPanel4"
+          >
+            <span class="faq-question">What are the benefits of cloud integration?</span>
+            <span class="faq-chevron-badge" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6" /></svg>
+            </span>
+          </button>
+          <div class="faq-panel" id="faqPanel4" role="region" aria-labelledby="faqBtn4" aria-hidden="true">
+            <div class="faq-panel-inner">
+              <p class="faq-answer">
+                The benefits of cloud integration include better scalability, increased operational efficiency, and robust data security, pushing businesses to create a more connected and efficient digital environment.
+              </p>
+            </div>
+          </div>
+        </article>
+
+        <!-- FAQ 5 -->
+        <article class="faq-item">
+          <button
+            type="button"
+            class="faq-trigger"
+            id="faqBtn5"
+            aria-expanded="false"
+            aria-controls="faqPanel5"
+          >
+            <span class="faq-question">How to integrate apps?</span>
+            <span class="faq-chevron-badge" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6" /></svg>
+            </span>
+          </button>
+          <div class="faq-panel" id="faqPanel5" role="region" aria-labelledby="faqBtn5" aria-hidden="true">
+            <div class="faq-panel-inner">
+              <p class="faq-answer">
+                To integrate apps, use robust API connections and middleware platforms that ensure easy data exchange and operational agility.
+              </p>
+            </div>
+          </div>
+        </article>
+
+        <!-- FAQ 6 (Revealed via View All 8 FAQs) -->
+        <article class="faq-item is-extra-collapsed" data-faq-extra="true">
+          <button
+            type="button"
+            class="faq-trigger"
+            id="faqBtn6"
+            aria-expanded="false"
+            aria-controls="faqPanel6"
+          >
+            <span class="faq-question">What payment methods are supported on TechnoStore360?</span>
+            <span class="faq-chevron-badge" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6" /></svg>
+            </span>
+          </button>
+          <div class="faq-panel" id="faqPanel6" role="region" aria-labelledby="faqBtn6" aria-hidden="true">
+            <div class="faq-panel-inner">
+              <p class="faq-answer">
+                TechnoStore360 supports major credit and debit cards (Visa, MasterCard, American Express), bank wire transfers, corporate purchase orders featuring VAT/GST invoices, multi-currency billing (AED, SAR, OMR, INR, and USD), and flexible credit terms for verified enterprise accounts.
+              </p>
+            </div>
+          </div>
+        </article>
+
+        <!-- FAQ 7 (Revealed via View All 8 FAQs) -->
+        <article class="faq-item is-extra-collapsed" data-faq-extra="true">
+          <button
+            type="button"
+            class="faq-trigger"
+            id="faqBtn7"
+            aria-expanded="false"
+            aria-controls="faqPanel7"
+          >
+            <span class="faq-question">How are digital licenses and software keys delivered?</span>
+            <span class="faq-chevron-badge" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6" /></svg>
+            </span>
+          </button>
+          <div class="faq-panel" id="faqPanel7" role="region" aria-labelledby="faqBtn7" aria-hidden="true">
+            <div class="faq-panel-inner">
+              <p class="faq-answer">
+                Digital software licenses and product activation keys are instantly provisioned and sent to your registered email address, and are also saved directly within your TechnoStore360 account portal under the Orders tab.
+              </p>
+            </div>
+          </div>
+        </article>
+
+        <!-- FAQ 8 (Revealed via View All 8 FAQs) -->
+        <article class="faq-item is-extra-collapsed" data-faq-extra="true">
+          <button
+            type="button"
+            class="faq-trigger"
+            id="faqBtn8"
+            aria-expanded="false"
+            aria-controls="faqPanel8"
+          >
+            <span class="faq-question">Can I request volume or educational discounts?</span>
+            <span class="faq-chevron-badge" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6" /></svg>
+            </span>
+          </button>
+          <div class="faq-panel" id="faqPanel8" role="region" aria-labelledby="faqBtn8" aria-hidden="true">
+            <div class="faq-panel-inner">
+              <p class="faq-answer">
+                Yes, TechnoStore360 offers tailored volume tiers, multi-seat discounts, and specialized educational or NGO licensing rates through our Request a Quote button or by contacting our licensing specialists directly.
+              </p>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <!-- Centered View All 8 FAQs / Show Less Toggle -->
+      <div class="faq-footer">
+        <button
+          type="button"
+          class="faq-toggle-all-btn"
+          id="faqToggleAllBtn"
+          aria-expanded="false"
+          aria-controls="faqList"
+        >
+          <span id="faqToggleAllText">View All 8 FAQs</span>
+          <svg class="faq-toggle-chevron" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M6 9l6 6 6-6" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       ENTERPRISE FOOTER SECTION (#080808)
+  ========================================================== -->
+  <footer class="tsf-footer" aria-label="TechnoStore360 footer">
+    <!-- Main 4-Column Directory -->
+    <div class="tsf-main">
+      <div class="tsf-container">
+        <div class="tsf-grid">
+          <!-- Column 1: Company Information -->
+          <div class="tsf-col">
+            <a href="#top" class="tsf-brand" aria-label="TechnoStore360 Home">
+              <span class="tsf-wordmark-top">TECHNO</span>
+              <span class="tsf-wordmark-bottom">
+                <span class="tsf-store">STORE</span><span class="tsf-360">360</span>
+              </span>
+            </a>
+            <p class="tsf-tagline">Empowering Diversity in Tech</p>
+            <div class="tsf-info-list">
+              <div class="tsf-info-item">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+                <a href="mailto:sales@technostore360.com" class="tsf-email-link">sales@technostore360.com</a>
+              </div>
+              <div class="tsf-info-item">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+                <span>Kinfra Tech Park, Kakkanchery, Kerala, India</span>
+              </div>
+            </div>
+            <div class="tsf-socials" aria-label="Social media links">
+              <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="tsf-social-btn" aria-label="Instagram">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+              </a>
+              <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" class="tsf-social-btn" aria-label="Twitter">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4l11.733 16h4.267l-11.733 -16zM4 20l6.768 -6.768m2.46 -2.46l6.772 -6.772"/></svg>
+              </a>
+              <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" class="tsf-social-btn" aria-label="Facebook">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+              </a>
+              <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="tsf-social-btn" aria-label="LinkedIn">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+              </a>
+            </div>
+          </div>
+
+          <!-- Column 2: Solutions & Brands -->
+          <div class="tsf-col">
+            <h3 class="tsf-col-title">Solutions &amp; Brands</h3>
+            <ul class="tsf-links">
+              <li><a href="#trending" class="tsf-link">Google Workspace</a></li>
+              <li><a href="#trending" class="tsf-link">Microsoft 365</a></li>
+              <li><a href="#trusted-brands" class="tsf-link">Zoho</a></li>
+              <li><a href="#trending" class="tsf-link">Odoo</a></li>
+              <li><a href="#trending" class="tsf-link">WaslaSoft ERP</a></li>
+              <li><a href="case-studies.html?category=School+Management+System" class="tsf-link">School Management System</a></li>
+              <li><a href="#trending" class="tsf-link">AutoWasla Garage Software</a></li>
+              <li><a href="#trending" class="tsf-link">POS System Oman</a></li>
+              <li><a href="case-studies.html?category=Email+%26+Cloud+Migration" class="tsf-link">Microsoft 365 Oman</a></li>
+              <li><a href="case-studies.html?category=Biometric+Attendance+%26+Access+Control" class="tsf-link">Biometric Attendance Oman</a></li>
+              <li><a href="case-studies.html?category=HR+%26+Payroll+Solutions" class="tsf-link">HR &amp; Payroll Software Oman</a></li>
+              <li><a href="case-studies.html?category=HR+%26+Payroll+Solutions" class="tsf-link">HR &amp; Payroll Software</a></li>
+            </ul>
+          </div>
+
+          <!-- Column 3: Business -->
+          <div class="tsf-col">
+            <h3 class="tsf-col-title">Business</h3>
+            <ul class="tsf-links">
+              <li><a href="#partner-program" class="tsf-link">Become a Reseller</a></li>
+              <li><a href="#partner-program" class="tsf-link">Affiliate Program</a></li>
+              <li><a href="#stack-recommendations" class="tsf-link">List your Product</a></li>
+              <li>
+                <span class="tsf-auth-pair">
+                  <a href="#sign-up" class="tsf-link" onclick="document.getElementById('signInTrigger')?.click(); return false;">Sign up</a>
+                  <span>|</span>
+                  <a href="#sign-in" class="tsf-link" onclick="document.getElementById('signInTrigger')?.click(); return false;">Sign in</a>
+                </span>
+              </li>
+              <li><a href="mailto:sales@technostore360.com" class="tsf-link">Advertise with Us</a></li>
+            </ul>
+          </div>
+
+          <!-- Column 4: About -->
+          <div class="tsf-col">
+            <h3 class="tsf-col-title">About</h3>
+            <ul class="tsf-links">
+              <li><a href="#why-technostore" class="tsf-link">About TechnoStore360</a></li>
+              <li><a href="case-studies.html" class="tsf-link">Blog</a></li>
+              <li><a href="case-studies.html" class="tsf-link">News</a></li>
+              <li><a href="case-studies.html" class="tsf-link">Case Studies</a></li>
+              <li><a href="mailto:sales@technostore360.com" class="tsf-link">Contact Support</a></li>
+              <li><a href="#faq" class="tsf-link">Return and Refund Policy</a></li>
+              <li><a href="#faq" class="tsf-link">Privacy Policy</a></li>
+              <li><a href="#faq" class="tsf-link">Terms of Use</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Global Office Contact Section (4 Equal Locations) -->
+    <div class="tsf-offices-band">
+      <div class="tsf-container">
+        <div class="tsf-offices-grid">
+          <!-- India -->
+          <div class="tsf-office-card">
+            <span class="tsf-office-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+            </span>
+            <div class="tsf-office-body">
+              <span class="tsf-office-country">India</span>
+              <div class="tsf-office-phones">
+                <a href="tel:+919633706212" class="tsf-phone-link">+91 96337 06212</a>
+              </div>
+              <p class="tsf-office-address">Kinfra Tech Park, Kakkanchery, Kerala</p>
+            </div>
+          </div>
+
+          <!-- UAE -->
+          <div class="tsf-office-card">
+            <span class="tsf-office-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M9 22v-4h6v4M8 6h.01M16 6h.01M12 6h.01M12 10h.01M12 14h.01M16 10h.01M16 14h.01M8 10h.01M8 14h.01"/></svg>
+            </span>
+            <div class="tsf-office-body">
+              <span class="tsf-office-country">UAE</span>
+              <div class="tsf-office-phones">
+                <a href="tel:+971544055999" class="tsf-phone-link">+971 54 405 5999</a>
+              </div>
+              <p class="tsf-office-address">Latifa Tower, 17th Floor, Sheikh Zayed Road, Dubai</p>
+            </div>
+          </div>
+
+          <!-- Oman -->
+          <div class="tsf-office-card">
+            <span class="tsf-office-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+            </span>
+            <div class="tsf-office-body">
+              <span class="tsf-office-country">Oman</span>
+              <div class="tsf-office-phones">
+                <a href="tel:+96897562244" class="tsf-phone-link">+968 9756 2244</a>
+                <span class="tsf-phone-sep">/</span>
+                <a href="tel:+96897197105" class="tsf-phone-link">+968 9719 7105</a>
+              </div>
+              <p class="tsf-office-address">2nd Floor, Tamimah Building, Al Wattayah, Muscat</p>
+            </div>
+          </div>
+
+          <!-- United Kingdom -->
+          <div class="tsf-office-card">
+            <span class="tsf-office-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M9 22v-4h6v4M8 6h.01M16 6h.01M12 6h.01M12 10h.01M12 14h.01M16 10h.01M16 14h.01M8 10h.01M8 14h.01"/></svg>
+            </span>
+            <div class="tsf-office-body">
+              <span class="tsf-office-country">United Kingdom</span>
+              <div class="tsf-office-phones">
+                <a href="tel:+447892929280" class="tsf-phone-link">+44 7892 929280</a>
+              </div>
+              <p class="tsf-office-address">126 East Ferry Road, Canary Wharf, E14 9FP, London</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Trust & Security Strip -->
+    <div class="tsf-trust-band">
+      <div class="tsf-container">
+        <div class="tsf-trust-grid">
+          <div class="tsf-trust-pill">
+            <span class="tsf-trust-icon tsf-ico-blue" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.5l7.5 3v6c0 5-3.2 8.8-7.5 10.5C7.7 20.3 4.5 16.5 4.5 11.5v-6L12 2.5Z"/><path d="m9 12 2 2 4-4"/></svg>
+            </span>
+            <span>Authorized Cloud Partner: Microsoft · Zoho · Odoo</span>
+          </div>
+
+          <div class="tsf-trust-pill">
+            <span class="tsf-trust-icon tsf-ico-green" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="10" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+            </span>
+            <span>256-Bit SSL Encrypted Checkout</span>
+          </div>
+
+          <div class="tsf-trust-pill">
+            <span class="tsf-trust-icon tsf-ico-amber" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z"/><path d="M14 2v6h6M9 15l2 2 4-4"/></svg>
+            </span>
+            <span>GST &amp; VAT Compliant Regional Invoicing</span>
+          </div>
+
+          <div class="tsf-trust-pill">
+            <span class="tsf-trust-icon tsf-ico-pink" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L3 7l9 5 9-5-9-5Z"/><path d="M3 12l9 5 9-5"/><path d="M3 17l9 5 9-5"/></svg>
+            </span>
+            <span>A Febno Technologies Enterprise Platform</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Bottom Centered Copyright -->
+    <div class="tsf-bottom-band">
+      <div class="tsf-container">
+        <p class="tsf-copyright">&copy; 2026 TechnoStore360. Empowering Diversity in Tech. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =========================================================
+       INTERACTIVE MODALS (QUOTE / SEARCH / BRAND DETAIL)
+  ========================================================== -->
+  <div class="modal-backdrop" id="modalBackdrop" hidden>
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button type="button" class="modal-close" id="modalClose" aria-label="Close dialog">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+          <path d="M6 6L18 18M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+        </svg>
+      </button>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <script src="script.js?v=4"></script>
+  <script src="hero-slider.js"></script>
+  <script src="trusted-brands.js"></script>
+  <script src="trending-products.js"></script>
+  <script src="ai-showcase.js"></script>
+  <script src="partner-reseller.js"></script>
+  <script src="smart-stack.js"></script>
+  <script src="case-studies.js"></script>
+  <script src="why-compare.js"></script>
+  <script src="faq.js"></script>
+  <script src="software-menu.js"></script>
+</body>
+</html>
