@@ -1,0 +1,3 @@
+# HTTP X-Robots-Tag header for Cloudflare Pages / Netlify / static edge hosts
+/*
+  X-Robots-Tag: noindex, nofollow, noarchive, nosnippet, noimageindex
