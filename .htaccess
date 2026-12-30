@@ -1,0 +1,4 @@
+# HTTP X-Robots-Tag header for Apache hosts
+<IfModule mod_headers.c>
+  Header set X-Robots-Tag "noindex, nofollow, noarchive, nosnippet, noimageindex"
+</IfModule>
